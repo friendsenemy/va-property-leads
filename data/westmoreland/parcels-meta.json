@@ -1,14 +1,14 @@
 {
- "service_rows": 21655,
+ "service_rows": 21656,
  "non_parcel_rows": 0,
  "duplicate_polygons": 33,
- "parcels": 21622,
- "generated_at": "2026-11-30T21:13:38+00:00",
+ "parcels": 21623,
+ "generated_at": "2026-12-02T05:41:28+00:00",
  "source": "https://services5.arcgis.com/uEb6ucnhLOwh4rfI/arcgis/rest/services/PARCELS/FeatureServer/0",
  "county": "Westmoreland",
  "state": "VA",
  "owner_types": {
-  "INDIVIDUAL": 16698,
+  "INDIVIDUAL": 16699,
   "TRUST": 1372,
   "BUSINESS": 2073,
   "ET_AL": 511,
@@ -19,5 +19,5 @@
   "BLANK": 8,
   "CEMETERY": 8
  },
- "changes_this_run": 0
+ "changes_this_run": 4
 }
