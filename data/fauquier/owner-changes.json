@@ -1,5 +1,4443 @@
 [
 {
+"date":"2026-12-04",
+"pid":5001401,
+"pin":"6001-64-4440-000",
+"site_addr":"13350 JOHN MARSHALL HWY",
+"change":"OWNER",
+"old_owner":"FRANKS JOHN BARRY; SPRIGGS CORTNEY",
+"new_owner":"SPRIGGS NICHOLAS; FRANKS, CAROL MARIE; FRANKS, JOHN BARRY; BENNETT, CHRISTINE; SPRIGGS CORTNEY",
+"old_mail":"725 RACE COURSE RD, WARRENTON, VA, 20186",
+"old_deed":[
+1758,
+2497
+],
+"new_deed":[
+1830,
+789
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5001701,
+"pin":"6011-41-4899-000",
+"site_addr":"3334 FIERY RUN RD",
+"change":"OWNER",
+"old_owner":"THOMPSON CALVIN ERIC; THOMPSON LISA W",
+"new_owner":"THOMPSON LISA W",
+"old_mail":"3334 FIERY RUN RD, LINDEN, VA, 22642",
+"old_deed":[
+1625,
+1107
+],
+"new_deed":[
+1625,
+1107
+],
+"sale_year":2020,
+"sale_price":262400,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5002187,
+"pin":"6022-79-9295-000",
+"site_addr":"11470 APPLE MANOR RD",
+"change":"OWNER",
+"old_owner":"SIMON LISA P TRUSTEE SIMON LISA P REVOCABLE LVG TRUST",
+"new_owner":"KUMAR KUSH; KUMAR KELLY C",
+"old_mail":"11470 APPLE MANOR RD, MARKHAM, VA, 22643",
+"old_deed":[
+1829,
+742
+],
+"new_deed":[
+1831,
+603
+],
+"sale_year":2026,
+"sale_price":1625000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5002269,
+"pin":"6023-90-5069-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"STEGGERDA TODD ROGER TRUSTEE; STEGGERDA FAMILY REVOC TRUST STEGGERDA PATRICIA COLLEEN TRUSTE",
+"new_owner":"KAIRON LAND INC",
+"old_mail":"19590 SARATOGA SPRINGS PL, ASHBURN, VA, 20147",
+"old_deed":[
+1788,
+1419
+],
+"new_deed":[
+1830,
+1195
+],
+"sale_year":2026,
+"sale_price":2850000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5002271,
+"pin":"6023-90-8269-000",
+"site_addr":"2065 LEEDS MANOR RD",
+"change":"OWNER",
+"old_owner":"STEGGERDA TODD ROGER TRUSTEE; STEGGERDA FAMILY REVOC TRUST STEGGERDA PATRICIA COLLEEN TRUSTE",
+"new_owner":"KAIRON LAND INC",
+"old_mail":"19590 SARATOGA SPRINGS PL, ASHBURN, VA, 20147",
+"old_deed":[
+1788,
+1419
+],
+"new_deed":[
+1830,
+1195
+],
+"sale_year":2026,
+"sale_price":2850000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5002478,
+"pin":"6031-23-3325-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"ALAWAR LEON",
+"new_owner":"ALAWAR AMAL",
+"old_mail":"444 POMO DRIVE, MYRTLE BEACH, SC, 29579",
+"old_deed":[
+883,
+1867
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"HAFD: heirship affidavit recorded"
+},
+{
+"date":"2026-12-04",
+"pid":5002637,
+"pin":"6032-73-0313-000",
+"site_addr":"2486 SCUFFLEBURG RD",
+"change":"OWNER",
+"old_owner":"GERCHICK MARK L; GERCHICK LISA KOTEEN",
+"new_owner":"ALTON CHARLOTTE K G",
+"old_mail":"10536 MORELAND RD, DELAPLANE, VA, 20144",
+"old_deed":[
+1094,
+1764
+],
+"new_deed":[
+1831,
+817
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5002666,
+"pin":"6033-00-1171-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"STEGGERDA TODD ROGER TRUSTEE; STEGGERDA FAMILY REVOC TRUST STEGGERDA PATRICIA COLLEEN TRUSTE",
+"new_owner":"KAIRON LAND INC",
+"old_mail":"19590 SARATOGA SPRINGS PL, ASHBURN, VA, 20147",
+"old_deed":[
+1788,
+1419
+],
+"new_deed":[
+1830,
+1195
+],
+"sale_year":2026,
+"sale_price":2850000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5002667,
+"pin":"6033-02-7949-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"STEGGERDA TODD ROGER TRUSTEE; STEGGERDA FAMILY REVOC TRUST STEGGERDA PATRICIA COLLEEN TRUSTE",
+"new_owner":"KAIRON LAND INC",
+"old_mail":"19590 SARATOGA SPRINGS PL, ASHBURN, VA, 20147",
+"old_deed":[
+1788,
+1419
+],
+"new_deed":[
+1830,
+1195
+],
+"sale_year":2026,
+"sale_price":2850000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5002669,
+"pin":"6033-12-1715-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"STEGGERDA TODD ROGER TRUSTEE; STEGGERDA FAMILY REVOC TRUST STEGGERDA PATRICIA COLLEEN TRUSTE",
+"new_owner":"KAIRON LAND INC",
+"old_mail":"19590 SARATOGA SPRINGS PL, ASHBURN, VA, 20147",
+"old_deed":[
+1788,
+1419
+],
+"new_deed":[
+1830,
+1195
+],
+"sale_year":2026,
+"sale_price":2850000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5002670,
+"pin":"6033-12-8431-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"STEGGERDA TODD ROGER TRUSTEE; STEGGERDA FAMILY REVOC TRUST STEGGERDA PATRICIA COLLEEN TRUSTE",
+"new_owner":"KAIRON LAND INC",
+"old_mail":"19590 SARATOGA SPRINGS PL, ASHBURN, VA, 20147",
+"old_deed":[
+1788,
+1419
+],
+"new_deed":[
+1830,
+1195
+],
+"sale_year":2026,
+"sale_price":2850000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5002675,
+"pin":"6033-22-5606-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"STEGGERDA TODD ROGER TRUSTEE; STEGGERDA FAMILY REVOC TRUST STEGGERDA PATRICIA COLLEEN TRUSTE",
+"new_owner":"KAIRON LAND INC",
+"old_mail":"19590 SARATOGA SPRINGS PL, ASHBURN, VA, 20147",
+"old_deed":[
+1788,
+1419
+],
+"new_deed":[
+1830,
+1195
+],
+"sale_year":2026,
+"sale_price":2850000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5002947,
+"pin":"6040-55-7168-000",
+"site_addr":"3620 DOUBLE J LN",
+"change":"OWNER",
+"old_owner":"VOS PATRICIA VERONICA",
+"new_owner":"TEBOGO LLC",
+"old_mail":"3620 DOUBLE J LN, DELAPLANE, VA, 20144",
+"old_deed":[
+1523,
+2366
+],
+"new_deed":[
+1830,
+2447
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"QC: quitclaim deed"
+},
+{
+"date":"2026-12-04",
+"pid":5003249,
+"pin":"6041-97-5144-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"DELAPLANE JOHN WASHINGTON; STOTHER, LOUIE DELAPLANE; SMITH MINNIE DELAPLANE",
+"new_owner":"DELAPLANE JOHN WASHINGTON II; STOTHER, LOUIE DELAPLANE; SMITH MINNIE DELAPLANE",
+"old_mail":"7162 TEXAS FARM RD, THE PLAINS, VA, 20198",
+"old_deed":[
+55,
+520
+],
+"new_deed":[
+55,
+520
+],
+"sale_year":1937,
+"sale_price":0,
+"note":"L/HR: List of Heirs recorded"
+},
+{
+"date":"2026-12-04",
+"pid":5003252,
+"pin":"6042-01-6974-000",
+"site_addr":"2563 GIBSON CT",
+"change":"OWNER",
+"old_owner":"BENDER STANLEY; BENDER, KEVIN M; BENDER, MICHAEL J; BENDER JEANNETTE M",
+"new_owner":"BENDER MICHAEL J; BENDER KEVIN M",
+"old_mail":"6284 OCCOQUAN FOREST DR, MANASSAS, VA, 20112",
+"old_deed":[
+1440,
+382
+],
+"new_deed":[
+1440,
+382
+],
+"sale_year":2013,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5003362,
+"pin":"6043-41-4680-000",
+"site_addr":"10210 POSSUM HOLLOW DR",
+"change":"OWNER",
+"old_owner":"SHIME VERONIKA",
+"new_owner":"SHIN TAMELA; SHIN RICHARD YU",
+"old_mail":"10210 POSSUM HOLLOW DR, DELAPLANE, VA, 20144",
+"old_deed":[
+1707,
+1212
+],
+"new_deed":[
+1830,
+1039
+],
+"sale_year":2026,
+"sale_price":1600000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5003539,
+"pin":"6051-08-2457-000",
+"site_addr":"9565 BRIAR LN",
+"change":"OWNER",
+"old_owner":"SMITH K E TRUSTEE SMITH LAND TRUST OF THE",
+"new_owner":"WILLIAMS JOHN; O'BRIEN ALLISON",
+"old_mail":"3677 GROVE LN, DELAPLANE, VA, 20144",
+"old_deed":[
+1726,
+866
+],
+"new_deed":[
+1830,
+1831
+],
+"sale_year":2026,
+"sale_price":1600000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5004111,
+"pin":"6060-50-5866-000",
+"site_addr":"4082 STANBERRY AVE",
+"change":"OWNER",
+"old_owner":"DOWNS JACQUELINE LOUISE; HARPER, GABRIEL; CARPENTER BRADLY",
+"new_owner":"MYERS ABIGAIL",
+"old_mail":"1807 LAKEVIEW DR, BRANDON, FL, 33511",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+1831,
+622
+],
+"sale_year":2026,
+"sale_price":380000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5004189,
+"pin":"6060-61-1390-000",
+"site_addr":"8574 MOUNTAINVIEW AVE",
+"change":"OWNER",
+"old_owner":"GREER YVETTE ANNE; GREER SAMUEL VINCENT",
+"new_owner":"CAREY TIFFANY R",
+"old_mail":"8574 MOUNTAINVIEW AVE, MARSHALL, VA, 20115",
+"old_deed":[
+1636,
+1813
+],
+"new_deed":[
+1831,
+482
+],
+"sale_year":2026,
+"sale_price":475000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5004513,
+"pin":"6061-72-7750-000",
+"site_addr":"3253 FORTUNE MOUNTAIN RD",
+"change":"OWNER",
+"old_owner":"STUART GERALDINE R; THOMAS, KENNETH E; THOMAS DELILAH G",
+"new_owner":"THOMAS DELILAH G; THOMAS KENNETH E",
+"old_mail":"18711 Ocean Mist Dr., BOCA RATON, FL, 33498",
+"old_deed":[
+1588,
+1524
+],
+"new_deed":[
+1588,
+1524
+],
+"sale_year":2019,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5004946,
+"pin":"6071-21-7968-000",
+"site_addr":"7672 FROGTOWN RD",
+"change":"OWNER",
+"old_owner":"BUNTON GLORIA J; STEWART, THELMA LEE; COLLINS, JOAN SMITH; WILLIAMS, JUNE CATHERINE; GIBBS, BARRETT; COSTNER GLORIA J GIBBS B AKA",
+"new_owner":"COSTNER GLORIA J GIBBS B AKA; STEWART, THELMA LEE; COLLINS, JOAN SMITH; WILLIAMS, JUNE CATHERINE; GIBBS, BARRETT; ; BUNTON, GLORIA J",
+"old_mail":"7672 FROG TOWN RD, MARSHALL, VA, 20115",
+"old_deed":[
+218,
+1009
+],
+"new_deed":[
+218,
+1009
+],
+"sale_year":2003,
+"sale_price":0,
+"note":"WILL: title passed by will"
+},
+{
+"date":"2026-12-04",
+"pid":5005046,
+"pin":"6072-54-9491-000",
+"site_addr":"7775 OLD CARTERS MILL RD",
+"change":"OWNER",
+"old_owner":"MATTHEWS ORVILLE C III TRUSTEE MATTHEWS ORVILLE C III REVOC TRUST",
+"new_owner":"MATTHEWS ORVILLE C III; MATTHEWS LINDAJEAN IVES",
+"old_mail":"7773 OLD CARTERS MILL RD, MARSHALL, VA, 20115",
+"old_deed":[
+1503,
+963
+],
+"new_deed":[
+1831,
+847
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5005161,
+"pin":"6074-01-4509-000",
+"site_addr":"1325 ROKEBY RD",
+"change":"OWNER",
+"old_owner":"RYAN COLVIN G",
+"new_owner":"FRIENDS FIELD LLC",
+"old_mail":"PO BOX 270, NORTHVILLE, NY, 12134",
+"old_deed":[
+823,
+1040
+],
+"new_deed":[
+1830,
+38
+],
+"sale_year":2026,
+"sale_price":1900000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5006327,
+"pin":"6877-97-3849-000",
+"site_addr":"5042 GODWINS LANDING DR",
+"change":"OWNER",
+"old_owner":"NORTON JEFFREY CROSWELL; NORTON KAYLA",
+"new_owner":"GREGG BREHON; GREGG LATOYA",
+"old_mail":"5042 GODWINS LANDING DR, REMINGTON, VA, 22734",
+"old_deed":[
+1755,
+1684
+],
+"new_deed":[
+1830,
+1432
+],
+"sale_year":2026,
+"sale_price":520000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5006674,
+"pin":"6878-56-3211-000",
+"site_addr":"11537 SOLDIERS TRL",
+"change":"OWNER",
+"old_owner":"SPICER WILLIAM O; SPICER MARYLYN J",
+"new_owner":"SPICER MARYLYN J",
+"old_mail":"11537 SOLDIERS TRAIL, BEALETON, VA, 22712",
+"old_deed":[
+1224,
+2076
+],
+"new_deed":[
+1224,
+2076
+],
+"sale_year":2006,
+"sale_price":650000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5006721,
+"pin":"6878-73-9867-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"HEFLIN DAVID WHITE; HOLMES MELISSA MICHELLE",
+"new_owner":"LANDIS MELISSA M HOLMES; HOLMES MELISSA MICHELLE A/K/A",
+"old_mail":"11828 CEMETERY RD, REMINGTON, VA, 22734",
+"old_deed":[
+957,
+1040
+],
+"new_deed":[
+1830,
+1879
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5006750,
+"pin":"6878-83-4131-000",
+"site_addr":"11828 CEMETERY RD",
+"change":"OWNER",
+"old_owner":"HEFLIN DAVID W; HOLMES MELISSA M",
+"new_owner":"HEFLIN DAVID W",
+"old_mail":"11828 CEMETERY ROAD, REMINGTON, VA, 22734",
+"old_deed":[
+990,
+322
+],
+"new_deed":[
+1830,
+1711
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5008089,
+"pin":"6888-06-4432-000",
+"site_addr":"11544 KINGS HILL RD",
+"change":"OWNER",
+"old_owner":"JOHNSON JESSE C; JOHNSON KAYLA M",
+"new_owner":"PAVLO RONA RITA",
+"old_mail":"11544 KINGS HILL RD, BEALETON, VA, 22712",
+"old_deed":[
+1637,
+335
+],
+"new_deed":[
+1830,
+1090
+],
+"sale_year":2026,
+"sale_price":506500,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5008166,
+"pin":"6888-21-5879-000",
+"site_addr":"11742 BATTLE RIDGE DR",
+"change":"OWNER",
+"old_owner":"HAUGHT BENJAMIN THOMAS SR; HAUGHT MICHELLE LYNN",
+"new_owner":"HAUGHT MICHELLE LYNN",
+"old_mail":"11742 BATTLE RIDGE DR, REMINGTON, VA, 22734",
+"old_deed":[
+1609,
+1024
+],
+"new_deed":[
+1830,
+1093
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5008813,
+"pin":"6889-50-5562-000",
+"site_addr":"6588 TIFFANY DR",
+"change":"OWNER",
+"old_owner":"SMITH MICHAEL; SMITH JUANITA",
+"new_owner":"SMITH RICKY",
+"old_mail":"6588 TIFFANY DR, BEALETON, VA, 22712",
+"old_deed":[
+913,
+385
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"HAFD: heirship affidavit recorded"
+},
+{
+"date":"2026-12-04",
+"pid":5009101,
+"pin":"6889-72-7337-000",
+"site_addr":"11249 EDGEWOOD DR",
+"change":"OWNER",
+"old_owner":"SOLORZANO RUIZ EDWIN O; GONZALES CASTILLO NUBIA",
+"new_owner":"QUINTANILLA RIVERA FERMIN ALBERTO; LOPEZ RIVERA KATERIN NOHELY",
+"old_mail":"11249 EDGEWOOD DR, BEALETON, VA, 22712",
+"old_deed":[
+1815,
+1428
+],
+"new_deed":[
+1830,
+96
+],
+"sale_year":2026,
+"sale_price":410000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5009245,
+"pin":"6889-84-3129-000",
+"site_addr":"6732 FORBES PL W",
+"change":"OWNER",
+"old_owner":"KILBY WESLEY B",
+"new_owner":"DULANY AUSTIN R",
+"old_mail":"10570 OLD MARSH RD, BEALETON, VA, 22712",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+1830,
+658
+],
+"sale_year":2026,
+"sale_price":419000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5009360,
+"pin":"6889-87-6182-000",
+"site_addr":"10847 BLAKE LN",
+"change":"OWNER",
+"old_owner":"ROUSH MATTHEW S; BROOKS MADELINE E",
+"new_owner":"JAMES COURTNEY LYNN; JAMES NICHOLAS R",
+"old_mail":"10847 BLAKE LN, BEALETON, VA, 22712",
+"old_deed":[
+1771,
+351
+],
+"new_deed":[
+1831,
+1110
+],
+"sale_year":2026,
+"sale_price":449000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5009469,
+"pin":"6889-94-0364-000",
+"site_addr":"11115 CEDAR LN",
+"change":"OWNER",
+"old_owner":"DRWIEGA RHONDA D TRUSTEE HURLOCK & DRWIEGA LIVING TRUST",
+"new_owner":"ANGEL DE CARPIO DORA ALICIA; CARPIO-ANGEL, ALISON; CARPIO VICTOR;",
+"old_mail":"5385 SAVANNAH BRANCH RD, BEALETON, VA, 22712",
+"old_deed":[
+1735,
+733
+],
+"new_deed":[
+1831,
+30
+],
+"sale_year":2026,
+"sale_price":455000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5009524,
+"pin":"6889-95-6288-000",
+"site_addr":"6624 OAK SHADE RD",
+"change":"OWNER",
+"old_owner":"CAMPOS MOLINA JOSUE EDGARDO; CAMPOS ERIKA IVETH",
+"new_owner":"BERRIOS SAMUEL; CAMPOS, ERIKA IVETH; CAMPOS MOLINA JOSUE EDGARDO;",
+"old_mail":"6624 OAK SHADE RD, BEALETON, VA, 22712",
+"old_deed":[
+1701,
+206
+],
+"new_deed":[
+1830,
+2134
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5009529,
+"pin":"6889-95-7571-000",
+"site_addr":"11041 BLAKE LN",
+"change":"OWNER",
+"old_owner":"JOYNER RICHARD SCOTT; JOYNER SARAH EMILY",
+"new_owner":"CAZEAULT JOSEPH; CAZEAULT LYNNZIE",
+"old_mail":"11041 BLAKE LN, BEALETON, VA, 22712",
+"old_deed":[
+1582,
+1506
+],
+"new_deed":[
+1831,
+1440
+],
+"sale_year":2026,
+"sale_price":370000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5009979,
+"pin":"6899-02-2507-000",
+"site_addr":"6563 FELL CT",
+"change":"OWNER",
+"old_owner":"ARIAS FRANCISCO O; ARIAS MARIA I GARCIA DE",
+"new_owner":"ESCOBAR SOSA NELSON HUMBERTO; RAMIREZ REVELO KAREN YAMILETH",
+"old_mail":"6563 FELL CT, BEALETON, VA, 22712",
+"old_deed":[
+1419,
+2144
+],
+"new_deed":[
+1830,
+1524
+],
+"sale_year":2026,
+"sale_price":450000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5010502,
+"pin":"6899-22-7665-407",
+"site_addr":"11235 TORRIE WAY UNIT #G",
+"change":"OWNER",
+"old_owner":"LONG LEEANN M",
+"new_owner":"RAMOS VARGAS JORGE MARIO; RAMOS MAZARIEGOS JORGE DANIEL",
+"old_mail":"11235 TORRIE WAY #G, BEALETON, VA, 22712",
+"old_deed":[
+1694,
+735
+],
+"new_deed":[
+1830,
+1286
+],
+"sale_year":2026,
+"sale_price":210000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5010503,
+"pin":"6899-22-7665-408",
+"site_addr":"11235 TORRIE WAY UNIT #H",
+"change":"OWNER",
+"old_owner":"REGALADO CALHENO LUIS F; ANTONSON KELSEY P",
+"new_owner":"RAMOS VARGAS JORGE MARIO; RAMOS MAZARIEGOS JORGE DANIEL",
+"old_mail":"11235 TORRIE WAY #H, BEALETON, VA, 22712",
+"old_deed":[
+1740,
+309
+],
+"new_deed":[
+1831,
+1
+],
+"sale_year":2026,
+"sale_price":212000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5010831,
+"pin":"6899-43-0104-021",
+"site_addr":"6168 WILLOW PL UNIT #21",
+"change":"OWNER",
+"old_owner":"HARRISON MARY LOUISE",
+"new_owner":"RAINVILLE ALICIA; RAINVILLE RICHARD",
+"old_mail":"6312 VIRGINIA BLUEBELL LN, HAYMARKET, VA, 20169",
+"old_deed":[
+1552,
+1027
+],
+"new_deed":[
+1831,
+746
+],
+"sale_year":2026,
+"sale_price":350000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5010879,
+"pin":"6899-43-1897-000",
+"site_addr":"6249 WINSTON PL W",
+"change":"OWNER",
+"old_owner":"MAGESTRO AMBER NICOLE",
+"new_owner":"QUIXOTIC INVESTMENTS LLC; SURREY HOUSE LLC; FFC PROPERTIES LLC",
+"old_mail":"WINSTON PL, BEALETON, VA, 22712",
+"old_deed":[
+1755,
+389
+],
+"new_deed":[
+1831,
+1010
+],
+"sale_year":2026,
+"sale_price":343101,
+"note":"TEED: deed creating a tenancy by the entirety"
+},
+{
+"date":"2026-12-04",
+"pid":5010904,
+"pin":"6899-43-5883-000",
+"site_addr":"6145 WEST WAVERLY CT",
+"change":"OWNER",
+"old_owner":"RADCLIFFE IAN J; RADCLIFFE TRACY MILLS",
+"new_owner":"PAULINO ROA YONGER ARIEL; JIMENEZ ROSARIO VICTORIA",
+"old_mail":"6145 W WAVERLY CT, BEALETON, VA, 22712",
+"old_deed":[
+1004,
+705
+],
+"new_deed":[
+1831,
+1033
+],
+"sale_year":2026,
+"sale_price":575000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5012175,
+"pin":"6929-32-5535-000",
+"site_addr":"12089 LEEDS CHAPEL LN",
+"change":"OWNER",
+"old_owner":"REEVES MATTHEW HANS; REEVES DANIELLE MONTGOMERY",
+"new_owner":"REEVES MATTHEW H TRUSTEE; REEVES TRUST DATED 11/19/2026 REEVES DANIELLE M TRUSTEE",
+"old_mail":"PO BOX 238, HUME, VA, 22639",
+"old_deed":[
+1645,
+1010
+],
+"new_deed":[
+1831,
+365
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DNTR: deed, no tax (family or entity transfer)"
+},
+{
+"date":"2026-12-04",
+"pid":5012310,
+"pin":"6934-27-8358-000",
+"site_addr":"11184 BEARS DEN RD",
+"change":"OWNER",
+"old_owner":"MERZLAK RONALD M; MERZLAK, DAWN A/K/A; MERZLAK SANDRA DAWN",
+"new_owner":"MERZLAK RONALD M TRUSTEE; MERZLAK JOINT REVOCABLE TRUST MERZLAK SANDRA D TRUSTEE",
+"old_mail":"11188 BEARS DEN RD, MARSHALL, VA, 20115",
+"old_deed":[
+1723,
+1556
+],
+"new_deed":[
+1830,
+400
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DNTR: deed, no tax (family or entity transfer)"
+},
+{
+"date":"2026-12-04",
+"pid":5012315,
+"pin":"6934-44-1917-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"MERZLAK RONALD M; MERZLAK, DAWN A/K/A; MERZLAK SANDRA DAWN",
+"new_owner":"MERZLAK RONALD M TRUSTEE; MERZLAK JOINT REVOCABLE TRUST MERZLAK SANDRA D TRUSTEE",
+"old_mail":"11188 BEARS DEN RD, MARSHALL, VA, 20115",
+"old_deed":[
+1723,
+1556
+],
+"new_deed":[
+1830,
+400
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DNTR: deed, no tax (family or entity transfer)"
+},
+{
+"date":"2026-12-04",
+"pid":5012451,
+"pin":"6935-64-8257-000",
+"site_addr":"7135 LEEDS MANOR RD",
+"change":"OWNER",
+"old_owner":"KEHL JASON ALAN; KEHL ERIN BROOKE",
+"new_owner":"THOMAS JOHN K; THOMAS FARRIS",
+"old_mail":"7135 LEEDS MANOR RD, MARSHALL, VA, 20115",
+"old_deed":[
+1596,
+344
+],
+"new_deed":[
+1830,
+2358
+],
+"sale_year":2026,
+"sale_price":770000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5012913,
+"pin":"6938-50-7907-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"O'CONNOR BRIAN D TRUSTEE O'CONNOR BRIAN D FAMILY TRUST",
+"new_owner":"PEHRSON CHRISTOPHER JAMES; ANAYA-SMITH AMY CHRISTINE",
+"old_mail":"5352 DIXONS MILL RD, MARSHALL, VA, 20115",
+"old_deed":[
+1781,
+595
+],
+"new_deed":[
+1830,
+2384
+],
+"sale_year":2026,
+"sale_price":3800000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5012926,
+"pin":"6938-61-5417-000",
+"site_addr":"5352 DIXONS MILL RD",
+"change":"OWNER",
+"old_owner":"O'CONNOR BRIAN D TRUSTEE O'CONNOR BRIAN D FAMILY TRUST",
+"new_owner":"PEHRSON CHRISTOPHER JAMES; ANAYA-SMITH AMY CHRISTINE",
+"old_mail":"5352 DIXONS MILL RD, MARSHALL, VA, 20115",
+"old_deed":[
+1781,
+595
+],
+"new_deed":[
+1830,
+2384
+],
+"sale_year":2026,
+"sale_price":3800000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5012996,
+"pin":"6939-86-8579-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"NORRIS JILL BUIT; BUIT, CATHRYN D TRUSTEE; BUIT FAMILY TRUST BUIT HARRY J III TRUSTEE",
+"new_owner":"NORRIS JON W TRUSTEE; NORRIS, JENNIFER V TRUSTEE; NORRIS INCOME ONLY TRUST; BUIT, HARRY J III TRUSTEE; BUIT, CATHRYN D TRUSTEE; BUIT FAMILY TRUST NORRIS J BUIT TRUSTEE",
+"old_mail":"3403 LISA CIR, WALDORF, MD, 20601",
+"old_deed":[
+1694,
+1748
+],
+"new_deed":[
+1830,
+283
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5013006,
+"pin":"6939-96-7937-000",
+"site_addr":"10559 MORELAND RD",
+"change":"OWNER",
+"old_owner":"NORRIS JILL BUIT; BUIT, CATHRYN D TRUSTEE; BUIT FAMILY TRUST BUIT HARRY J III TRUSTEE",
+"new_owner":"NORRIS JON W TRUSTEE; NORRIS, JENNIFER V TRUSTEE; NORRIS INCOME ONLY TRUST; BUIT, HARRY J III TRUSTEE; BUIT, CATHRYN D TRUSTEE; BUIT FAMILY TRUST NORRIS J BUIT TRUSTEE",
+"old_mail":"3403 LISA CIR, WALDORF, MD, 20601",
+"old_deed":[
+1694,
+1748
+],
+"new_deed":[
+1830,
+283
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5013144,
+"pin":"6944-27-0659-000",
+"site_addr":"7559 LEEDS MANOR RD",
+"change":"OWNER",
+"old_owner":"ELLIOTT EUGENE C; ELLIOTT CATHLEEN R",
+"new_owner":"ELLIOTT CATHLEEN R ELLIOTT EUGENE C TRUST TRUSTEE",
+"old_mail":"7561 LEEDS MANOR RD, MARSHALL, VA, 20115",
+"old_deed":[
+863,
+243
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"WILL: title passed by will"
+},
+{
+"date":"2026-12-04",
+"pid":5013602,
+"pin":"6945-88-7315-000",
+"site_addr":"6647 TURNING RUN LN",
+"change":"OWNER",
+"old_owner":"HARRIS RUSSELL DOUGLAS; HARRIS TAMI MICHELLE",
+"new_owner":"HARRIS RUSSELL DOUGLAS",
+"old_mail":"6647 TURNING RUN LN, MARSHALL, VA, 20115",
+"old_deed":[
+1513,
+1505
+],
+"new_deed":[
+1831,
+1567
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5013662,
+"pin":"6946-08-9917-000",
+"site_addr":"6160 JOHN BARTON PAYNE RD",
+"change":"OWNER",
+"old_owner":"HULL A EUGENE JR; HULL KAREN P",
+"new_owner":"HULL A EUGENE JR TRUSTEE; HULL FAMILY TRUST HULL KAREN P TRUSTEE",
+"old_mail":"6160 JOHN BARTON PAYNE RD, MARSHALL, VA, 20115",
+"old_deed":[
+1789,
+262
+],
+"new_deed":[
+1830,
+2239
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5014067,
+"pin":"6948-47-5527-000",
+"site_addr":"10266 HUME RD",
+"change":"OWNER",
+"old_owner":"WINE PHILIP E DDS MGMNT TRUST TRUSTEE; MOCHARY, MARY MANAGEMENT TRUST MOCHARY MARY TRUSTEE",
+"new_owner":"MOCHARY MARY TRUSTEE MOCHARY MARY MANAGEMENT TRUST",
+"old_mail":"PO BOX 995, MARSHALL, VA, 20116",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+1831,
+797
+],
+"sale_year":2026,
+"sale_price":915906,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5014360,
+"pin":"6953-58-5420-000",
+"site_addr":"9440 OLD WATERLOO RD",
+"change":"OWNER",
+"old_owner":"PHINNEY SONJA JEAN; JOHNSTON CRAIG R",
+"new_owner":"WYANT ABBY",
+"old_mail":"9440 WATERLOO RD, WARRENTON, VA, 20186",
+"old_deed":[
+1319,
+1451
+],
+"new_deed":[
+1830,
+618
+],
+"sale_year":2026,
+"sale_price":530000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5014446,
+"pin":"6953-88-4726-000",
+"site_addr":"9172 LEE HWY",
+"change":"OWNER",
+"old_owner":"HODGSON SUSAN S; NESTOR SALLYLEE S",
+"new_owner":"RW CUSTOM HOMES INC",
+"old_mail":"480 SCHODERER LN, SURF CITY, NJ, 8008",
+"old_deed":[
+244,
+1285
+],
+"new_deed":[
+1831,
+1076
+],
+"sale_year":2026,
+"sale_price":360000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5014558,
+"pin":"6954-59-5693-000",
+"site_addr":"7401 DUDIE RD",
+"change":"OWNER",
+"old_owner":"CRANDALL PATRICIA S TRUSTEE; CRANDALL, PATRICIA S REVOCABLE INTER VIVOS TRUST; CRANDALL, DAVID H REVOCABLE INTER VIVOS TRUST CRANDALL DAVID H TRUSTEE",
+"new_owner":"CRANDALL PATRICIA S; CRANDALL, PATRICIA S REV INTER VIVOS TRUST CRANDALL PATRICIA S TRUSTEE",
+"old_mail":"13124 MEMORY LN, FAIRFAX, VA, 22033",
+"old_deed":[
+1260,
+2099
+],
+"new_deed":[
+1831,
+849
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5015225,
+"pin":"6958-07-3475-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"KEYS CHRISTOPHER",
+"new_owner":"HACKETT PAUL J",
+"old_mail":"668 HOOKLINE CIRCLE, LOXAHATCHEE, FL, 33470",
+"old_deed":[
+1512,
+1524
+],
+"new_deed":[
+1830,
+1521
+],
+"sale_year":2026,
+"sale_price":250000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5015486,
+"pin":"6959-00-7267-000",
+"site_addr":"9713 CREST HILL RD",
+"change":"OWNER",
+"old_owner":"GREGG ROBIN ANN",
+"new_owner":"WILDS ROBIN GREGG",
+"old_mail":"6131 BARROS DRIVE, CENTREVILLE, VA, 20120",
+"old_deed":[
+855,
+1358
+],
+"new_deed":[
+1830,
+2139
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"CNFD: confirmation deed"
+},
+{
+"date":"2026-12-04",
+"pid":5015673,
+"pin":"6959-60-6882-000",
+"site_addr":"9226 MOUNTJOY RD",
+"change":"OWNER",
+"old_owner":"ARCHER EDWARD K",
+"new_owner":"ARCHER EDWARD KEVIN CO-TRUSTEE; ARCHER, EDWARD & WENDY TRUST ARCHER WENDY BRYSON CO-TRUSTEE",
+"old_mail":"9226 MOUNTJOY RD, MARSHALL, VA, 20115",
+"old_deed":[
+795,
+463
+],
+"new_deed":[
+1831,
+476
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DNTR: deed, no tax (family or entity transfer)"
+},
+{
+"date":"2026-12-04",
+"pid":5015797,
+"pin":"6959-95-2421-000",
+"site_addr":"9125 LAKE DANIEL RD",
+"change":"OWNER",
+"old_owner":"ROSENBLUM MICHAEL TRUSTEE; BAKHSH, ABDULLAH REHAB PHASEOLUS IRREVOCABLE TRUST",
+"new_owner":"ARMSTRONG JOHN F III; ARMSTRONG, CHRISTOPHER B; ARMSTRONG, PAIGE P; ARMSTRONG ELIZABETH B;",
+"old_mail":"9125 LAKE DANIEL RD, MARSHALL, VA, 20115",
+"old_deed":[
+1749,
+1480
+],
+"new_deed":[
+1831,
+1213
+],
+"sale_year":2026,
+"sale_price":2240000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5016375,
+"pin":"6962-78-7774-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"BUCK RUN CONTRACTING LLC",
+"new_owner":"KROLL KEVIN; KROLL DEBORAH",
+"old_mail":"6504 HOMEPLACE RD, MARSHALL, VA, 20115",
+"old_deed":[
+1828,
+219
+],
+"new_deed":[
+1830,
+67
+],
+"sale_year":2026,
+"sale_price":350000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5016866,
+"pin":"6966-10-7495-000",
+"site_addr":"6644 CARTERS RUN RD",
+"change":"OWNER",
+"old_owner":"MCEACHIN RICHARD L; MCEACHIN JENNIFER L",
+"new_owner":"MARCOTT DALENA; MARCOTT ERIK MICHAEL",
+"old_mail":"6644 CARTERS RUN RD, MARSHALL, VA, 20115",
+"old_deed":[
+1458,
+322
+],
+"new_deed":[
+1830,
+1495
+],
+"sale_year":2026,
+"sale_price":805000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5017317,
+"pin":"6969-46-5952-000",
+"site_addr":"5005 MILO ST",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"VALENZUELA RICARDO; QUIROGA ALEIDA",
+"old_mail":"11700 PLAZA AMERICA DR #500, RESTON, VA, 20190",
+"old_deed":[
+1817,
+1485
+],
+"new_deed":[
+1831,
+1516
+],
+"sale_year":2026,
+"sale_price":719595,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5017336,
+"pin":"6969-47-2052-000",
+"site_addr":"4285 LUNCEFORD LN",
+"change":"OWNER",
+"old_owner":"RHODES SHERRY D; YOWELL, LOIS E; YOWELL, LOIS L A/K/A; YOWELL, DONALD; RHODES SHERRY L A/K/A",
+"new_owner":"MASSON KATHRYN S",
+"old_mail":"PO BOX 235, MARSHALL, VA, 20116",
+"old_deed":[
+273,
+1380
+],
+"new_deed":[
+1830,
+2190
+],
+"sale_year":2026,
+"sale_price":460000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5017350,
+"pin":"6969-47-4001-000",
+"site_addr":"5008 MILO ST",
+"change":"OWNER",
+"old_owner":"OLD SALEM COMMUNITY DEVELOPMENT LLC",
+"new_owner":"JOST KENNETH L TRUSTEE JOST FAMILY TRUST DATED 05/01/2019",
+"old_mail":"9900 MAIN ST #500, FAIRFAX, VA, 22031",
+"old_deed":[
+1410,
+797
+],
+"new_deed":[
+1831,
+1489
+],
+"sale_year":2026,
+"sale_price":750000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5017360,
+"pin":"6969-47-5293-000",
+"site_addr":"8703 ANDERSON AVE",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"HICKS GEOFFREY K; HICKS MARYANN M",
+"old_mail":"11700 PLAZA AMERICA DR #500, RESTON, VA, 20190",
+"old_deed":[
+1817,
+1485
+],
+"new_deed":[
+1830,
+711
+],
+"sale_year":2026,
+"sale_price":710890,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5017362,
+"pin":"6969-47-5451-000",
+"site_addr":"8700 ANDERSON",
+"change":"OWNER",
+"old_owner":"OLD SALEM COMMUNITY DEVELOPMENT LLC",
+"new_owner":"MILLIKEN DONALD JAMES II; OTT MADELINE A",
+"old_mail":"9900 MAIN ST #500, FAIRFAX, VA, 22031",
+"old_deed":[
+1410,
+797
+],
+"new_deed":[
+1830,
+434
+],
+"sale_year":2026,
+"sale_price":709833,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5017366,
+"pin":"6969-47-6008-000",
+"site_addr":"5168 CARTERS CROSSING AVE",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"ASAD MOHAYYUDDIN; ASAD SAMEERA",
+"old_mail":"11700 PLAZA AMERICA DR #500, RESTON, VA, 20190",
+"old_deed":[
+1817,
+1485
+],
+"new_deed":[
+1831,
+819
+],
+"sale_year":2026,
+"sale_price":711510,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5017374,
+"pin":"6969-47-6404-000",
+"site_addr":"8696 ANDERSON AVE",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"GORDON ANDREW; FAZEKAS AMANDA",
+"old_mail":"11700 PLAZA AMERICA DR #500, RESTON, VA, 20190",
+"old_deed":[
+1811,
+758
+],
+"new_deed":[
+1830,
+988
+],
+"sale_year":2026,
+"sale_price":648580,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5017384,
+"pin":"6969-47-7073-000",
+"site_addr":"9016 PURYEAR PL",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"MALUKI RHODA; MBITHI JOB",
+"old_mail":"11700 PLAZA AMERICA DR #500, RESTON, VA, 20190",
+"old_deed":[
+1811,
+758
+],
+"new_deed":[
+1831,
+262
+],
+"sale_year":2026,
+"sale_price":644885,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5017385,
+"pin":"6969-47-7111-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"SUZUKI LEAH BETH",
+"old_mail":"11700 PLAZA AMERICA DR #500, RESTON, VA, 20190",
+"old_deed":[
+1811,
+758
+],
+"new_deed":[
+1831,
+310
+],
+"sale_year":2026,
+"sale_price":692115,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5017388,
+"pin":"6969-47-7376-000",
+"site_addr":"8693 ANDERSON AVE",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"RIGGIN MICHAEL; TURNER TAYLOR",
+"old_mail":"11700 PLAZA AMERICA DR #500, RESTON, VA, 20190",
+"old_deed":[
+1817,
+1485
+],
+"new_deed":[
+1830,
+839
+],
+"sale_year":2026,
+"sale_price":640335,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5017516,
+"pin":"6969-56-7498-000",
+"site_addr":"2594 BLUE RIDGE",
+"change":"OWNER",
+"old_owner":"OLD SALEM COMMUNITY DEVELOPMENT LLC",
+"new_owner":"HERNANDEZ JOSE EDGARD JR",
+"old_mail":"9900 MAIN ST #500, FAIRFAX, VA, 22031",
+"old_deed":[
+1410,
+797
+],
+"new_deed":[
+1830,
+1406
+],
+"sale_year":2026,
+"sale_price":830000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5018399,
+"pin":"6969-79-7738-000",
+"change":"NEW_PARCEL",
+"new_owner":"NEW SALEM LLC"
+},
+{
+"date":"2026-12-04",
+"pid":5018900,
+"pin":"6971-29-7427-000",
+"site_addr":"9558 SUMMER BREEZE RD",
+"change":"OWNER",
+"old_owner":"SIMPSON GREGORY E",
+"new_owner":"VIRGINIA SUMMER BREEZE ESTATE LLC",
+"old_mail":"970 CAPE MARCO DR #1205, MARCO ISLAND, FL, 34145",
+"old_deed":[
+1458,
+1737
+],
+"new_deed":[
+1831,
+845
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5019166,
+"pin":"6971-72-7691-000",
+"site_addr":"9787 LEES MILL RD",
+"change":"OWNER",
+"old_owner":"MEADE HENRY R; MEADE LOIS J",
+"new_owner":"COLEMAN KRISTIN MICHELLE",
+"old_mail":"9787 LEES MILL RD, WARRENTON, VA, 20186",
+"old_deed":[
+341,
+249
+],
+"new_deed":[
+1830,
+2425
+],
+"sale_year":2026,
+"sale_price":425000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5019544,
+"pin":"6974-37-4798-000",
+"site_addr":"7966 WELLINGTON DR",
+"change":"OWNER",
+"old_owner":"KLING BOBBY G TRUSTEE; KLING REV TRUST DATED 10/30/2024 KLING ANDREA E TRUSTEE",
+"new_owner":"MYNATT CHRISTOPHER MATTHEW; MYNATT VICTORIA FRANCIS",
+"old_mail":"7966 WELLINGTON DR, WARRENTON, VA, 20186",
+"old_deed":[
+1779,
+591
+],
+"new_deed":[
+1831,
+412
+],
+"sale_year":2026,
+"sale_price":1103000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5019569,
+"pin":"6974-46-5609-000",
+"site_addr":"7890 TRAFALGAR PL",
+"change":"OWNER",
+"old_owner":"MAGALHAES FELISBERTO",
+"new_owner":"MAGALHAES FELISBERTO J TRUSTEE MAGALHAES FELISBERTO J REV TRUST",
+"old_mail":"7890 TRAFALGAR PL, WARRENTON, VA, 20186",
+"old_deed":[
+1717,
+924
+],
+"new_deed":[
+1831,
+108
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5019582,
+"pin":"6974-47-5887-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SULLIVAN DON DEAN TRUSTEE; SULLIVAN, SANDRA C TRUSTEE; SULLIVAN, SANDRA C TRUST SULLIVAN DON DEAN TRUST",
+"new_owner":"BANK OF CLARKE SUCCR TRUSTEE SULLIVAN DON DEAN TRUST",
+"old_mail":"202 N LOUDON ST, WINCHESTER, VA, 22601",
+"old_deed":[
+1202,
+2105
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"WILL: title passed by will"
+},
+{
+"date":"2026-12-04",
+"pid":5019583,
+"pin":"6974-47-7874-000",
+"site_addr":"7845 WELLINGTON DR",
+"change":"OWNER",
+"old_owner":"SULLIVAN DON DEAN TRUSTEE; SULLIVAN, SANDRA C TRUSTEE; SULLIVAN, SANDRA C TRUST SULLIVAN DON DEAN TRUST",
+"new_owner":"BANK OF CLARKE SUCCR TRUSTEE SULLIVAN DON DEAN TRUST",
+"old_mail":"202 N LOUDON ST, WINCHESTER, VA, 22601",
+"old_deed":[
+1085,
+1373
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"WILL: title passed by will"
+},
+{
+"date":"2026-12-04",
+"pid":5019586,
+"pin":"6974-47-8636-000",
+"site_addr":"7835 WELLINGTON DR",
+"change":"OWNER",
+"old_owner":"LERUDIS RICHARD G; LERUDIS JULIE T",
+"new_owner":"PRICE KRISTEN B",
+"old_mail":"7835 WELLINGTON DR, WARRENTON, VA, 20186",
+"old_deed":[
+1721,
+845
+],
+"new_deed":[
+1830,
+2025
+],
+"sale_year":2026,
+"sale_price":1000000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5019665,
+"pin":"6974-66-4837-000",
+"site_addr":"9049 STONE CREST DR",
+"change":"OWNER",
+"old_owner":"BRUMMETT WILLIAM C; BRUMMETT ERIN B",
+"new_owner":"PAYNE JOHN STRICKLAND; WINES PAIGE",
+"old_mail":"9049 STONE CREST DR, WARRENTON, VA, 20186",
+"old_deed":[
+1587,
+2064
+],
+"new_deed":[
+1830,
+41
+],
+"sale_year":2026,
+"sale_price":850000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5019988,
+"pin":"6974-92-8846-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"FAUQUIER MEDICAL CENTER LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"14400 METCALF AVENUE, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1447,
+730
+],
+"new_deed":[
+1830,
+350
+],
+"sale_year":2026,
+"sale_price":70041800,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5020001,
+"pin":"6974-93-5520-000",
+"site_addr":"384 HOSPITAL DR",
+"change":"OWNER",
+"old_owner":"FAUQUIER MEDICAL CENTER LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"14400 METCALF AVENUE, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1447,
+743
+],
+"new_deed":[
+1830,
+350
+],
+"sale_year":2026,
+"sale_price":70041800,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5020002,
+"pin":"6974-93-5523-000",
+"site_addr":"382 HOSPITAL DR",
+"change":"OWNER",
+"old_owner":"FAUQUIER MEDICAL CENTER LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"14400 METCALF AVENUE, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1447,
+743
+],
+"new_deed":[
+1830,
+350
+],
+"sale_year":2026,
+"sale_price":70041800,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5020014,
+"pin":"6974-94-4431-000",
+"site_addr":"550 FROST AVE",
+"change":"OWNER",
+"old_owner":"FAUQUIER MEDICAL CENTER LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"14400 METCALF AVENUE, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1447,
+743
+],
+"new_deed":[
+1830,
+350
+],
+"sale_year":2026,
+"sale_price":70041800,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5020577,
+"pin":"6976-20-6149-000",
+"site_addr":"7724 CANNONBALL GATE RD",
+"change":"OWNER",
+"old_owner":"ROGERS ELIZABETH A",
+"new_owner":"ROGERS ELIZABETH A TRUSTEE ROGERS ELIZABETH A REV TRUST",
+"old_mail":"7724 CANNONBALL GATE RD, WARRENTON, VA, 20186",
+"old_deed":[
+1829,
+1241
+],
+"new_deed":[
+1830,
+370
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5020633,
+"pin":"6976-56-7548-000",
+"site_addr":"6287 OLD ZION RD",
+"change":"OWNER",
+"old_owner":"BRADLEY RUTH CARRADICE; BRADLEY JAMISON",
+"new_owner":"GERLITZKI JORDON; GERLITZKI ABIGAIL R",
+"old_mail":"6287 OLD ZION RD, WARRENTON, VA, 20187",
+"old_deed":[
+1787,
+48
+],
+"new_deed":[
+1830,
+2482
+],
+"sale_year":2026,
+"sale_price":435000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5020737,
+"pin":"6976-94-6225-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SUTLIFF THOMAS F; SUTLIFF, JEFFREY M; SUTLIFF, ELIZABETH; SUTLIFF JANELLE",
+"new_owner":"SUTLIFF THOMAS F TRUSTEE; SUTLIFF, THOMAS & JANELLE FAMILY REVOC TRUST; SUTLIFF, JEFFREY M; SUTLIFF, ELIZABETH SUTLIFF JANELLE L TRUSTEE",
+"old_mail":"120 BIG OAK DR, LURAY, VA, 22835",
+"old_deed":[
+1563,
+392
+],
+"new_deed":[
+1831,
+991
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DNTR: deed, no tax (family or entity transfer)"
+},
+{
+"date":"2026-12-04",
+"pid":5020968,
+"pin":"6978-70-8958-000",
+"site_addr":"5331 MERRY OAKS RD",
+"change":"OWNER",
+"old_owner":"GOULD AIDAN",
+"new_owner":"CORTES FLORES HECTOR MANUEL",
+"old_mail":"5331 MERRY OAKS RD, THE PLAINS, VA, 20198",
+"old_deed":[
+1741,
+1742
+],
+"new_deed":[
+1831,
+454
+],
+"sale_year":2026,
+"sale_price":477000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5021711,
+"pin":"6980-84-1596-000",
+"site_addr":"10383 OLD MARSH RD",
+"change":"OWNER",
+"old_owner":"DODSON SANDRA",
+"new_owner":"KILBY WESLEY B; KILBY LORRI D",
+"old_mail":"384 JAY ST, MURRELLS INLET, SC, 29576",
+"old_deed":[
+881,
+1380
+],
+"new_deed":[
+1831,
+933
+],
+"sale_year":2026,
+"sale_price":380000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5022154,
+"pin":"6981-98-6361-000",
+"site_addr":"9411 GREEN MEADOWS RD",
+"change":"OWNER",
+"old_owner":"SAYKALY CHRISTOPHER B; SAYKALY ELENA G",
+"new_owner":"BAZAN HERBERT PANTOJA",
+"old_mail":"9411 GREEN MEADOWS RD, WARRENTON, VA, 20187",
+"old_deed":[
+1381,
+175
+],
+"new_deed":[
+1830,
+543
+],
+"sale_year":2026,
+"sale_price":769000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5022552,
+"pin":"6983-15-6546-000",
+"site_addr":"8364 LEETON LAKE DR",
+"change":"OWNER",
+"old_owner":"CUNDIFF RICHARD CLARK; CUNDIFF STACY GEARING",
+"new_owner":"CUNDIFF RICHARD C TRUSTEE; CUNDIFF FAM TRUST DATED 05/15/2025 CUNDIFF STACY G TRUSTEE",
+"old_mail":"8364 LEETON LAKE DR, WARRENTON, VA, 20186",
+"old_deed":[
+1586,
+2082
+],
+"new_deed":[
+1831,
+1101
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5022794,
+"pin":"6983-65-0138-000",
+"site_addr":"8415 BENS LN",
+"change":"OWNER",
+"old_owner":"B F STEPHENS INC",
+"new_owner":"GREGORY DANIEL; GREGORY DIANNA",
+"old_mail":"4562 BROKEN HILLS RD, WARRENTON, VA, 20187",
+"old_deed":[
+1800,
+883
+],
+"new_deed":[
+1830,
+194
+],
+"sale_year":2026,
+"sale_price":749900,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5022908,
+"pin":"6983-74-2346-000",
+"site_addr":"8479 TURKEY RUN DR",
+"change":"OWNER",
+"old_owner":"HARRIS TRACEY A",
+"new_owner":"ARNDT TRACEY B; ARNDT CHRISTOPHER M",
+"old_mail":"8479 TURKEY RUN DR, WARRENTON, VA, 20187",
+"old_deed":[
+1465,
+525
+],
+"new_deed":[
+1831,
+976
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5023147,
+"pin":"6984-02-3781-000",
+"site_addr":"550 HOSPITAL DR",
+"change":"OWNER",
+"old_owner":"FAUQUIER MEDICAL CENTER LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"14400 METCALF AVENUE, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1447,
+743
+],
+"new_deed":[
+1830,
+350
+],
+"sale_year":2026,
+"sale_price":70041800,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5023163,
+"pin":"6984-02-4983-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"FAUQUIER MEDICAL CENTER LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"14400 METCALF AVENUE, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1447,
+730
+],
+"new_deed":[
+1830,
+350
+],
+"sale_year":2026,
+"sale_price":70041800,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5023221,
+"pin":"6984-02-8344-000",
+"site_addr":"17 QUARTERPOLE CT",
+"change":"OWNER",
+"old_owner":"BYRD DAVID; BYRD PAMELA",
+"new_owner":"KAHNG JENNIFER N; BERTSCHE ROBERT JM",
+"old_mail":"17 QUARTERPOLE CT, WARRENTON, VA, 20186",
+"old_deed":[
+1423,
+87
+],
+"new_deed":[
+1830,
+1754
+],
+"sale_year":2026,
+"sale_price":480000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5023239,
+"pin":"6984-03-2517-000",
+"site_addr":"500 HOSPITAL DR",
+"change":"OWNER",
+"old_owner":"FAUQUIER MEDICAL CENTER LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"14400 METCALF AVENUE, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1447,
+739
+],
+"new_deed":[
+1830,
+350
+],
+"sale_year":2026,
+"sale_price":70041800,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5023242,
+"pin":"6984-03-6140-000",
+"site_addr":"253 VETERANS DR",
+"change":"OWNER",
+"old_owner":"FAUQUIER MEDICAL CENTER LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"14400 METCALF AVENUE, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1447,
+743
+],
+"new_deed":[
+1830,
+350
+],
+"sale_year":2026,
+"sale_price":70041800,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5023402,
+"pin":"6984-07-1133-000",
+"site_addr":"193 DOVER RD",
+"change":"OWNER",
+"old_owner":"WHITT JAMES A JR TRUSTEE WHITT DANA D TRUSTEE",
+"new_owner":"PETTIT ROBERT C",
+"old_mail":"2961 SAND BEND RD, VIRGINIA BEACH, VA, 23456",
+"old_deed":[
+1760,
+486
+],
+"new_deed":[
+1831,
+84
+],
+"sale_year":2026,
+"sale_price":675000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5023700,
+"pin":"6984-13-0071-000",
+"site_addr":"210 WEST SHIRLEY AVE",
+"change":"OWNER",
+"old_owner":"FAUQUIER MEDICAL CENTER LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"14400 METCALF AVENUE, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1447,
+743
+],
+"new_deed":[
+1830,
+350
+],
+"sale_year":2026,
+"sale_price":70041800,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5023978,
+"pin":"6984-19-0230-000",
+"site_addr":"419 DENNING CT",
+"change":"OWNER",
+"old_owner":"AIKEN CLINTON",
+"new_owner":"RUSH JAMES A; RUSH AMANDA L",
+"old_mail":"419 DENNING CT, WARRENTON, VA, 20186",
+"old_deed":[
+1697,
+247
+],
+"new_deed":[
+1831,
+235
+],
+"sale_year":2026,
+"sale_price":429900,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5025134,
+"pin":"6984-35-7119-000",
+"site_addr":"186 CHELSEA DR",
+"change":"OWNER",
+"old_owner":"EVERETT PATRICIA G",
+"new_owner":"EVERETT PATRICIA G TRUSTEE EVERETT REV TRUST DATED 11/08/2026",
+"old_mail":"186 CHELSEA DR, WARRENTON, VA, 20186",
+"old_deed":[
+1379,
+605
+],
+"new_deed":[
+1830,
+372
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5025686,
+"pin":"6984-43-0503-000",
+"site_addr":"13 CULPEPER ST",
+"change":"OWNER",
+"old_owner":"STORY WALTER E",
+"new_owner":"PIERCE CONNIE STORY; STORY DIANA C",
+"old_mail":"2122 WHITHORN HILL, JEFFERSONTON, VA, 22724",
+"old_deed":[
+1477,
+2160
+],
+"new_deed":[
+1830,
+1758
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5025880,
+"pin":"6984-44-7675-000",
+"site_addr":"148 HAITI ST",
+"change":"OWNER",
+"old_owner":"MCCRAY MARYANNA; CARTER, THELMA A/K/A; CARTER, THELMA V A/K/A; CARTER, THELMA VIRGINIA A/K/A; YATES, JEREMY; TERRY, SHANICE; SANKER THELMA",
+"new_owner":"HOME INVEST LLC",
+"old_mail":"105 SWINDON DR, MCDONOUGH, GA, 30253",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+1831,
+258
+],
+"sale_year":2026,
+"sale_price":40000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5025921,
+"pin":"6984-45-0635-000",
+"site_addr":"88 JOHN E MANN ST",
+"change":"OWNER",
+"old_owner":"DEVITO VINCENT D",
+"new_owner":"LAMB JOSIAH; LAMB GRACE SUZANNE",
+"old_mail":"88 JOHN E MANN ST, WARRENTON, VA, 20186",
+"old_deed":[
+934,
+1537
+],
+"new_deed":[
+1830,
+821
+],
+"sale_year":2026,
+"sale_price":425000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5026555,
+"pin":"6984-54-3888-000",
+"site_addr":"197 HIGH ST",
+"change":"DEED_REF",
+"old_owner":"LAMBORNE CLAIRE DEGUISE",
+"new_owner":"LAMBORNE CLAIRE DEGUISE",
+"old_mail":"197 HIGH ST, WARRENTON, VA, 20186",
+"old_deed":[
+1273,
+2320
+],
+"new_deed":[
+926,
+1528
+],
+"sale_year":2001,
+"sale_price":230000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5027646,
+"pin":"6984-77-6226-000",
+"site_addr":"419 HOLIDAY CT",
+"change":"OWNER",
+"old_owner":"419 HOLIDAY COURT MOB LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"FAUQUIER MEDICAL CENTER LLC, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1763,
+2164
+],
+"new_deed":[
+1830,
+366
+],
+"sale_year":2026,
+"sale_price":5067700,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5028050,
+"pin":"6984-99-6795-000",
+"site_addr":"7373 COMFORT INN DR",
+"change":"OWNER",
+"old_owner":"WARRENTON EVENT CENTER LLC",
+"new_owner":"7373 COMFORT INN LLC",
+"old_mail":"8665 SUDLEY RD # 311, MANASSAS, VA, 20110",
+"old_deed":[
+1778,
+1405
+],
+"new_deed":[
+1830,
+732
+],
+"sale_year":2026,
+"sale_price":1750000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5028143,
+"pin":"6985-11-2481-000",
+"site_addr":"677 FOXCROFT RD",
+"change":"OWNER",
+"old_owner":"LINDSEY ROBERT WAYNE; LINDSEY SHELIA ANN",
+"new_owner":"LINDSEY SHELIA ANN",
+"old_mail":"677 FOXCROFT RD, WARRENTON, VA, 20186",
+"old_deed":[
+1408,
+1606
+],
+"new_deed":[
+1408,
+1606
+],
+"sale_year":2012,
+"sale_price":312000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5028234,
+"pin":"6985-30-3179-005",
+"site_addr":"712B CEDAR CREST DR",
+"change":"OWNER",
+"old_owner":"EARL ROBIN",
+"new_owner":"CHRISTIAN EVELYN L; ROSENBERG LOGAN MARK",
+"old_mail":"712B CEDAR CREST DR, WARRENTON, VA, 20186",
+"old_deed":[
+1723,
+641
+],
+"new_deed":[
+1831,
+1412
+],
+"sale_year":2026,
+"sale_price":320000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5028556,
+"pin":"6985-40-6881-000",
+"site_addr":"771 CHERRY TREE LN",
+"change":"OWNER",
+"old_owner":"SMS INVESTMENT GROUP INC",
+"new_owner":"MUSE LINDSAY",
+"old_mail":"15425 ADMIRAL BAKER CIR, HAYMARKET, VA, 20169",
+"old_deed":[
+1818,
+153
+],
+"new_deed":[
+1830,
+1930
+],
+"sale_year":2026,
+"sale_price":469999,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5028769,
+"pin":"6985-64-8797-000",
+"site_addr":"7115 CHESTERFIELD DR",
+"change":"OWNER",
+"old_owner":"PINKERTON JOANNE STUART REVOC TRUST TRUSTEE",
+"new_owner":"NORTON JEFFREY CROSWELL; NORTON KAYLA",
+"old_mail":"REES BROOME PC, TYSONS CORNER, VA, 22182",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+1830,
+2106
+],
+"sale_year":2026,
+"sale_price":735000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5029042,
+"pin":"6985-82-8725-000",
+"site_addr":"7222 MARR DR",
+"change":"OWNER",
+"old_owner":"HAYES JAMES T",
+"new_owner":"HAYES ELIZABETH",
+"old_mail":"7222 MARR DR, WARRENTON, VA, 20187",
+"old_deed":[
+676,
+557
+],
+"new_deed":[
+1826,
+1624
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"TDD: transfer-on-death deed recorded"
+},
+{
+"date":"2026-12-04",
+"pid":5029277,
+"pin":"6985-93-8394-000",
+"site_addr":"6412 LANCASTER DR",
+"change":"OWNER",
+"old_owner":"GARRETSON RUTH J TRUSTEE GARRETSON RUTH J REVOCABLE TRUST",
+"new_owner":"FRITZ GARY MACK; FRITZ TERESA MAUREEN",
+"old_mail":"6412 LANCASTER DR, WARRENTON, VA, 20187",
+"old_deed":[
+1802,
+429
+],
+"new_deed":[
+1830,
+1402
+],
+"sale_year":2026,
+"sale_price":630000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5030152,
+"pin":"6989-98-0572-000",
+"site_addr":"4209 PICKETT ST",
+"change":"OWNER",
+"old_owner":"MCNICHOL LAURA",
+"new_owner":"MCNICHOL LAURA TRUSTEE MCNICHOL LAURA ANNE REV TRUST",
+"old_mail":"4209 PICKETT ST, THE PLAINS, VA, 20198",
+"old_deed":[
+1823,
+376
+],
+"new_deed":[
+1831,
+1186
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5030999,
+"pin":"6993-11-4306-000",
+"site_addr":"8532 MEETZE RD",
+"change":"OWNER",
+"old_owner":"CHARLES & LARA PHILLIPS FAMILY LLC",
+"new_owner":"BOLTON JONATHAN A; BOLTON NICOLE",
+"old_mail":"9124 GREEN RD, WARRENTON, VA, 20187",
+"old_deed":[
+1743,
+1267
+],
+"new_deed":[
+1830,
+520
+],
+"sale_year":2026,
+"sale_price":3000000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5031943,
+"pin":"6994-66-2938-000",
+"site_addr":"7518 SUNCREST DR",
+"change":"OWNER",
+"old_owner":"BOYD RICHARD M; BOYD DENISE L",
+"new_owner":"BOYD WILLIAM A; BOYD WILLIAM ALLEN A/K/A",
+"old_mail":"7518 SUNCREST DR, WARRENTON, VA, 20187",
+"old_deed":[
+496,
+551
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"HAFD: heirship affidavit recorded"
+},
+{
+"date":"2026-12-04",
+"pid":5032001,
+"pin":"6994-69-9203-000",
+"site_addr":"7398 TERRANOVA DR",
+"change":"OWNER",
+"old_owner":"RAMPY RANDALL GRANT TRUSTEE RAMPY RANDALL GRANT LIVING TRUST",
+"new_owner":"PIEREMAN CHRISTOPHER SEAN; LAMANSKY KAITLYN SARA",
+"old_mail":"7398 TERRANOVA DR, WARRENTON, VA, 20187",
+"old_deed":[
+1817,
+75
+],
+"new_deed":[
+1830,
+596
+],
+"sale_year":2026,
+"sale_price":662500,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5032088,
+"pin":"6994-99-1568-000",
+"site_addr":"7487 CEDAR KNOLLS DR",
+"change":"OWNER",
+"old_owner":"REYNOLDS PETER F; REYNOLDS KATHRYN M",
+"new_owner":"REYNOLDS PETER FRANCIS CO-TRUSTEE; REYNOLDS FAMILY TRUST REYNOLDS KATHRYN MARIE CO-TRUSTEE",
+"old_mail":"7487 CEDAR KNOLLS DR, WARRENTON, VA, 20187",
+"old_deed":[
+601,
+909
+],
+"new_deed":[
+1830,
+1365
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DNTR: deed, no tax (family or entity transfer)"
+},
+{
+"date":"2026-12-04",
+"pid":5032201,
+"pin":"6995-03-2949-000",
+"site_addr":"6444 LANCASTER DR",
+"change":"OWNER",
+"old_owner":"JONES SABRINA LYNN",
+"new_owner":"BROCCA DEREK; URRUTIA MICHELLE",
+"old_mail":"6444 LANCASTER DR, WARRENTON, VA, 20187",
+"old_deed":[
+1748,
+831
+],
+"new_deed":[
+1830,
+2456
+],
+"sale_year":2026,
+"sale_price":670000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5032221,
+"pin":"6995-03-8216-000",
+"site_addr":"7195 SURRY CT",
+"change":"OWNER",
+"old_owner":"KO KO TIN; SWE YU YU",
+"new_owner":"KO KO TIN TRUSTEE; TIN & YUYU TRUST DATED 09/18/2026 SWE YU YU TRUSTEE",
+"old_mail":"7195 SURRY CT, WARRENTON, VA, 20187",
+"old_deed":[
+1724,
+9
+],
+"new_deed":[
+1830,
+489
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5032332,
+"pin":"6995-15-1995-000",
+"site_addr":"6458 AIRLIE RD",
+"change":"OWNER",
+"old_owner":"LAKESIDE HOMES LLC",
+"new_owner":"DOYLE BRENTON E TRUSTEE; DOYLE FAMILY TRUST DOYLE SHELBYROSE TRUSTEE",
+"old_mail":"PO BOX 861601, WARRENTON, VA, 20187",
+"old_deed":[
+1789,
+1865
+],
+"new_deed":[
+1831,
+333
+],
+"sale_year":2026,
+"sale_price":2354356,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5032796,
+"pin":"6995-66-5308-000",
+"site_addr":"7054 HI ROCK RIDGE RD",
+"change":"OWNER",
+"old_owner":"DOYLE BRENTON TRUSTEE; DOYLE FAMILY TRUST DATED 1/13/25 DOYLE SHELBYROSE TRUSTEE",
+"new_owner":"DINSMORE DANIEL JR; DINSMORE PAULA",
+"old_mail":"7054 HI ROCK RIDGE RD, WARRENTON, VA, 20187",
+"old_deed":[
+1783,
+942
+],
+"new_deed":[
+1831,
+287
+],
+"sale_year":2026,
+"sale_price":930000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5032851,
+"pin":"6995-71-3229-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"RIDER RUTH B TRUSTEE RIDER RUTH B DECL OF TRUST",
+"new_owner":"RIDER RUTH B DECL OF TRUST TRUSTEE",
+"old_mail":"PO BOX 1067, WARRENTON, VA, 20188",
+"old_deed":[
+1767,
+2300
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"WILL: title passed by will"
+},
+{
+"date":"2026-12-04",
+"pid":5032852,
+"pin":"6995-71-3560-000",
+"site_addr":"5638 DUMFRIES RD",
+"change":"OWNER",
+"old_owner":"RIDER RUTH B TRUSTEE RIDER RUTH B DECL OF TRUST",
+"new_owner":"RIDER RUTH B DECL OF TRUST TRUSTEE",
+"old_mail":"PO BOX 1067, WARRENTON, VA, 20188",
+"old_deed":[
+1767,
+2300
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"WILL: title passed by will"
+},
+{
+"date":"2026-12-04",
+"pid":5032864,
+"pin":"6995-72-2092-000",
+"site_addr":"7278 MOSS LN",
+"change":"OWNER",
+"old_owner":"JONES NICK ARTHUR; JONES, JEFFREY MATTHEW; JONES DONALD SCOTT",
+"new_owner":"POLOZ SERGII; POLOZ DARIA",
+"old_mail":"21632 LIVERPOOL ST, ASHBURN, VA, 20147",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+1830,
+1255
+],
+"sale_year":2026,
+"sale_price":625000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5032992,
+"pin":"6995-82-7706-000",
+"site_addr":"7250 GRAYS MILL RD",
+"change":"OWNER",
+"old_owner":"BYNAKER JERI LYNN; BYNAKER ROBERT ALPHEUS",
+"new_owner":"BYNAKER ROBERT ALPHEUS TRUSTEE; R&J BYNAKER TRUST BYNAKER JERI LYNN TRUSTEE",
+"old_mail":"7250 GRAYS MILL RD, WARRENTON, VA, 20187",
+"old_deed":[
+1383,
+833
+],
+"new_deed":[
+1830,
+1550
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DNTR: deed, no tax (family or entity transfer)"
+},
+{
+"date":"2026-12-04",
+"pid":5033144,
+"pin":"6995-89-2285-066",
+"site_addr":"6744 STREAM VIEW LN",
+"change":"OWNER",
+"old_owner":"FERRARA JOYCE M TRUSTEE FERRARA JOYCE M LIVING TRUST",
+"new_owner":"BOHACEK THOMAS TRUSTEE BOHACEK THOMAS LIVING TRUST",
+"old_mail":"6744 STREAM VIEW LN, WARRENTON, VA, 20187",
+"old_deed":[
+1811,
+2099
+],
+"new_deed":[
+1831,
+1180
+],
+"sale_year":2026,
+"sale_price":575000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5033247,
+"pin":"6995-93-1161-000",
+"site_addr":"7231 GRAYS MILL RD",
+"change":"OWNER",
+"old_owner":"SHEPHERD WILLIAM M JR; SHEPHERD KIMBERLY S",
+"new_owner":"RENOVATION COORDINATION LLC; WEBUYHOUSES.COM VA D/B/A",
+"old_mail":"7231 GRAYS MILL RD, WARRENTON, VA, 20187",
+"old_deed":[
+1099,
+1285
+],
+"new_deed":[
+1831,
+1217
+],
+"sale_year":2026,
+"sale_price":406100,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5033446,
+"pin":"6996-37-1074-000",
+"site_addr":"6212 OLD BUST HEAD RD",
+"change":"OWNER",
+"old_owner":"BREWER BUFORD DAVID; BREWER PATRICIA P",
+"new_owner":"BREWER BUFORD DAVID",
+"old_mail":"6212 OLD BUST HEAD RD, BROAD RUN, VA, 20137",
+"old_deed":[
+476,
+92
+],
+"new_deed":[
+476,
+92
+],
+"sale_year":1984,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5034001,
+"pin":"6997-80-4790-000",
+"site_addr":"6108 BROWNING LN",
+"change":"OWNER",
+"old_owner":"BROWN GREGORY L D; BROWN CATHARINA H",
+"new_owner":"BROWN GREGORY L D TRUSTEE; BROWN REV TRUST DATED 11/20/2026 BROWN CATHARINA H TRUSTEE",
+"old_mail":"6108 BROWNING LN, BROAD RUN, VA, 20137",
+"old_deed":[
+839,
+789
+],
+"new_deed":[
+1831,
+549
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DNTR: deed, no tax (family or entity transfer)"
+},
+{
+"date":"2026-12-04",
+"pid":5034079,
+"pin":"6999-07-0337-000",
+"site_addr":"6451 MAIN ST",
+"change":"OWNER",
+"old_owner":"BOARD OF TRUSTEES; THE UNITED METHODIST CHURCH INC OF THE VIRGINIA ANNUAL CONFERENCE OF",
+"new_owner":"THE PLAINS TOWN FUND",
+"old_mail":"PO BOX 5606, GLEN ALLEN, VA, 23058",
+"old_deed":[
+1787,
+710
+],
+"new_deed":[
+1831,
+612
+],
+"sale_year":2026,
+"sale_price":600000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5034096,
+"pin":"6999-07-3789-000",
+"site_addr":"6307 LEE ST",
+"change":"OWNER",
+"old_owner":"CARROLL MARGARET MACMAHON",
+"new_owner":"CARROLL MARGARET MACMAHON TRUSTEE CARROLL MARGARET M REV LVG TRUST",
+"old_mail":"PO BOX 1314, MIDDLEBURG, VA, 20118",
+"old_deed":[
+1789,
+482
+],
+"new_deed":[
+1830,
+1860
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5034362,
+"pin":"7000-88-7945-000",
+"site_addr":"3665 CREELS LN",
+"change":"OWNER",
+"old_owner":"ALLY PROSPER LLC",
+"new_owner":"PANZER DAVID SAMUEL; KARDELL NICOLE GUIGNON",
+"old_mail":"659 PULLMAN PLACE, GAITHERSBURG, MD, 20877",
+"old_deed":[
+1486,
+1110
+],
+"new_deed":[
+1830,
+405
+],
+"sale_year":2026,
+"sale_price":3450000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5035111,
+"pin":"7805-77-7852-000",
+"site_addr":"13538 UNION CHURCH RD",
+"change":"OWNER",
+"old_owner":"RECTOR ROBERT",
+"new_owner":"RECTOR ROBERT J; RECTOR BRANDI N",
+"old_mail":"13538 UNION CHURCH RD, SUMERDUCK, VA, 22742",
+"old_deed":[
+1776,
+15
+],
+"new_deed":[
+1830,
+496
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5035733,
+"pin":"7809-78-6301-104",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"WAGNER JEFF",
+"new_owner":"SPECTRAQ LLC",
+"old_mail":"5348 CHRISTA CT, WARRENTON, VA, 20187",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5035735,
+"pin":"7809-78-6301-106",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"RAUCH KARL",
+"new_owner":"WAGNER JEFF; DAWDLE LLC D/B/A",
+"old_mail":"541 MT OLIVE RD, FREDERICKSBURG, VA, 22406",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5035738,
+"pin":"7809-78-6301-113",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"MCINTIRE JOHN",
+"new_owner":"CROSBY DAVID",
+"old_mail":"2308 CONTEST LN, HAYMARKET, VA, 20169",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5035739,
+"pin":"7809-78-6301-115",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"MCINTIRE JOHN",
+"new_owner":"KRAPOVICKY BRUCE",
+"old_mail":"2308 CONTEST LN, HAYMARKET, VA, 20169",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5035747,
+"pin":"7809-78-6301-207",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"PARMALEE DANIEL",
+"new_owner":"WEIR-JONES TOBY; AMBITIOUS AVIATION D/B/A",
+"old_mail":"3401 SOUTHAMPTON DR, JEFFERSONTON, VA, 22724",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5035793,
+"pin":"7809-79-8404-012",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"FLAVIN PAT",
+"new_owner":"MCINTIRE JOHN",
+"old_mail":"5439 BANTRY CT, WOODBRIDGE, VA, 22193",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5035795,
+"pin":"7809-79-8404-014",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"TIPPETT CHUCK",
+"new_owner":"FLAVIN PAT",
+"old_mail":"7566 FRYTOWN RD, WARRENTON, VA, 20187",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5035880,
+"pin":"7814-11-8359-000",
+"site_addr":"14554 SNAKE CASTLE RD",
+"change":"DEED_REF",
+"old_owner":"BAKER GREGGORY TRUSTEE BAKER GREGGORY LIVING TRUST",
+"new_owner":"BAKER GREGGORY TRUSTEE BAKER GREGGORY LIVING TRUST",
+"old_mail":"14554 SNAKE CASTLE RD, SUMERDUCK, VA, 22742",
+"old_deed":[
+1829,
+886
+],
+"new_deed":[
+1831,
+904
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5036066,
+"pin":"7815-27-8264-000",
+"site_addr":"13452 SILVER HILL RD",
+"change":"OWNER",
+"old_owner":"ANGELL KAREN J",
+"new_owner":"DUBY KAREN A TRUSTEE DUBY KAREN A LIVING TRUST",
+"old_mail":"13452 SILVER HILL RD, SUMERDUCK, VA, 22742",
+"old_deed":[
+706,
+831
+],
+"new_deed":[
+1830,
+190
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DNTR: deed, no tax (family or entity transfer)"
+},
+{
+"date":"2026-12-04",
+"pid":5036400,
+"pin":"7816-35-0828-000",
+"site_addr":"13019 SILVER CLOUD RD",
+"change":"OWNER",
+"old_owner":"SCOTT MARY ELIZABETH",
+"new_owner":"CANTEY QUENTEN L",
+"old_mail":"PO BOX 525, CALVERTON, VA, 20138",
+"old_deed":[
+520,
+346
+],
+"new_deed":[
+1830,
+2306
+],
+"sale_year":2026,
+"sale_price":350000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5036709,
+"pin":"7817-30-6871-000",
+"site_addr":"4407 WHITETAIL LN",
+"change":"OWNER",
+"old_owner":"RAZAVI ALI TRUSTEE; RAZAVI, ALI & MARIA REV LVG TRUST RAZAVI MARIA TRUSTEE",
+"new_owner":"NEIL DAVID R; NEIL LISA L",
+"old_mail":"4407 WHITETAIL LN, BEALETON, VA, 22712",
+"old_deed":[
+1797,
+1238
+],
+"new_deed":[
+1831,
+1326
+],
+"sale_year":2026,
+"sale_price":890000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5036930,
+"pin":"7817-84-8257-000",
+"site_addr":"12350 ROSELAWN LN",
+"change":"OWNER",
+"old_owner":"NIDELL KEVIN PATRICK",
+"new_owner":"MINOR CRAIG MICHAEL; MINOR AMANDA",
+"old_mail":"12350 ROSELAWN LN, MIDLAND, VA, 22728",
+"old_deed":[
+1697,
+1890
+],
+"new_deed":[
+1831,
+58
+],
+"sale_year":2026,
+"sale_price":500000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5037769,
+"pin":"7827-06-9827-000",
+"site_addr":"12238 ELK RUN CHURCH RD",
+"change":"DEED_REF",
+"old_owner":"GRIFFITH BETTY J",
+"new_owner":"GRIFFITH BETTY J",
+"old_mail":"12238 ELK RUN CHURCH RD, MIDLAND, VA, 22728",
+"old_deed":[
+1807,
+1462
+],
+"new_deed":[
+1808,
+771
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"TDD: transfer-on-death deed recorded"
+},
+{
+"date":"2026-12-04",
+"pid":5038158,
+"pin":"7829-48-2404-000",
+"site_addr":"10825 SHENANDOAH PATH",
+"change":"OWNER",
+"old_owner":"ALAKROUSH MOSHER",
+"new_owner":"ALAKROUSH MOSHER MURAD-HANNA; ALAKROUSH IVANA",
+"old_mail":"10825 SHENANDOAH PATH, CATLETT, VA, 20119",
+"old_deed":[
+1542,
+1048
+],
+"new_deed":[
+1830,
+1891
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5038346,
+"pin":"7836-23-3602-000",
+"site_addr":"13198 SILLAMON RD",
+"change":"OWNER",
+"old_owner":"HUMPHRIES RONALD F TRUSTEE; HUMPHRIES LIVING TRUST HUMPHRIES JANET M TRUSTEE",
+"new_owner":"HIRMER PAYTON; HIRMER ZACHARY JR",
+"old_mail":"13198 SILLAMON RD, GOLDVEIN, VA, 22720",
+"old_deed":[
+1474,
+2282
+],
+"new_deed":[
+1831,
+111
+],
+"sale_year":2026,
+"sale_price":650000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5038615,
+"pin":"7838-03-4975-000",
+"site_addr":"3220 COURTNEY SCHOOL RD",
+"change":"OWNER",
+"old_owner":"ROGERS CARROLL",
+"new_owner":"ROGERS BART S",
+"old_mail":"3220 COURTNEY SCHOOL RD, MIDLAND, VA, 22728",
+"old_deed":[
+1741,
+409
+],
+"new_deed":[
+1831,
+979
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"CNFD: confirmation deed"
+},
+{
+"date":"2026-12-04",
+"pid":5039143,
+"pin":"7847-86-5309-000",
+"site_addr":"1433 AQUIA RD",
+"change":"OWNER",
+"old_owner":"SEITZ JUDITH D TRUSTEE SEITZ LAWRENCE J & JUDITH D LVG TRUST",
+"new_owner":"SEITZ JUDITH D",
+"old_mail":"1433 AQUIA RD, MIDLAND, VA, 22728",
+"old_deed":[
+1374,
+1638
+],
+"new_deed":[
+1831,
+1302
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5039557,
+"pin":"7900-15-3330-000",
+"site_addr":"5387 HERDLAND LN",
+"change":"OWNER",
+"old_owner":"DORSCHNER KEITH W; DORSCHNER KAREN ELIZABETH",
+"new_owner":"DORSCHNER KEITH W TRUSTEE; DORSCHNER FARM TRUST DORSCHNER KAREN E TRUSTEE",
+"old_mail":"5387 HERDLAND LN, MIDLAND, VA, 22728",
+"old_deed":[
+1789,
+1919
+],
+"new_deed":[
+1830,
+912
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5039566,
+"pin":"7900-25-7848-000",
+"site_addr":"5333 HERDLAND LN",
+"change":"OWNER",
+"old_owner":"DORSCHNER KAREN E; DORSCHNER KEITH W",
+"new_owner":"DORSCHNER KEITH W TRUSTEE; DORSCHNER FARM TRUST DORSCHNER KAREN E TRUSTEE",
+"old_mail":"5387 HERLAND LN, MIDLAND, VA, 22728",
+"old_deed":[
+1790,
+1649
+],
+"new_deed":[
+1830,
+914
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5039977,
+"pin":"7901-25-6960-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"DINGUS DAIRUS W; DINGUS RACHEL ANN",
+"new_owner":"DINGUS STEVEN RANDALL; DINGUS, ZACHARY THOMAS; DINGUS, NICHOLAS TANNER; DINGUS JEFFREY DEE",
+"old_mail":"9045 OLD HICKORY CT, MANASSAS, VA, 20110",
+"old_deed":[
+236,
+542
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"WILL: title passed by will"
+},
+{
+"date":"2026-12-04",
+"pid":5040005,
+"pin":"7901-35-9127-000",
+"site_addr":"9565 WOODBROOK LN",
+"change":"OWNER",
+"old_owner":"SCRIVENER JAMES MICHAEL AUGUSTINE; SCRIVENER CHIARA",
+"new_owner":"SCRIVENER JAMES TRUSTEE; SCRIVENER REVOCABLE TRUST SCRIVENER CHIARA TRUSTEE",
+"old_mail":"9565 WOODBROOK LN, MIDLAND, VA, 22728",
+"old_deed":[
+1763,
+879
+],
+"new_deed":[
+1830,
+1
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5040182,
+"pin":"7901-80-8980-000",
+"site_addr":"9976 MEETZE RD",
+"change":"OWNER",
+"old_owner":"JOLLEY PAUL B SR; JOLLEY PAUL B JR",
+"new_owner":"JOLLEY PAUL B JR",
+"old_mail":"9976 MEETZE RD, MIDLAND, VA, 22728",
+"old_deed":[
+1681,
+409
+],
+"new_deed":[
+1681,
+409
+],
+"sale_year":2021,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5040651,
+"pin":"7903-96-8303-000",
+"site_addr":"8297 SQUIRES LN",
+"change":"OWNER",
+"old_owner":"COLVIN BRITT C; COLVIN DOROTHEA THOMAS",
+"new_owner":"DOTSON ARIANNA B",
+"old_mail":"8297 SQUIRES LN, WARRENTON, VA, 20187",
+"old_deed":[
+641,
+1011
+],
+"new_deed":[
+1830,
+2210
+],
+"sale_year":2026,
+"sale_price":595000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5041565,
+"pin":"7905-43-8214-000",
+"site_addr":"5317 FORREST CT",
+"change":"OWNER",
+"old_owner":"POWER KRISTA B; POWER JOHN G",
+"new_owner":"HECKATHORN SCOTT; HECKATHORN CAMILLA",
+"old_mail":"5317 FORREST CT, WARRENTON, VA, 20187",
+"old_deed":[
+1712,
+1261
+],
+"new_deed":[
+1831,
+1270
+],
+"sale_year":2026,
+"sale_price":760000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5041632,
+"pin":"7905-47-5724-000",
+"site_addr":"5213 BEVERLY CT",
+"change":"OWNER",
+"old_owner":"DAMTEY YAW DANSO; KWARTENG ATAA",
+"new_owner":"DANSO-DAMTEY YAW; DAMTEY ATAA KWARTENG",
+"old_mail":"5213 BEVERLY CT, WARRENTON, VA, 20187",
+"old_deed":[
+1630,
+1758
+],
+"new_deed":[
+1831,
+867
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"CNFD: confirmation deed"
+},
+{
+"date":"2026-12-04",
+"pid":5041754,
+"pin":"7905-55-3869-000",
+"site_addr":"7067 KELLY RD",
+"change":"OWNER",
+"old_owner":"REINHARD JOHN; REINHARD ALEXANDRA",
+"new_owner":"GILES ELLIOTT E; GILES BLAIR KATHERINE",
+"old_mail":"7067 KELLY RD, WARRENTON, VA, 20187",
+"old_deed":[
+1120,
+1345
+],
+"new_deed":[
+1830,
+1722
+],
+"sale_year":2026,
+"sale_price":815000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5041884,
+"pin":"7905-60-5362-000",
+"site_addr":"5177 ALBRECHT LN",
+"change":"OWNER",
+"old_owner":"CROFFORD KIRSTEN M; BARNHART PETER A",
+"new_owner":"NAVARRETE CAMPOS CARLOS VICENTE; NAVARRETE MARTINEZ YENY CAROLINA",
+"old_mail":"5177 ALBRECHT LN, WARRENTON, VA, 20187",
+"old_deed":[
+1725,
+570
+],
+"new_deed":[
+1830,
+470
+],
+"sale_year":2026,
+"sale_price":585000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5041886,
+"pin":"7905-60-6239-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"CROFFORD KIRSTEN M; BARNHART PETER A",
+"new_owner":"NAVARRETE CAMPOS CARLOS VICENTE; NAVARRETE MARTINEZ YENY CAROLINA",
+"old_mail":"5177 ALBRECHT LN, WARRENTON, VA, 20187",
+"old_deed":[
+1725,
+570
+],
+"new_deed":[
+1830,
+470
+],
+"sale_year":2026,
+"sale_price":585000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5042010,
+"pin":"7905-68-1693-000",
+"site_addr":"6705 KELLY RD",
+"change":"OWNER",
+"old_owner":"EWALD CHRISTOPHER K; EWALD NICOLE C",
+"new_owner":"SANCHEZ ADAN E; FAIRCHILD VANESSA R",
+"old_mail":"6705 KELLY RD, WARRENTON, VA, 20187",
+"old_deed":[
+1427,
+1770
+],
+"new_deed":[
+1831,
+1189
+],
+"sale_year":2026,
+"sale_price":685000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5042039,
+"pin":"7905-70-0019-000",
+"site_addr":"5151 ALBRECHT LN",
+"change":"OWNER",
+"old_owner":"ANDERSON JUSTIN",
+"new_owner":"PLOWMAN ERIC D",
+"old_mail":"5151 ALBRECHT LN, WARRENTON, VA, 20187",
+"old_deed":[
+1372,
+1410
+],
+"new_deed":[
+1831,
+814
+],
+"sale_year":2026,
+"sale_price":265000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5042272,
+"pin":"7905-84-8761-000",
+"site_addr":"7139 MEADOW LN",
+"change":"OWNER",
+"old_owner":"WILLIAMS WAYNE T; WILLIAMS SANDRA L",
+"new_owner":"WILLIAMS SANDRA L",
+"old_mail":"7139 MEADOW LN, WARRENTON, VA, 20187",
+"old_deed":[
+611,
+915
+],
+"new_deed":[
+611,
+915
+],
+"sale_year":1989,
+"sale_price":161000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5042656,
+"pin":"7906-06-9297-000",
+"site_addr":"6304 GEORGETOWN RD",
+"change":"OWNER",
+"old_owner":"6304 GEORGETOWN ROAD LLC",
+"new_owner":"BROWN NATALIE T",
+"old_mail":"9716 BRENTSVILLE RD, MANASSAS, VA, 20112",
+"old_deed":[
+1792,
+1296
+],
+"new_deed":[
+1830,
+1856
+],
+"sale_year":2026,
+"sale_price":1700000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5042954,
+"pin":"7906-35-1448-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"MCPHERSON GARY; MCPHERSON LYNDA",
+"new_owner":"MCPHERSON LYNDA",
+"old_mail":"5294 FARRINGTON LN, BROAD RUN, VA, 20137",
+"old_deed":[
+1497,
+197
+],
+"new_deed":[
+1497,
+197
+],
+"sale_year":2015,
+"sale_price":190000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5043005,
+"pin":"7906-48-4990-000",
+"site_addr":"5221 MOUNTAIN VIEW DR",
+"change":"OWNER",
+"old_owner":"HERNANDEZ LINSEY MARIE; HERNANDEZ DAVID E",
+"new_owner":"CONREY MICHELLE",
+"old_mail":"5221 MOUNTAIN VIEW DR, BROAD RUN, VA, 20137",
+"old_deed":[
+1742,
+1366
+],
+"new_deed":[
+1830,
+1576
+],
+"sale_year":2026,
+"sale_price":1085000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5043527,
+"pin":"7907-73-5374-000",
+"site_addr":"5731 BEVERLEYS MILL RD",
+"change":"OWNER",
+"old_owner":"WISER WANDA G TRUSTEE; WISER, WANDA G TRUST WISER GEORGE T CREDIT SHELTER TRUST",
+"new_owner":"WISER WANDA G TRUSTEE WISER WANDA G TRUST",
+"old_mail":"5731 BEVERLEYS MILL RD, BROAD RUN, VA, 20137",
+"old_deed":[
+1646,
+1335
+],
+"new_deed":[
+1831,
+1163
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5043535,
+"pin":"7907-74-8999-000",
+"site_addr":"5647 BEVERLEYS MILL RD",
+"change":"OWNER",
+"old_owner":"WISER WANDA G TRUSTEE; WISER, WANDA G TRUST WISER GEORGE T CREDIT SHELTER TRUST",
+"new_owner":"WISER WANDA G TRUSTEE WISER GEORGE T CREDIT SHELTER TRUST",
+"old_mail":"5731 BEVERLEYS MILL RD, BROAD RUN, VA, 20137",
+"old_deed":[
+1646,
+1063
+],
+"new_deed":[
+1831,
+1210
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5043819,
+"pin":"7909-83-6330-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"BODY RICHARD H; BODY ELLEN L",
+"new_owner":"VIRGINIA OUTDOORS FOUNDATION",
+"old_mail":"12 LOCKWOOD DR, FREDERICKSBURG, VA, 22405",
+"old_deed":[
+347,
+666
+],
+"new_deed":[
+1830,
+375
+],
+"sale_year":2026,
+"sale_price":415000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5044518,
+"pin":"7914-15-3685-000",
+"site_addr":"7786 OVERBROOK DR",
+"change":"OWNER",
+"old_owner":"MONAHAN CONNOR; MONAHAN ANASTASIA JUNE",
+"new_owner":"MONAHAN ANASTASIA JUNE",
+"old_mail":"7786 OVERBROOK DR, CATLETT, VA, 20119",
+"old_deed":[
+1772,
+2043
+],
+"new_deed":[
+1772,
+2043
+],
+"sale_year":2024,
+"sale_price":775000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5045013,
+"pin":"7915-02-9292-000",
+"site_addr":"3104 LAKE WESLEY CT",
+"change":"OWNER",
+"old_owner":"NICHOLS THEODORE A; HEPPLER, JOSEPH MICHAEL; NICHOLS JUDITH",
+"new_owner":"MCCALL PATRICK; MCCALL VIRGINIA",
+"old_mail":"3104 LAKE WESLEY CT, WARRENTON, VA, 20187",
+"old_deed":[
+1545,
+994
+],
+"new_deed":[
+1830,
+539
+],
+"sale_year":2026,
+"sale_price":780000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5045350,
+"pin":"7915-15-0124-000",
+"site_addr":"4863 POINT RD",
+"change":"OWNER",
+"old_owner":"HENNEY JOSEPH; HENNEY AMANDA",
+"new_owner":"LEE ROBERT S; LEE PAULA R",
+"old_mail":"4863 POINT RD, WARRENTON, VA, 20187",
+"old_deed":[
+1637,
+968
+],
+"new_deed":[
+1830,
+1783
+],
+"sale_year":2026,
+"sale_price":1037500,
+"note":"DOA: deed of assumption"
+},
+{
+"date":"2026-12-04",
+"pid":5045395,
+"pin":"7915-16-4096-000",
+"site_addr":"6766 LAKE ANNE CT",
+"change":"OWNER",
+"old_owner":"RILEY BETTY S TRUST TRUSTEE",
+"new_owner":"RAPCZYNSKI DANIEL; RAPCZYNSKI MARY",
+"old_mail":"635 MORRIS PL NE, WASHINGTON, DC, 20002",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+1830,
+1342
+],
+"sale_year":2026,
+"sale_price":715000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5045599,
+"pin":"7915-26-1741-000",
+"site_addr":"7047 WINTERGREEN CT",
+"change":"OWNER",
+"old_owner":"HARPER CHRISTOPHER BRIAN; TANNER JENNIFER ELAINE",
+"new_owner":"HARPER CHRISTOPHER BRIAN TRUSTEE; JTH & CBH REVOCABLE LIVING TRUST HARPER JENNIFER TANNER TRUSTEE",
+"old_mail":"7047 WINTERGREEN CT, WARRENTON, VA, 20187",
+"old_deed":[
+1524,
+937
+],
+"new_deed":[
+1830,
+1018
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5045720,
+"pin":"7915-34-0573-000",
+"site_addr":"7174 SHEPHERDSTOWN RD",
+"change":"OWNER",
+"old_owner":"ANDERSON MARGARET S; ANDERSON WILLIAM M",
+"new_owner":"ANDERSON WILLIAM M TRUSTEE; ANDERSON, MARGARET S TRUSTEE; ANDERSON, MARGARET S REV LVG TRUST ANDERSON WILLIAM M REV LVG TRUST;",
+"old_mail":"7174 SHEPHERDSTOWN RD, WARRENTON, VA, 20187",
+"old_deed":[
+1818,
+1050
+],
+"new_deed":[
+1830,
+2284
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DNTR: deed, no tax (family or entity transfer)"
+},
+{
+"date":"2026-12-04",
+"pid":5045896,
+"pin":"7915-41-6723-000",
+"site_addr":"4327 SOUTH STARCCREST DR",
+"change":"OWNER",
+"old_owner":"KROSKIE MICHAEL A; KROSKIE MALINDA M",
+"new_owner":"JARA ALEXIS; JARA AIMEE ELIZABETH",
+"old_mail":"4327 S STARCREST DR, WARRENTON, VA, 20187",
+"old_deed":[
+717,
+659
+],
+"new_deed":[
+1831,
+382
+],
+"sale_year":2026,
+"sale_price":639000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5046736,
+"pin":"7916-38-1969-000",
+"site_addr":"6243 COVEY RD",
+"change":"DEED_REF",
+"old_owner":"SCHENCK MARK; CARPENTER CANDICE",
+"new_owner":"SCHENCK MARK; CARPENTER CANDICE",
+"old_mail":"6243 COVEY RD, WARRENTON, VA, 20187",
+"old_deed":[
+1530,
+1854
+],
+"new_deed":[
+1830,
+645
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-04",
+"pid":5046939,
+"pin":"7920-09-7303-000",
+"site_addr":"10118 WESTWOOD RD",
+"change":"OWNER",
+"old_owner":"PERRY JONATHAN M; CARTER STEPHANIE",
+"new_owner":"CARTER STEPHANIE A",
+"old_mail":"10118 WESTWOOD RD, CATLETT, VA, 20119",
+"old_deed":[
+1616,
+600
+],
+"new_deed":[
+1830,
+1117
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"QC: quitclaim deed"
+},
+{
+"date":"2026-12-04",
+"pid":5047094,
+"pin":"7920-85-9358-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"BLACKWELL CASSANDRA D",
+"new_owner":"BLACKWELL MICHELLE B ; BLACKWELL, JOHN MITCH; BLACKWELL, JOHN MITCHELL JR A/K/A; BLACKWELL, JOHN M A/K/A; BLACKWELL MICHELLE BERNICE A/K/A",
+"old_mail":"3708 FAIRFIELD LN, WOODBRIDGE, VA, 22193",
+"old_deed":[
+1076,
+600
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2025,
+"sale_price":0,
+"note":"HAFD: heirship affidavit recorded"
+},
+{
+"date":"2026-12-04",
+"pid":5047164,
+"pin":"7921-11-2714-000",
+"site_addr":"9749 WESTWOOD RD",
+"change":"OWNER",
+"old_owner":"GREATHOUSE JAMES E",
+"new_owner":"SIDDIQUE AKBAR",
+"old_mail":"9749 WESTWOOD RD, CATLETT, VA, 20119",
+"old_deed":[
+711,
+1384
+],
+"new_deed":[
+1830,
+1881
+],
+"sale_year":2026,
+"sale_price":655000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5047322,
+"pin":"7922-72-7797-000",
+"site_addr":"3552 CATLETT RD",
+"change":"OWNER",
+"old_owner":"CATLETT HOMESTEAD LLC",
+"new_owner":"MARSHALL TROY D; MARSHALL NIKKI L",
+"old_mail":"PO BOX 294, CATLETT, VA, 20119",
+"old_deed":[
+1645,
+2438
+],
+"new_deed":[
+1830,
+2132
+],
+"sale_year":2026,
+"sale_price":1200000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5047557,
+"pin":"7922-91-5975-000",
+"site_addr":"9256 PROSPECT AVE",
+"change":"OWNER",
+"old_owner":"MONROE MARC II; MONROE ELIZABETH",
+"new_owner":"MONROE MARC S II TRUSTEE; MONROE HERITAGE TRUST MONROE ELIZABETH F TRUSTEE",
+"old_mail":"9256 PROSPECT AVE, CATLETT, VA, 20119",
+"old_deed":[
+1579,
+2042
+],
+"new_deed":[
+1830,
+908
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5047953,
+"pin":"7924-12-6166-000",
+"site_addr":"7787 GREENWICH RD",
+"change":"OWNER",
+"old_owner":"AHMED SHARIF U; AHMED SHARMIN R",
+"new_owner":"S&S GREEN FARM LLC; AHMED, SHARMIN R MEMBER; AHMED SHARIF UDDIN MEMBER",
+"old_mail":"7787 GREENWICH RD, CATLETT, VA, 20119",
+"old_deed":[
+1764,
+1063
+],
+"new_deed":[
+1831,
+802
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5048013,
+"pin":"7924-15-8606-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"CHICKERING JONATHAN J",
+"new_owner":"CHICKERING JONATHAN J TRUSTEE; CHICKERING REVOCABLE LIVING TRUST CHICKERING LINDSAY M TRUSTEE",
+"old_mail":"7621 GREENWICH RD, NOKESVILLE, VA, 20181",
+"old_deed":[
+992,
+1133
+],
+"new_deed":[
+1830,
+287
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5048016,
+"pin":"7924-15-9555-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"CHICKERING JONATHAN J",
+"new_owner":"CHICKERING JONATHAN J TRUSTEE; CHICKERING REVOCABLE LIVING TRUST CHICKERING LINDSAY M TRUSTEE",
+"old_mail":"7621 GREENWICH RD, NOKESVILLE, VA, 20181",
+"old_deed":[
+992,
+1133
+],
+"new_deed":[
+1830,
+287
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5048061,
+"pin":"7924-22-7266-000",
+"site_addr":"4174 DUMFRIES RD",
+"change":"OWNER",
+"old_owner":"SHEFFIELD HOWARD DUANE; SHEFFIELD BETTY SUE MAY",
+"new_owner":"HAWKINS BETTY LEIGH",
+"old_mail":"4174 DUMFRIES RD, CATLETT, VA, 20119",
+"old_deed":[
+607,
+1649
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"WILL: title passed by will"
+},
+{
+"date":"2026-12-04",
+"pid":5048276,
+"pin":"7925-05-3535-000",
+"site_addr":"4022 WILKES CT",
+"change":"OWNER",
+"old_owner":"FROST TIMOTHY; ZELENKO CINDY",
+"new_owner":"FROST TIMOTHY EUGENE TRUSTEE; FROST LVG TRUST DATED 11/24/2026 ZELENKO CINDY TRUSTEE",
+"old_mail":"4022 WILKES CT, WARRENTON, VA, 20187",
+"old_deed":[
+1655,
+925
+],
+"new_deed":[
+1831,
+610
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DNTR: deed, no tax (family or entity transfer)"
+},
+{
+"date":"2026-12-04",
+"pid":5048446,
+"pin":"7925-15-1191-000",
+"site_addr":"3571 SUTHERLAND CT",
+"change":"OWNER",
+"old_owner":"BLACKMAN FREDERICK C",
+"new_owner":"DEKRAKER MARIELA; DEKRAKER WILLIAM",
+"old_mail":"3571 SUTHERLAND CT, WARRENTON, VA, 20187",
+"old_deed":[
+1617,
+1426
+],
+"new_deed":[
+1831,
+1542
+],
+"sale_year":2026,
+"sale_price":535000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5048642,
+"pin":"7930-11-8700-000",
+"site_addr":"10739 BRISTERSBURG RD",
+"change":"OWNER",
+"old_owner":"NAMMACK CARLA DELACROIX",
+"new_owner":"NAMMACK CARLA D TRUSTEE NAMMACK REVOCABLE LIVING TRUST",
+"old_mail":"10739 BRISTERSBURG RD, CATLETT, VA, 20119",
+"old_deed":[
+1381,
+169
+],
+"new_deed":[
+1830,
+2413
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5048948,
+"pin":"7932-31-8561-000",
+"site_addr":"8085 WALNUT BRANCH LN",
+"change":"OWNER",
+"old_owner":"MONROE MARC STEPHEN JR; MONROE ELIZABETH FRANCES",
+"new_owner":"MONROE MARC S II TRUSTEE; MONROE HERITAGE TRUST MONROE ELIZABETH F TRUSTEE",
+"old_mail":"8085 WALNUT BRANCH LN, CATLETT, VA, 20119",
+"old_deed":[
+1661,
+2108
+],
+"new_deed":[
+1830,
+910
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049274,
+"pin":"6889-73-1723-000",
+"site_addr":"8059 MCKAY ST",
+"change":"OWNER",
+"old_owner":"RICHMOND AMERICAN HOMES OF VIRGINIA INC",
+"new_owner":"SAAB OSAMA TAREK",
+"old_mail":"1875 CAMPUS COMMONS DR STE 100, RESTON, VA, 20191",
+"old_deed":[
+1694,
+1269
+],
+"new_deed":[
+1831,
+167
+],
+"sale_year":2026,
+"sale_price":789999,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049352,
+"pin":"6889-64-6823-000",
+"site_addr":"2083 SPRINGVALE DR LOT #L94",
+"change":"OWNER",
+"old_owner":"RICHMOND AMERICAN HOMES OF VIRGINIA INC",
+"new_owner":"PARILLO DOMINICK JOSEPH; PARILLO ALEXANDRA LEIGH",
+"old_mail":"1875 CAMPUS COMMONS DR STE 100, RESTON, VA, 20191",
+"old_deed":[
+1694,
+1269
+],
+"new_deed":[
+1830,
+1370
+],
+"sale_year":2026,
+"sale_price":769999,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049584,
+"pin":"6984-03-5275-000",
+"site_addr":"253 VETERANS DR",
+"change":"OWNER",
+"old_owner":"253 VETERANS DRIVE MOB LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"14400 METCALF AVE, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1763,
+2025
+],
+"new_deed":[
+1830,
+358
+],
+"sale_year":2026,
+"sale_price":1395700,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049585,
+"pin":"6984-02-3782-000",
+"site_addr":"550 HOSPITAL DR",
+"change":"OWNER",
+"old_owner":"550 HOSPITAL DRIVE MOB LLC",
+"new_owner":"HSP FAUQUIER HEALTH LLC",
+"old_mail":"14400 METCALF AVE, OVERLAND PARK, KS, 66223",
+"old_deed":[
+1763,
+2256
+],
+"new_deed":[
+1830,
+362
+],
+"sale_year":2026,
+"sale_price":7429300,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049664,
+"pin":"6899-01-4780-000",
+"site_addr":"3079 BOWENS RUN RD",
+"change":"OWNER",
+"old_owner":"SCHOOLHOUSE ROAD LLC",
+"new_owner":"MARONDA HOMES OF VIRGINIA LLC",
+"old_mail":"PO BOX 861601, WARRENTON, VA, 20187",
+"old_deed":[
+1719,
+1533
+],
+"new_deed":[
+1830,
+1236
+],
+"sale_year":2026,
+"sale_price":550000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049668,
+"pin":"6899-01-9920-000",
+"site_addr":"6322 PITCHER CT",
+"change":"OWNER",
+"old_owner":"MARONDA HOMES OF VIRGINIA LLC",
+"new_owner":"EINKAUF COREY BLAKE; EINKAUF STEPHANIE ANN",
+"old_mail":"7051 HEATHCOTE VILLAGE WAY, GAINESVILLE, VA, 20155",
+"old_deed":[
+1815,
+1263
+],
+"new_deed":[
+1830,
+1066
+],
+"sale_year":2026,
+"sale_price":822085,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049670,
+"pin":"6899-02-7000-000",
+"site_addr":"6330 PITCHER CT",
+"change":"OWNER",
+"old_owner":"MARONDA HOMES OF VIRGINIA LLC",
+"new_owner":"PORTILLO-RAMOS HERBERTH MAURICIO",
+"old_mail":"7051 HEATHCOTE VILLAGE WAY, GAINESVILLE, VA, 20155",
+"old_deed":[
+1816,
+15
+],
+"new_deed":[
+1831,
+686
+],
+"sale_year":2026,
+"sale_price":720270,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049676,
+"pin":"6899-02-8851-000",
+"site_addr":"3019 BOWENS RUN RD",
+"change":"OWNER",
+"old_owner":"SCHOOLHOUSE ROAD LLC",
+"new_owner":"MARONDA HOMES OF VIRGINIA LLC",
+"old_mail":"PO BOX 861601, WARRENTON, VA, 20187",
+"old_deed":[
+1719,
+1533
+],
+"new_deed":[
+1830,
+1236
+],
+"sale_year":2026,
+"sale_price":550000,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049847,
+"pin":"6984-61-5131-000",
+"site_addr":"96 BALL PL",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"SANCHEZ MARTINEZ OBED; GONZALEZ SEGUNDO ALICIA",
+"old_mail":"3926 PENDER DR STE 200, FAIRFAX, VA, 22030",
+"old_deed":[
+1823,
+1995
+],
+"new_deed":[
+1830,
+938
+],
+"sale_year":2026,
+"sale_price":768845,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049848,
+"pin":"6984-61-5034-000",
+"site_addr":"102 BALL PL",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"FARHAT FAHIM; ALIZADA FAHRIYA",
+"old_mail":"3926 PENDER DR STE 200, FAIRFAX, VA, 22030",
+"old_deed":[
+1824,
+1513
+],
+"new_deed":[
+1830,
+2363
+],
+"sale_year":2026,
+"sale_price":773080,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049863,
+"pin":"6984-61-3171-000",
+"site_addr":"93 BALL PL",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"BENAMARA JUSTINA",
+"old_mail":"3926 PENDER DR STE 200, FAIRFAX, VA, 22030",
+"old_deed":[
+1824,
+215
+],
+"new_deed":[
+1830,
+1904
+],
+"sale_year":2026,
+"sale_price":744050,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049864,
+"pin":"6984-61-3177-000",
+"site_addr":"89 BALL PL",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"OORBEEK WILLIAM RICHARD",
+"old_mail":"3926 PENDER DR STE 200, FAIRFAX, VA, 22030",
+"old_deed":[
+1823,
+1302
+],
+"new_deed":[
+1830,
+1404
+],
+"sale_year":2026,
+"sale_price":777265,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049867,
+"pin":"6984-61-4363-000",
+"site_addr":"73 BALL PL",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"BELL WILLIAM A TRUSTEE; BELL, WILLIAM A &; BELL, CATHY L FAMILY TRUST BELL CATHY L TRUSTEE;",
+"old_mail":"3926 PENDER DR STE 200, FAIRFAX, VA, 22030",
+"old_deed":[
+1824,
+1513
+],
+"new_deed":[
+1831,
+620
+],
+"sale_year":2026,
+"sale_price":746980,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049868,
+"pin":"6984-61-4388-000",
+"site_addr":"67 BALL PL",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"ARBOGAST ANTHONY DOUGLAS; RAMA PAIGE ALEXIS",
+"old_mail":"3926 PENDER DR STE 200, FAIRFAX, VA, 22030",
+"old_deed":[
+1823,
+1302
+],
+"new_deed":[
+1830,
+573
+],
+"sale_year":2026,
+"sale_price":768420,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5049879,
+"pin":"7906-41-0942-000",
+"site_addr":"5341 HILLSIDE DR",
+"change":"OWNER",
+"old_owner":"RW CUSTOM HOMES INC",
+"new_owner":"WILSON ROBERT JR; WILSON CARLEIGH",
+"old_mail":"11424 OLD MORGANSBURG RD, BEALETON, VA, 22712",
+"old_deed":[
+1770,
+1582
+],
+"new_deed":[
+1830,
+5
+],
+"sale_year":2026,
+"sale_price":1038855,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":5050592,
+"pin":"6035-52-9538-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"THOMAS PHILLIP SWING DECL OF TRUST TRUSTEE",
+"new_owner":"NAJIM ALI M TRUSTEE NAJIM ALI M FAMILY LIVING TRUST",
+"old_mail":"PO BOX 300, MIDDLEBURG, VA, 20118",
+"old_deed":[
+520,
+30
+],
+"new_deed":[
+1831,
+1569
+],
+"sale_year":2026,
+"sale_price":360000,
+"note":""
+},
+{
 "date":"2026-11-16",
 "pid":5001206,
 "pin":"6000-42-9534-000",
