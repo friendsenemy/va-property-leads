@@ -1,5 +1,47 @@
 [
 {
+"date":"2026-12-04",
+"pid":684164833,
+"pin":"2 41",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"GUIDRY TRAVIS J & MELANIE E",
+"new_owner":"CAMP JOHN W & HALL; ASHBY G",
+"old_mail":"20794 RIDGE ROAD, COLONIAL BEACH, VA, 22443",
+"old_deed":[
+951,
+1610
+],
+"new_deed":[
+860,
+553
+],
+"sale_year":0,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-04",
+"pid":1159242790,
+"pin":"2 41B",
+"site_addr":"20794 RIDGE ROAD",
+"change":"OWNER",
+"old_owner":"CAMP JOHN W & HALL; ASHBY G",
+"new_owner":"GUIDRY TRAVIS J & MELANIE E",
+"old_mail":"141 WATERVIEW POINT, COLONIAL BEACH, VA, 22443",
+"old_deed":[
+860,
+553
+],
+"new_deed":[
+951,
+1610
+],
+"sale_year":0,
+"sale_price":0,
+"note":""
+},
+{
 "date":"2026-12-02",
 "pid":1104628634,
 "pin":"3 39A",
