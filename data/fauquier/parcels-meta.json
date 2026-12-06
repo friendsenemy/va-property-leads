@@ -3,7 +3,7 @@
  "non_parcel_rows": 243,
  "duplicate_polygons": 51,
  "parcels": 36034,
- "generated_at": "2026-12-05T17:27:57+00:00",
+ "generated_at": "2026-12-06T17:26:12+00:00",
  "source": "https://services.arcgis.com/oAoeYJ1kqmAwcEC2/arcgis/rest/services/Tax_Parcels_DL/FeatureServer/0",
  "county": "Fauquier",
  "state": "VA",
