@@ -8608,6 +8608,22 @@
     "person_id": "9065295"
   },
   {
+    "full_name": "Jeanne Pruett",
+    "first_name": "Jeanne",
+    "last_name": "Pruett",
+    "middle_name": "",
+    "date_of_death": "",
+    "date_of_birth": "",
+    "age": null,
+    "city": "",
+    "state": "",
+    "obituary_url": "https://www.legacy.com/person/jeanne-pruett-63054002",
+    "obituary_text": "",
+    "survived_by": "",
+    "source": "Legacy.com/county/king-george-county",
+    "person_id": "63054002"
+  },
+  {
     "full_name": "Nolan Prince Sr.",
     "first_name": "Nolan",
     "last_name": "Prince",
@@ -8944,22 +8960,6 @@
     "person_id": "17548893"
   },
   {
-    "full_name": "Haloti Ngata",
-    "first_name": "Haloti",
-    "last_name": "Ngata",
-    "middle_name": "",
-    "date_of_death": "",
-    "date_of_birth": "",
-    "age": null,
-    "city": "",
-    "state": "",
-    "obituary_url": "https://www.legacy.com/person/haloti-ngata-63008019",
-    "obituary_text": "",
-    "survived_by": "",
-    "source": "Legacy.com/county/king-george-county",
-    "person_id": "63008019"
-  },
-  {
     "full_name": "Videll Mavis NELSON",
     "first_name": "Videll",
     "last_name": "NELSON",
@@ -9280,22 +9280,6 @@
     "person_id": "17319836"
   },
   {
-    "full_name": "Paul McGuinness",
-    "first_name": "Paul",
-    "last_name": "McGuinness",
-    "middle_name": "",
-    "date_of_death": "",
-    "date_of_birth": "",
-    "age": null,
-    "city": "",
-    "state": "",
-    "obituary_url": "https://www.legacy.com/person/paul-mcguinness-63007692",
-    "obituary_text": "",
-    "survived_by": "",
-    "source": "Legacy.com/county/king-george-county",
-    "person_id": "63007692"
-  },
-  {
     "full_name": "Bill McDougal",
     "first_name": "Bill",
     "last_name": "McDougal",
@@ -9310,6 +9294,22 @@
     "survived_by": "",
     "source": "Legacy.com/county/king-george-county",
     "person_id": "52311539"
+  },
+  {
+    "full_name": "Paul McCandless",
+    "first_name": "Paul",
+    "last_name": "McCandless",
+    "middle_name": "",
+    "date_of_death": "",
+    "date_of_birth": "",
+    "age": null,
+    "city": "",
+    "state": "",
+    "obituary_url": "https://www.legacy.com/person/paul-mccandless-63051312",
+    "obituary_text": "",
+    "survived_by": "",
+    "source": "Legacy.com/county/king-george-county",
+    "person_id": "63051312"
   },
   {
     "full_name": "DONTE W. McCREARY",
@@ -12816,6 +12816,22 @@
     "person_id": "38912684"
   },
   {
+    "full_name": "Thomas Begay",
+    "first_name": "Thomas",
+    "last_name": "Begay",
+    "middle_name": "",
+    "date_of_death": "",
+    "date_of_birth": "",
+    "age": null,
+    "city": "",
+    "state": "",
+    "obituary_url": "https://www.legacy.com/person/thomas-begay-63053691",
+    "obituary_text": "",
+    "survived_by": "",
+    "source": "Legacy.com/county/king-george-county",
+    "person_id": "63053691"
+  },
+  {
     "full_name": "Charles Beckham Sr",
     "first_name": "Charles",
     "last_name": "Beckham",
@@ -13422,21 +13438,5 @@
     "survived_by": "",
     "source": "Legacy.com/county/king-george-county",
     "person_id": "29984552"
-  },
-  {
-    "full_name": "RS",
-    "first_name": "RS",
-    "last_name": "",
-    "middle_name": "",
-    "date_of_death": "",
-    "date_of_birth": "",
-    "age": null,
-    "city": "",
-    "state": "",
-    "obituary_url": "https://www.legacy.com/person/revie-sorey-63008648",
-    "obituary_text": "",
-    "survived_by": "",
-    "source": "Legacy.com/county/king-george-county",
-    "person_id": "63008648"
   }
 ]
