@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-11T01:55:24+00:00",
- "index_built_at": "2026-12-11T01:55:22+00:00",
+ "generated_at": "2026-12-12T01:51:10+00:00",
+ "index_built_at": "2026-12-12T01:51:07+00:00",
  "county": "Fauquier",
  "state": "VA",
  "parcels_indexed": 36034,
- "leads": 799,
- "lead_parcels": 1072,
+ "leads": 800,
+ "lead_parcels": 1073,
  "classes": {
   "E2": 93,
-  "E1": 55,
-  "W2": 501,
-  "W1": 150
+  "E1": 54,
+  "W2": 504,
+  "W1": 149
  },
  "class_parcels": {
-  "W2": 701,
-  "E1": 88,
-  "W1": 176,
+  "W2": 704,
+  "E1": 87,
+  "W1": 175,
   "E2": 107
  },
  "class_labels": {
