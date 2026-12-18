@@ -1968,6 +1968,22 @@
     "person_id": "61630665"
   },
   {
+    "full_name": "Mary Fedak",
+    "first_name": "Mary",
+    "last_name": "Fedak",
+    "middle_name": "",
+    "date_of_death": "2026",
+    "date_of_birth": "1932",
+    "age": 94,
+    "city": "King George",
+    "state": "VA",
+    "obituary_url": "https://www.legacy.com/person/mary-fedak-63137781",
+    "obituary_text": "Mary W. Fedak, 94, of King George, Virginia, passed away peacefully at her home under hospice care on Monday, December 14, 2026. Born May 4, 1932, in Wilkes-Barre, Pennsylvania, she was the daughter of the late Andrew and Mary Coulter. Mary was an avid reader and a devoted wife, mother,...",
+    "survived_by": "",
+    "source": "Legacy.com/county/king-george-county",
+    "person_id": "63137781"
+  },
+  {
     "full_name": "LELAND C. FISCHBACH",
     "first_name": "LELAND",
     "last_name": "FISCHBACH",
@@ -9360,22 +9376,6 @@
     "person_id": "32047668"
   },
   {
-    "full_name": "Jeanne Pruett",
-    "first_name": "Jeanne",
-    "last_name": "Pruett",
-    "middle_name": "",
-    "date_of_death": "",
-    "date_of_birth": "",
-    "age": null,
-    "city": "",
-    "state": "",
-    "obituary_url": "https://www.legacy.com/person/jeanne-pruett-63054002",
-    "obituary_text": "",
-    "survived_by": "",
-    "source": "Legacy.com/county/king-george-county",
-    "person_id": "63054002"
-  },
-  {
     "full_name": "L. Randall Pozzi",
     "first_name": "L.",
     "last_name": "Pozzi",
@@ -13566,5 +13566,21 @@
     "survived_by": "",
     "source": "Legacy.com/county/king-george-county",
     "person_id": "29984552"
+  },
+  {
+    "full_name": "CA",
+    "first_name": "CA",
+    "last_name": "",
+    "middle_name": "",
+    "date_of_death": "",
+    "date_of_birth": "",
+    "age": null,
+    "city": "",
+    "state": "",
+    "obituary_url": "https://www.legacy.com/person/chris-adrian-63053984",
+    "obituary_text": "",
+    "survived_by": "",
+    "source": "Legacy.com/county/king-george-county",
+    "person_id": "63053984"
   }
 ]
