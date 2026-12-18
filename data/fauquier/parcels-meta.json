@@ -1,21 +1,21 @@
 {
- "service_rows": 36328,
- "non_parcel_rows": 243,
- "duplicate_polygons": 51,
- "parcels": 36034,
- "generated_at": "2026-12-17T15:20:08+00:00",
+ "service_rows": 35928,
+ "non_parcel_rows": 241,
+ "duplicate_polygons": 49,
+ "parcels": 35638,
+ "generated_at": "2026-12-18T15:16:16+00:00",
  "source": "https://services.arcgis.com/oAoeYJ1kqmAwcEC2/arcgis/rest/services/Tax_Parcels_DL/FeatureServer/0",
  "county": "Fauquier",
  "state": "VA",
  "owner_types": {
-  "INDIVIDUAL": 25778,
-  "TRUST": 3458,
-  "GOVERNMENT": 459,
-  "BUSINESS": 4908,
-  "CEMETERY": 172,
-  "ASSOCIATION": 786,
-  "CHURCH": 279,
-  "ESTATE": 194
+  "INDIVIDUAL": 25496,
+  "TRUST": 3427,
+  "GOVERNMENT": 457,
+  "BUSINESS": 4845,
+  "CEMETERY": 170,
+  "ASSOCIATION": 776,
+  "CHURCH": 274,
+  "ESTATE": 193
  },
- "changes_this_run": 0
+ "changes_this_run": 42
 }

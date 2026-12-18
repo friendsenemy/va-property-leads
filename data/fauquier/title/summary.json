@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-17T15:20:10+00:00",
- "index_built_at": "2026-12-17T15:20:08+00:00",
+ "generated_at": "2026-12-18T15:16:18+00:00",
+ "index_built_at": "2026-12-18T15:16:16+00:00",
  "county": "Fauquier",
  "state": "VA",
- "parcels_indexed": 36034,
- "leads": 800,
- "lead_parcels": 1073,
+ "parcels_indexed": 35638,
+ "leads": 792,
+ "lead_parcels": 1063,
  "classes": {
-  "E2": 93,
+  "E2": 92,
   "E1": 54,
-  "W2": 504,
-  "W1": 149
+  "W2": 499,
+  "W1": 147
  },
  "class_parcels": {
-  "W2": 704,
+  "W2": 697,
   "E1": 87,
-  "W1": 175,
-  "E2": 107
+  "W1": 173,
+  "E2": 106
  },
  "class_labels": {
   "E1": "Estate on title",
