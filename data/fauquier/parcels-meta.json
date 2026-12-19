@@ -3,7 +3,7 @@
  "non_parcel_rows": 241,
  "duplicate_polygons": 49,
  "parcels": 35638,
- "generated_at": "2026-12-18T15:16:16+00:00",
+ "generated_at": "2026-12-19T14:32:53+00:00",
  "source": "https://services.arcgis.com/oAoeYJ1kqmAwcEC2/arcgis/rest/services/Tax_Parcels_DL/FeatureServer/0",
  "county": "Fauquier",
  "state": "VA",
@@ -17,5 +17,5 @@
   "CHURCH": 274,
   "ESTATE": 193
  },
- "changes_this_run": 42
+ "changes_this_run": 0
 }
