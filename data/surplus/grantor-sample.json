@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:57:03+00:00",
+ "generated_at": "2026-12-22T17:41:23+00:00",
  "note": "How the assessor words trustee-like grantor notes, so the patterns are tuned to what King George actually writes. Special commissioner deeds (tax sales) are worded 'X SPECIAL COMMISSIONER ON BEHALF OF <former owner>'. Substitute-trustee deeds are rarely labelled; most trust wording here is family living trusts.",
  "special_commissioner_deeds": 10,
  "substitute_trustee_or_foreclosure_notes": 4,
@@ -14,11 +14,11 @@
   ],
   [
    "GRANTOR: FEDERAL NATIONAL MORTGAGE ASSOC",
-   25
+   24
   ],
   [
    "GRANTOR: SECOND BANK & TRUST",
-   19
+   16
   ],
   [
    "GRANTOR: PICKETT EDWARD W TRUSTEE",
@@ -33,12 +33,12 @@
    11
   ],
   [
-   "GRANTOR: FEDERAL NATIONAL MORTGAGE",
+   "GRANTOR: BARBARA ANN, TR OF THE",
    10
   ],
   [
-   "GRANTOR: BARBARA ANN, TR OF THE",
-   10
+   "GRANTOR: FEDERAL NATIONAL MORTGAGE",
+   8
   ],
   [
    "JOY G VEAZEY TRUST, CO EXECUTORS EDWIN AND WARREN VEAZEY",
@@ -197,6 +197,14 @@
    2
   ],
   [
+   "THE SNOW FAMILY LIVING TRUST",
+   2
+  ],
+  [
+   "THE LINDA SCHWAGER LUNNEY LIVING TRUST",
+   2
+  ],
+  [
    "GRANTOR: M&T BANK",
    2
   ],
@@ -225,15 +233,15 @@
    2
   ],
   [
-   "GRANTOR: KING GEORGE STATE BANK INC",
-   2
-  ],
-  [
    "GRANTOR: ROLLINS MELISSA L TRUSTEE OF THE",
    2
   ],
   [
    "GRANTOR: BESSETTE DENIS E; TRUSTEE OR",
+   2
+  ],
+  [
+   "THE WILKERSON FAMILY LIVING TRUST",
    2
   ],
   [
@@ -298,10 +306,6 @@
   ],
   [
    "JACQUELINE C FOWLER RESTATED REVOCABLE TRUST",
-   2
-  ],
-  [
-   "CAVANO LIVING TRUST",
    2
   ],
   [
@@ -421,6 +425,10 @@
    1
   ],
   [
+   "VINCENT RADLEY DOD 10-03-2026, THIS PARCEL NOT INCLUDED IN A TRUST.",
+   1
+  ],
+  [
    "GRANTOR: HANRAHAN HENRY H JR & LOUISE E TR",
    1
   ],
@@ -446,6 +454,10 @@
   ],
   [
    "BURCH FAMILY LIVING TRUST",
+   1
+  ],
+  [
+   "THE PALMISANO LIVING TRUST",
    1
   ],
   [
@@ -501,6 +513,14 @@
    1
   ],
   [
+   "THE BUCK FAMILY LIVING TRUST",
+   1
+  ],
+  [
+   "THE RHODEBACK LIVING TRUST",
+   1
+  ],
+  [
    "GRANTOR: CITIBANK NA;TR FOR BEAR STEARNS",
    1
   ],
@@ -525,7 +545,7 @@
    1
   ],
   [
-   "GRANTOR: MANNING HAROLD & NANCY B TR",
+   "THE DRAKE FAMILY REVOCABLE TRUST",
    1
   ],
   [
@@ -542,6 +562,10 @@
   ],
   [
    "STUTLER LIVING TRUST",
+   1
+  ],
+  [
+   "HAROLD MANNING TRUST/ NANCY B MANNING DOD 01-22-2026",
    1
   ],
   [
@@ -729,6 +753,10 @@
    1
   ],
   [
+   "THE CLARE AND TRAMMELL REVOCABLE LIVING TRUST",
+   1
+  ],
+  [
    "GRANTOR: HYATT MARY P TR",
    1
   ],
@@ -774,34 +802,6 @@
   ],
   [
    "GRANTOR: DLJ MORTGAGE CAPITAL INC",
-   1
-  ],
-  [
-   "GARY P MARTINDELL TRUST",
-   1
-  ],
-  [
-   "GRANTOR: ARNOLD MARK E & RITA C TRUSTEES OF",
-   1
-  ],
-  [
-   "23A342 GARFIELD DR LAND TRUST",
-   1
-  ],
-  [
-   "LOT 23 MONROE DR LAND TRUST",
-   1
-  ],
-  [
-   "GRANTOR: US BANK NA",
-   1
-  ],
-  [
-   "MARGARET F HARDY SPECIAL COMMISSIONER OF BEHALF OF ROSE MOORE TRUSTEE OF THE ROSE MOORE LIVING TRUST",
-   1
-  ],
-  [
-   "GRANTOR: TRUSTEES OF POTOMAC BAPTIST CHURCH",
    1
   ]
  ]

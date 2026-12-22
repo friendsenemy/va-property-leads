@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-22T15:29:13+00:00",
- "index_built_at": "2026-12-22T15:20:23+00:00",
+ "generated_at": "2026-12-22T17:41:25+00:00",
+ "index_built_at": "2026-12-22T17:40:52+00:00",
  "county": "King George",
  "state": "VA",
- "parcels_indexed": 14435,
- "leads": 298,
- "lead_parcels": 858,
+ "parcels_indexed": 14441,
+ "leads": 309,
+ "lead_parcels": 873,
  "classes": {
-  "E1": 44,
-  "C1": 134,
+  "E1": 45,
+  "C1": 133,
   "W1": 3,
   "E2": 5,
-  "E3": 27,
-  "W2": 41,
-  "N1": 42,
-  "N2": 2
+  "E3": 26,
+  "W2": 39,
+  "N1": 55,
+  "N2": 3
  },
  "class_parcels": {
-  "E1": 56,
-  "C1": 205,
-  "E3": 40,
-  "N1": 66,
-  "W2": 53,
+  "E1": 58,
+  "C1": 203,
+  "E3": 39,
+  "N1": 84,
+  "W2": 50,
   "W1": 4,
   "E2": 7,
-  "N2": 427
+  "N2": 428
  },
  "class_labels": {
   "E1": "Estate on title",
