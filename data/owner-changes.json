@@ -1,0 +1,5294 @@
+[
+{
+"date":"2026-12-23",
+"pid":30,
+"pin":"1        22",
+"site_addr":"2159 MATHIAS POINT",
+"change":"OWNER",
+"old_owner":"RYAN'S REHABS & RENOV LLC",
+"new_owner":"WIMER SHELBY RENEE",
+"old_mail":"3492 WHITE HALL RD, KING GEORGE, VA, 22485",
+"old_deed":[
+1828,
+0
+],
+"new_deed":[
+3632,
+0
+],
+"sale_year":2026,
+"sale_price":349000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":67,
+"pin":"1         6T",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"LANE DAVID LEE OR THEDA WINTERMOYER",
+"new_owner":"BRUBAKER JULIAN L OR BRUBAKER ROSE W",
+"old_mail":"1263 WOODSTOCK LN, KING GEORGE, VA, 22485",
+"old_deed":[
+146,
+548
+],
+"new_deed":[
+3546,
+0
+],
+"sale_year":2026,
+"sale_price":60000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":93,
+"pin":"1A  1    22",
+"site_addr":"1069 WOODSTOCK",
+"change":"OWNER",
+"old_owner":"BURGESS JOHN SR OR BURGES VELDA W",
+"new_owner":"BURGESS JOHN SR OR BURGESS VELDA W",
+"old_mail":"14268 DAHLGREN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+2824,
+0
+],
+"new_deed":[
+2824,
+0
+],
+"sale_year":2026,
+"sale_price":650000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":291,
+"pin":"12        37J",
+"site_addr":"8528 FLETCHERS CHAPEL",
+"change":"OWNER",
+"old_owner":"ROBERSON LORI & DAVY & SABRINA",
+"new_owner":"HENDERSON ROBERT L OR CHRISTEEN B",
+"old_mail":"8198 TODD ST, KING GEORGE, VA, 22485",
+"old_deed":[
+20260,
+0
+],
+"new_deed":[
+3041,
+0
+],
+"sale_year":2026,
+"sale_price":42000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":299,
+"pin":"12        39D",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"LOONEY MIKE F OR SARA C",
+"new_owner":"BREEDEN LEVI OR BREEDEN KASSIDY",
+"old_mail":"2700 COWAN BLVD APT 203, FREDERICKSBURG, VA, 22401",
+"old_deed":[
+160,
+538
+],
+"new_deed":[
+2958,
+0
+],
+"sale_year":2026,
+"sale_price":175000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":389,
+"pin":"12        80",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"ALLEN REDCAY DARLA E",
+"new_owner":"ALLEN MICHAEL S JR",
+"old_mail":"2115 CEDAR RIDGE LN, KING GEORGE, VA, 22485",
+"old_deed":[
+25,
+0
+],
+"new_deed":[
+3073,
+0
+],
+"sale_year":2026,
+"sale_price":60000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":400,
+"pin":"12        86A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"FREUDIGER LORETTA L",
+"new_owner":"SCHAUL ANNETTE C",
+"old_mail":"2094 KELSEY CT, KING GEORGE, VA, 22485",
+"old_deed":[
+443,
+0
+],
+"new_deed":[
+3530,
+0
+],
+"sale_year":2026,
+"sale_price":25000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":401,
+"pin":"12        86B",
+"site_addr":"2094 KELSEY",
+"change":"OWNER",
+"old_owner":"FREUDIGER LORETTA L",
+"new_owner":"PORTILLO PORTILLO FLORENTIN VALLADARES ZELAYA MARTIZA",
+"old_mail":"2094 KELSEY CT, KING GEORGE, VA, 22485",
+"old_deed":[
+442,
+0
+],
+"new_deed":[
+3328,
+0
+],
+"sale_year":2026,
+"sale_price":280000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":439,
+"pin":"12A  2     5",
+"site_addr":"7098 PASSAPATANZY",
+"change":"OWNER",
+"old_owner":"ANDERSEN H MICHAEL & ANDERSEN JOHANNA MICHELE",
+"new_owner":"REILEY BERNARD C",
+"old_mail":"PO BOX 6, HARTWOOD, VA, 22471",
+"old_deed":[
+474,
+592
+],
+"new_deed":[
+2956,
+0
+],
+"sale_year":2026,
+"sale_price":360000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":489,
+"pin":"13        28",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SBITANI MARY JOE TRUSTEE",
+"new_owner":"SBITANI RABAH TR OF THE SAMI M SBITANI IRRVOCABLE TRUST",
+"old_mail":"8450 LAMBS CREEK CHURCH RD, KING GEORGE, VA, 22485",
+"old_deed":[
+162240,
+0
+],
+"new_deed":[
+111,
+0
+],
+"sale_year":2023,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":505,
+"pin":"13        36",
+"site_addr":"4274 GREEN HEIGHTS",
+"change":"OWNER",
+"old_owner":"GALLAHAN JAMES KENNETH OR SONJA F",
+"new_owner":"WARD ANNELISE H OR TAYLOR DUSTYN",
+"old_mail":"5504 IGO RD, KING GEORGE, VA, 22485",
+"old_deed":[
+68670,
+0
+],
+"new_deed":[
+3441,
+0
+],
+"sale_year":2026,
+"sale_price":212000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":553,
+"pin":"13        63",
+"site_addr":"6476 FAIRVIEW",
+"change":"OWNER",
+"old_owner":"RADLEY VINCENT PB TR THE VINCENT PB RADLEY REVOC LIVING",
+"new_owner":"THE VINCENT PB RADLEY TRUST",
+"old_mail":"6476 FAIRVIEW DR, KING GEORGE, VA, 22485",
+"old_deed":[
+1871,
+0
+],
+"new_deed":[
+302,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"VINCENT PB RADLEY DOD 10-03-2026"
+},
+{
+"date":"2026-12-23",
+"pid":556,
+"pin":"13        63C",
+"site_addr":"5195 COTTAGE",
+"change":"OWNER",
+"old_owner":"RADLEY VINCENT PB TR THE VINCENT PB RADLEY REVOC LIVING",
+"new_owner":"THE VINCENT PB RADLEY TRUST",
+"old_mail":"6476 FAIRVIEW DR, KING GEORGE, VA, 22485",
+"old_deed":[
+56620,
+0
+],
+"new_deed":[
+302,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"VINCENT PB RADLEY DOD 10-03-2026"
+},
+{
+"date":"2026-12-23",
+"pid":618,
+"pin":"14        12",
+"site_addr":"6456 FAIRVIEW",
+"change":"OWNER",
+"old_owner":"RADLEY VINCENT PB TR THE VINCENT PB RADLEY REVOC LIVING",
+"new_owner":"THE VINCENT PB RADLEY TRUST",
+"old_mail":"6476 FAIRVIEW DR, KING GEORGE, VA, 22485",
+"old_deed":[
+1875,
+0
+],
+"new_deed":[
+302,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"VINCENT PB RADLEY DOD 10-03-2026"
+},
+{
+"date":"2026-12-23",
+"pid":625,
+"pin":"14        13F",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"RADLEY VINCENT PB TR THE VINCENT PB RADLEY REVOC LIVING",
+"new_owner":"THE VINCENT PB RADLEY TRUST",
+"old_mail":"6476 FAIRVIEW DR, KING GEORGE, VA, 22485",
+"old_deed":[
+1873,
+0
+],
+"new_deed":[
+302,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"VINCENT PB RADLEY DOD 10-03-2026"
+},
+{
+"date":"2026-12-23",
+"pid":627,
+"pin":"14        15",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"MARTIN LUKE EBERLY LAURA",
+"new_owner":"MARTIN LUKE MARTIN LAURA",
+"old_mail":"6042 CALEDON RD, KING GEORGE, VA, 22485",
+"old_deed":[
+1964,
+0
+],
+"new_deed":[
+1964,
+0
+],
+"sale_year":2025,
+"sale_price":1300000,
+"note":"LUKE MARTIN HOLDS 66.66% LAURAN EBERLY HOLDS 33.33% AS TENNANTS IN COMMON"
+},
+{
+"date":"2026-12-23",
+"pid":630,
+"pin":"14        15C",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"MARTIN LUKE EBERLY LAURA",
+"new_owner":"MARTIN LUKE MARTIN LAURA",
+"old_mail":"6042 CALEDON RD, KING GEORGE, VA, 22485",
+"old_deed":[
+1964,
+0
+],
+"new_deed":[
+1964,
+0
+],
+"sale_year":2025,
+"sale_price":1300000,
+"note":"LUKE MARTIN HOLDS 66.66% LAURAN EBERLY HOLDS 33.33% AS TENNANTS IN COMMON"
+},
+{
+"date":"2026-12-23",
+"pid":631,
+"pin":"14        15D",
+"site_addr":"6042 CALEDON",
+"change":"OWNER",
+"old_owner":"MARTIN LUKE EBERLY LAURA",
+"new_owner":"MARTIN LUKE MARTIN LAURA",
+"old_mail":"6042 CALEDON RD, KING GEORGE, VA, 22485",
+"old_deed":[
+1964,
+0
+],
+"new_deed":[
+1964,
+0
+],
+"sale_year":2025,
+"sale_price":1300000,
+"note":"LUKE MARTIN HOLDS 66.66% LAURAN EBERLY HOLDS 33.33% AS TENNANTS IN COMMON"
+},
+{
+"date":"2026-12-23",
+"pid":742,
+"pin":"14        69B",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SEGAR BARBARA",
+"new_owner":"SEGAR BARBARA L TR SEGAR FAMILY TRUST",
+"old_mail":"3109 SOUTH CROSSFIELD WAY, BOISE, ID, 83706",
+"old_deed":[
+360,
+658
+],
+"new_deed":[
+2951,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":785,
+"pin":"14A  1    24",
+"site_addr":"6103 FIRST",
+"change":"OWNER",
+"old_owner":"ANCHORHOUSE CONSTUCTION LLC",
+"new_owner":"SUTHERLAND ROGER O JR OR JANE Y",
+"old_mail":"6210 DIAMOND VIEW PL, KING GEORGE, VA, 22485",
+"old_deed":[
+2711,
+0
+],
+"new_deed":[
+3071,
+0
+],
+"sale_year":2026,
+"sale_price":670000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":888,
+"pin":"14A  2     7",
+"site_addr":"6132 SECOND",
+"change":"OWNER",
+"old_owner":"JENNINGS JANET LYNN ET ALS",
+"new_owner":"KLINE DEBRA L",
+"old_mail":"6140 RIVERVIEW DR, KING GEORGE, VA, 22485",
+"old_deed":[
+193,
+0
+],
+"new_deed":[
+3762,
+0
+],
+"sale_year":2026,
+"sale_price":445000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":1044,
+"pin":"14A  6 D  15",
+"site_addr":"6133 NINTH",
+"change":"OWNER",
+"old_owner":"RADLEY VINCENT",
+"new_owner":"ESTATE OF VINCENT RADLEY",
+"old_mail":"6476 FAIRVIEW DR, KING GEORGE, VA, 22485",
+"old_deed":[
+39070,
+0
+],
+"new_deed":[
+302,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"VINCENT RADLEY DOD 10-03-2026, THIS PARCEL NOT INCLUDED IN A TRUST."
+},
+{
+"date":"2026-12-23",
+"pid":1223,
+"pin":"14B  1    17",
+"site_addr":"8337 REAGAN",
+"change":"OWNER",
+"old_owner":"LOSELY PEPPER J",
+"new_owner":"ARMELLINO JOHN JR OR ARMELLINO DANA L",
+"old_mail":"8337 REAGAM DR, KING GEORGE, VA, 22485",
+"old_deed":[
+1561,
+0
+],
+"new_deed":[
+3765,
+0
+],
+"sale_year":2026,
+"sale_price":445000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":1406,
+"pin":"14B  1   333",
+"site_addr":"9062 DALLAS",
+"change":"OWNER",
+"old_owner":"PALMISANO DANIEL S",
+"new_owner":"PALMISANO DANIEL S TR THE PALMISANO LIVING TRUST",
+"old_mail":"7016 HADLOW DR, SPRINGFIELD, VA, 22152",
+"old_deed":[
+530,
+462
+],
+"new_deed":[
+3657,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE PALMISANO LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":1682,
+"pin":"15        41H",
+"site_addr":"9547 CALEDON",
+"change":"OWNER",
+"old_owner":"FRYE WILLIS EDWARD JR & CAROLYN F",
+"new_owner":"FRYE WILLIS EDWARD JR",
+"old_mail":"9547 CALEDON RD, KING GEORGE, VA, 22485",
+"old_deed":[
+143,
+654
+],
+"new_deed":[
+143,
+654
+],
+"sale_year":2025,
+"sale_price":0,
+"note":"CAROLYN MAE FRYE DOD 03-20-2025, RIGHT OF SURVIVORSHIP (OBIT)"
+},
+{
+"date":"2026-12-23",
+"pid":1743,
+"pin":"15        66",
+"site_addr":"10221 DAHLGREN",
+"change":"OWNER",
+"old_owner":"KC RENOVATIONS LLC",
+"new_owner":"SHERMAN CORBIN M OR GUARDADO RIKIE A",
+"old_mail":"10703 BENNING WAY, SPOTSYLVANIA, VA, 22551",
+"old_deed":[
+934,
+0
+],
+"new_deed":[
+3697,
+0
+],
+"sale_year":2026,
+"sale_price":325000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":1767,
+"pin":"15        82",
+"site_addr":"8406 INDIANTOWN",
+"change":"OWNER",
+"old_owner":"WEBER ROBERT F;JR",
+"new_owner":"KC RENOVATIONS LLC",
+"old_mail":"8406 INDIANTOWN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+1720,
+0
+],
+"new_deed":[
+3592,
+0
+],
+"sale_year":2026,
+"sale_price":152050,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":1873,
+"pin":"16        12",
+"site_addr":"7419 HOBSON",
+"change":"OWNER",
+"old_owner":"BUCK JOHNNY R",
+"new_owner":"BUCK JOHNNY R TR BUCK CHRISTINA TR",
+"old_mail":"7419 HOBSON LN, KING GEORGE, VA, 22485",
+"old_deed":[
+207,
+608
+],
+"new_deed":[
+2927,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE BUCK FAMILY LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":1874,
+"pin":"16        13",
+"site_addr":"7480 WAHOO",
+"change":"OWNER",
+"old_owner":"RHODEBACK DANIEL W OR JANELLE J",
+"new_owner":"RHODEBACK DANIEL TR JANELLE TR",
+"old_mail":"7480 WAHOO WAY, KING GEORGE, VA, 22485",
+"old_deed":[
+2731,
+0
+],
+"new_deed":[
+3040,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE RHODEBACK LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":1971,
+"pin":"16        39G",
+"site_addr":"8375 ZYNEL",
+"change":"OWNER",
+"old_owner":"O'NEIL JESSE D",
+"new_owner":"NAVY FEDERAL CREDIT UNION",
+"old_mail":"8375 ZYNEL LN, KING GEORGE, VA, 22485",
+"old_deed":[
+40260,
+0
+],
+"new_deed":[
+3419,
+0
+],
+"sale_year":2026,
+"sale_price":427369,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":1985,
+"pin":"16        42A",
+"site_addr":"11220 DAHLGREN",
+"change":"OWNER",
+"old_owner":"BEEBE ALEXANDER W OR DOHMEIR EMMA",
+"new_owner":"FREEMAN KATHARYN OR SWEENEY-CARGILL LINDA",
+"old_mail":"11220 DAHLGREN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+67656,
+0
+],
+"new_deed":[
+3090,
+0
+],
+"sale_year":2026,
+"sale_price":480000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":1999,
+"pin":"16        42O",
+"site_addr":"11319 BEECHWOOD",
+"change":"OWNER",
+"old_owner":"PAYNE CHLOE OR JOSEPH",
+"new_owner":"STALEY JEFFREY W OR STALEY BRITTANY L",
+"old_mail":"11319 BEECHWOOD LN, KING GEORGE, VA, 22485",
+"old_deed":[
+251,
+0
+],
+"new_deed":[
+2848,
+0
+],
+"sale_year":2023,
+"sale_price":435000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":2047,
+"pin":"16        56",
+"site_addr":"12347 POTTS",
+"change":"OWNER",
+"old_owner":"DRAKE TIMOTHY S OR JUNE C",
+"new_owner":"DRAKE TIMOTHY S TR DRAKE JUNE C TR",
+"old_mail":"12347 POTTS LN, KING GEORGE, VA, 22485",
+"old_deed":[
+113880,
+0
+],
+"new_deed":[
+3663,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE DRAKE FAMILY REVOCABLE TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":2082,
+"pin":"16A  1     6",
+"site_addr":"8314 EDEN",
+"change":"OWNER",
+"old_owner":"BELL STEVIE M OR KATHY L",
+"new_owner":"BELL STEVIE M",
+"old_mail":"8314 EDEN DR, KING GEORGE, VA, 22485",
+"old_deed":[
+263,
+33
+],
+"new_deed":[
+16350,
+0
+],
+"sale_year":2009,
+"sale_price":0,
+"note":"REMOVED KATHY BELL FROM DEED"
+},
+{
+"date":"2026-12-23",
+"pid":2178,
+"pin":"16B  1    11",
+"site_addr":"12167 POTTS",
+"change":"OWNER",
+"old_owner":"MANNING HAROLD OR NANCY B",
+"new_owner":"MANNING HAROLD TR",
+"old_mail":"12167 POTTS LN, KING GEORGE, VA, 22485",
+"old_deed":[
+47770,
+0
+],
+"new_deed":[
+3292,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"HAROLD MANNING TRUST/ NANCY B MANNING DOD 01-22-2026"
+},
+{
+"date":"2026-12-23",
+"pid":2207,
+"pin":"16B  3     6",
+"site_addr":"12105 ALLEN",
+"change":"OWNER",
+"old_owner":"ATKINS TEVYN OR LESLIE",
+"new_owner":"TIERI DANIEL OR SANDRA OR TIERI KEVIN",
+"old_mail":"12105 ALLEN AVE, KING GEORGE, VA, 22485",
+"old_deed":[
+346,
+0
+],
+"new_deed":[
+3458,
+0
+],
+"sale_year":2026,
+"sale_price":267000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":2415,
+"pin":"17        33",
+"site_addr":"8286 JAMES MADISON",
+"change":"OWNER",
+"old_owner":"CUSHING WANDA J ETALS",
+"new_owner":"ALDHAHER ASSIM",
+"old_mail":"6 COVINGTON DR, FREDERICKSBURG, VA, 22406",
+"old_deed":[
+132,
+0
+],
+"new_deed":[
+3549,
+0
+],
+"sale_year":2026,
+"sale_price":360000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":2417,
+"pin":"17        34A",
+"site_addr":"8294 JAMES MADISON",
+"change":"OWNER",
+"old_owner":"CUSHING WANDA J ETALS",
+"new_owner":"ALDHAHER ASSIM",
+"old_mail":"6 COVINGTON DR, FREDERICKSBURG, VA, 22406",
+"old_deed":[
+132,
+0
+],
+"new_deed":[
+3549,
+0
+],
+"sale_year":2026,
+"sale_price":360000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":2435,
+"pin":"17        41",
+"site_addr":"8400 BLUE JAY MEADOWS",
+"change":"OWNER",
+"old_owner":"EARNSHAW JOSEPH TODD OR SANDRA L",
+"new_owner":"JENKINS ROGER L",
+"old_mail":"95 EARNSHAW LN, MONTROSS, VA, 22520",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+50250,
+0
+],
+"sale_year":2014,
+"sale_price":0,
+"note":"GRANTOR: EARNSHAW JOSEPH TODD OR SANDRA L"
+},
+{
+"date":"2026-12-23",
+"pid":2442,
+"pin":"17        45A",
+"site_addr":"8475 JAMES MADISON",
+"change":"OWNER",
+"old_owner":"STATHERS CLIFFORD",
+"new_owner":"LKD PROPERTIES LLC",
+"old_mail":"24468 HALF PONE POINT RD, HOLLYWOOD, MD, 20636",
+"old_deed":[
+6120,
+0
+],
+"new_deed":[
+3566,
+0
+],
+"sale_year":2026,
+"sale_price":410000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":2469,
+"pin":"17        54",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"DATTA VINOD K OR RITA",
+"new_owner":"DIGITAL HOSPITALITY LLC",
+"old_mail":"6843 MURRAY LN, ANNANDALE, VA, 22003",
+"old_deed":[
+535,
+261
+],
+"new_deed":[
+3295,
+0
+],
+"sale_year":2026,
+"sale_price":200000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":2652,
+"pin":"18        33E",
+"site_addr":"7264 WINDSOR",
+"change":"OWNER",
+"old_owner":"GREENE JAMES W JR",
+"new_owner":"GREENE JAMES W JR OR GREENE ROSE MARIE",
+"old_mail":"7264 WINDSOR DR, KING GEORGE, VA, 22485",
+"old_deed":[
+264,
+69
+],
+"new_deed":[
+3334,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"ADD SPOUSE ROSE MARIE GREENE"
+},
+{
+"date":"2026-12-23",
+"pid":2725,
+"pin":"18A1 1   101",
+"site_addr":"6062 POTOMAC",
+"change":"OWNER",
+"old_owner":"HOLLMANN BRUCE Z",
+"new_owner":"BOSWORTH CHANCE CHADWELL",
+"old_mail":"BOX 427, DAHLGREN, VA, 22448",
+"old_deed":[
+42340,
+0
+],
+"new_deed":[
+305,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"BRUCE ZIEGLER HOLLMANN DOD 11-10-2026"
+},
+{
+"date":"2026-12-23",
+"pid":2786,
+"pin":"18A1 1    41",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"HALL GARY ALAN",
+"new_owner":"THE ESTATE OF GARY A HALL",
+"old_mail":"5275 N WILLIAMS CREEK DR, KING GEORGE, VA, 22485",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+318,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"GARY ALAN HALL DOD 11-28-2026"
+},
+{
+"date":"2026-12-23",
+"pid":2787,
+"pin":"18A1 1    42",
+"site_addr":"5275 N WILLIAMS CREEK",
+"change":"OWNER",
+"old_owner":"HALL GARY ALAN",
+"new_owner":"THE ESTATE OF GARY A HALL",
+"old_mail":"5275 N WILLIAMS CREEK DR, KING GEORGE, VA, 22485",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+318,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"GARY ALAN HALL DOD 11-28-2026"
+},
+{
+"date":"2026-12-23",
+"pid":2845,
+"pin":"18A1 1    76",
+"site_addr":"5405 DUCLOS",
+"change":"OWNER",
+"old_owner":"ROLLINS TROY OR DIANA",
+"new_owner":"TWINING SCOTT JR OR BOEHL-TWINING BRITTANY",
+"old_mail":"5405 DUCLOS LN, KING GEORGE, VA, 22485",
+"old_deed":[
+382,
+438
+],
+"new_deed":[
+3105,
+0
+],
+"sale_year":2026,
+"sale_price":319000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":2943,
+"pin":"18A1 3    28A",
+"site_addr":"17140 TWELFTH",
+"change":"OWNER",
+"old_owner":"KONO KRYSTAL L OR SOMER L",
+"new_owner":"CHERCHIO SKYLAR OR CHERCHIO TRINITY",
+"old_mail":"718 EDWARDS DR, FREDERICKSBURG, VA, 22405",
+"old_deed":[
+2987,
+0
+],
+"new_deed":[
+3081,
+0
+],
+"sale_year":2026,
+"sale_price":290000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":2966,
+"pin":"18A1 3    44B",
+"site_addr":"6002 ROSEDALE",
+"change":"OWNER",
+"old_owner":"PINEVIEW LLC ET ALS",
+"new_owner":"SP INVESTMENT PROPERTIES LLC",
+"old_mail":"PO BOX 34, NINDE, VA, 22526",
+"old_deed":[
+140,
+0
+],
+"new_deed":[
+3743,
+0
+],
+"sale_year":2026,
+"sale_price":155000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":2975,
+"pin":"18A1 3    54",
+"site_addr":"17086 ELEVENTH",
+"change":"OWNER",
+"old_owner":"PINEVIEW LLC ET ALS",
+"new_owner":"SP INVESTMENT PROPERTIES LLC",
+"old_mail":"PO BOX 34, NINDE, VA, 22526",
+"old_deed":[
+140,
+0
+],
+"new_deed":[
+3715,
+0
+],
+"sale_year":2026,
+"sale_price":255000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":3017,
+"pin":"18A2 1     1",
+"site_addr":"6076 POTOMAC",
+"change":"OWNER",
+"old_owner":"HOLLMANN BRUCE Z",
+"new_owner":"BOSWORTH CHANCE CHADWELL",
+"old_mail":"BOX 427, DAHLGREN, VA, 22448",
+"old_deed":[
+116,
+621
+],
+"new_deed":[
+305,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"BRUCE ZIEGLER HOLLMANN DOD 11-10-2026"
+},
+{
+"date":"2026-12-23",
+"pid":3088,
+"pin":"18A2 1    63",
+"site_addr":"6265 TOWNSEND",
+"change":"OWNER",
+"old_owner":"THOMPSON JAMES C OR PATRICIA A",
+"new_owner":"SHERECK-FANNING ROBERT OR SPITTLE CHASITY",
+"old_mail":"6265 TOWNSEND DR, KING GEORGE, VA, 22485",
+"old_deed":[
+43620,
+0
+],
+"new_deed":[
+3171,
+0
+],
+"sale_year":2026,
+"sale_price":575000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":3089,
+"pin":"18A2 1    63A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"THOMPSON JAMES C OR PATRICIA A",
+"new_owner":"SHERECK-FANNING ROBERT OR SPITTLE CHASITY",
+"old_mail":"6265 TOWNSEND DR, KING GEORGE, VA, 22485",
+"old_deed":[
+43620,
+0
+],
+"new_deed":[
+3171,
+0
+],
+"sale_year":2026,
+"sale_price":575000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":3143,
+"pin":"18B  1    14",
+"site_addr":"16005 MACHODOC",
+"change":"OWNER",
+"old_owner":"YARUS LAURA SNOW",
+"new_owner":"SNOW LAURA C TR THE SNOW FAMILY LIVING TRUST",
+"old_mail":"16005 MACHODOC DR, KING GEORGE, VA, 22485",
+"old_deed":[
+47,
+0
+],
+"new_deed":[
+3658,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE SNOW FAMILY LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":3144,
+"pin":"18B  1    14A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"YARUS LAURA SNOW",
+"new_owner":"SNOW LAURA C TR THE SNOW FAMILY LIVING TRUST",
+"old_mail":"16005 MACHODOC DR, KING GEORGE, VA, 22485",
+"old_deed":[
+47,
+0
+],
+"new_deed":[
+3658,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE SNOW FAMILY LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":3196,
+"pin":"2   1    15A",
+"site_addr":"2415 RIVER",
+"change":"OWNER",
+"old_owner":"CHISHOLM LINDA S",
+"new_owner":"LUNNEY LINDA S TR LINDA S LUNNEY LIV TR",
+"old_mail":"2415 RIVER DR, KING GEORGE, VA, 22485",
+"old_deed":[
+264,
+95
+],
+"new_deed":[
+3480,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE LINDA SCHWAGER LUNNEY LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":3242,
+"pin":"2        12B",
+"site_addr":"18127 OSPREY",
+"change":"OWNER",
+"old_owner":"YATES CLARIBEL D",
+"new_owner":"YATES CLARA D",
+"old_mail":"18127 OSPREY RD, KING GEORGE, VA, 22485",
+"old_deed":[
+207,
+751
+],
+"new_deed":[
+207,
+751
+],
+"sale_year":1989,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":3256,
+"pin":"2        16B",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"CHISHOLM LINDA S",
+"new_owner":"LUNNEY LINDA S TR LINDA S LUNNEY LIV TR",
+"old_mail":"2415 RIVER DR, KING GEORGE, VA, 22485",
+"old_deed":[
+264,
+100
+],
+"new_deed":[
+3479,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE LINDA SCHWAGER LUNNEY LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":3267,
+"pin":"2   2    54A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"CLIFT ROBERT T OR JENNIFER E",
+"new_owner":"WEISMAN JACOB WEISMAN LYNSI",
+"old_mail":"1248 WOODSTOCK RD, KING GEORGE, VA, 22485",
+"old_deed":[
+265,
+0
+],
+"new_deed":[
+2952,
+0
+],
+"sale_year":2026,
+"sale_price":135000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":3640,
+"pin":"21B  1     7",
+"site_addr":"9191 FLETCHERS CHAPEL",
+"change":"OWNER",
+"old_owner":"CANTRELL ERIC W",
+"new_owner":"CREEKSIDE HOMES LLC",
+"old_mail":"9191 FLETCHERS CHAPEL RD, KING GEORGE, VA, 22485",
+"old_deed":[
+16280,
+0
+],
+"new_deed":[
+3052,
+0
+],
+"sale_year":2026,
+"sale_price":85709,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":3701,
+"pin":"22        12C",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SCOTT TYRONE L",
+"new_owner":"MACINTYRE MEGAN L OR MACINTYRE TUCKER W",
+"old_mail":"6304 ST STEPHENS RD, KING GEORGE, VA, 22485",
+"old_deed":[
+2787,
+0
+],
+"new_deed":[
+3055,
+0
+],
+"sale_year":2026,
+"sale_price":160000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":3760,
+"pin":"22         4D",
+"site_addr":"9297 LAMBS CREEK CH",
+"change":"OWNER",
+"old_owner":"CLARE LINDA ANN JEFFERSON",
+"new_owner":"CLARE LINDA ANN J TR TRAMMELL SUSAN TR",
+"old_mail":"9297 LAMBS CREEK CHURCH RD, KING GEORGE, VA, 22485",
+"old_deed":[
+156,
+669
+],
+"new_deed":[
+3383,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE CLARE AND TRAMMELL REVOCABLE LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":3886,
+"pin":"22        88E",
+"site_addr":"4213 BRENT",
+"change":"OWNER",
+"old_owner":"BROWN GARY W",
+"new_owner":"TURNER PROPERTY SOLUTIONS LLC",
+"old_mail":"4213 BRENT LN, KING GEORGE, VA, 22485",
+"old_deed":[
+31430,
+0
+],
+"new_deed":[
+3619,
+0
+],
+"sale_year":2026,
+"sale_price":200000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":3891,
+"pin":"22        88K",
+"site_addr":"4659 TURKEY ACRES",
+"change":"OWNER",
+"old_owner":"CANNEDY JEREMY DWAYNE SR OR SABRYNA",
+"new_owner":"SHEA KATHLEEN P OR SHEA SANDRA L",
+"old_mail":"4659 TURKEY ACRES RD, KING GEORGE, VA, 22485",
+"old_deed":[
+3874,
+0
+],
+"new_deed":[
+2918,
+0
+],
+"sale_year":2026,
+"sale_price":755000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":4043,
+"pin":"23        59",
+"site_addr":"7301 MUSCOE",
+"change":"OWNER",
+"old_owner":"HARDING JUDY MERRYMAN",
+"new_owner":"MERRYMAN ROBERT ALAN",
+"old_mail":"7251 MUSCOE PL, KING GEORGE, VA, 22485",
+"old_deed":[
+204,
+0
+],
+"new_deed":[
+292,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"JUDY MERRYMAN HARDING DOD 08/07/2026, LEFT BOTH PROPERTIES TO NEPHEW ROBERT ALAN MERRYMAN"
+},
+{
+"date":"2026-12-23",
+"pid":4048,
+"pin":"23        59E",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"HARDING JUDY MERRYMAN",
+"new_owner":"MERRYMAN ROBERT ALAN",
+"old_mail":"7251 MUSCOE PL, KING GEORGE, VA, 22485",
+"old_deed":[
+204,
+0
+],
+"new_deed":[
+292,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"JUDY MERRYMAN HARDING DOD 08/07/2026, LEFT BOTH PROPERTIES TO NEPHEW ROBERT ALAN MERRYMAN"
+},
+{
+"date":"2026-12-23",
+"pid":4272,
+"pin":"23A 11    10",
+"site_addr":"10346 MT VERNON",
+"change":"OWNER",
+"old_owner":"CLANCY SEAN PATRICK",
+"new_owner":"SALAZAR DAVID J OR SALAZAR LINDSEY M",
+"old_mail":"10346 MOUNT VERNON CIR, KING GEORGE, VA, 22485",
+"old_deed":[
+3983,
+0
+],
+"new_deed":[
+3045,
+0
+],
+"sale_year":2026,
+"sale_price":340000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":4416,
+"pin":"23A  2    71",
+"site_addr":"10067 GRANT",
+"change":"OWNER",
+"old_owner":"HODGES MICHELLE OR THOMPSON PARIS CORNELIUS JR",
+"new_owner":"THOMPSON MICHELLE OR THOMPSON PARIS C JR",
+"old_mail":"10067 GRANT CT, KING GEORGE, VA, 22485",
+"old_deed":[
+2900,
+0
+],
+"new_deed":[
+3687,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DEED OF CONFIRMATION"
+},
+{
+"date":"2026-12-23",
+"pid":4424,
+"pin":"23A  2    78",
+"site_addr":"7347 JACKSON",
+"change":"OWNER",
+"old_owner":"DAVIS JON B OR LILA C",
+"new_owner":"DAVIS JON B",
+"old_mail":"7347 JACKSON DR, KING GEORGE, VA, 22485",
+"old_deed":[
+350,
+139
+],
+"new_deed":[
+350,
+139
+],
+"sale_year":2025,
+"sale_price":0,
+"note":"DEATH CERT FOR LILA ELIZABETH DAVIS DOD 05-22-2025"
+},
+{
+"date":"2026-12-23",
+"pid":4481,
+"pin":"23A  3    48",
+"site_addr":"7454 BUCHANAN",
+"change":"OWNER",
+"old_owner":"ONDREJ STEPHEN JR OR CYNTHIA L",
+"new_owner":"ONDREJ STEPHEN J TR ONDREJ CYNTHIA L TR",
+"old_mail":"7454 BUCHANAN DR, KING GEORGE, VA, 22485",
+"old_deed":[
+228,
+484
+],
+"new_deed":[
+3338,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE ONDREJ FAMILY REVOCABLE TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":4557,
+"pin":"23A  4    38",
+"site_addr":"10384 MCKINLEY",
+"change":"OWNER",
+"old_owner":"NEWTON PETER M OR LORI ANN",
+"new_owner":"NEWTON PETER M TR NEWTON LORI A TR",
+"old_mail":"10384 MCKINLEY DR, KING GEORGE, VA, 22485",
+"old_deed":[
+5333,
+0
+],
+"new_deed":[
+3095,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"PETER AND LORI NEWTON REVOCABLE LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":4618,
+"pin":"23A  5    37",
+"site_addr":"8112 HARRISON",
+"change":"OWNER",
+"old_owner":"PEKAR JOHN P OR KARA M",
+"new_owner":"WANNER JACOB OR WANNER KAYLEA",
+"old_mail":"8112 HARRISON DR, KING GEORGE, VA, 22485",
+"old_deed":[
+252,
+133
+],
+"new_deed":[
+3536,
+0
+],
+"sale_year":2026,
+"sale_price":360000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":4661,
+"pin":"23A  5    76",
+"site_addr":"10137 MADISON",
+"change":"OWNER",
+"old_owner":"REASONOVER CHRISTOPHER N",
+"new_owner":"RINKER NOAH T OR RINKER CADENCE A",
+"old_mail":"10137 MADISON DR, KING GEORGE, VA, 22485",
+"old_deed":[
+34390,
+0
+],
+"new_deed":[
+3739,
+0
+],
+"sale_year":2026,
+"sale_price":360000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":4678,
+"pin":"23A  5    91",
+"site_addr":"7442 HARRISON",
+"change":"OWNER",
+"old_owner":"COOPER JOSHIA LEE OR KELLY DOREEN",
+"new_owner":"COOPER JOSHUA LEE OR KELLY DOREEN",
+"old_mail":"7442 HARRISON DR, KING GEORGE, VA, 22485",
+"old_deed":[
+5013,
+0
+],
+"new_deed":[
+5013,
+0
+],
+"sale_year":2020,
+"sale_price":258000,
+"note":"GRANTOR: HOOVER CHRISTOPHER L"
+},
+{
+"date":"2026-12-23",
+"pid":4793,
+"pin":"23A  8    26",
+"site_addr":"10435 ROOSEVELT",
+"change":"OWNER",
+"old_owner":"PIETRZYK JENNIFER L",
+"new_owner":"ARRINGTON JENNIFER L OR ARRINGTON TROY",
+"old_mail":"10435 ROOSEVELT DR, KING GEORGE, VA, 22485",
+"old_deed":[
+41050,
+0
+],
+"new_deed":[
+3573,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"ADDED TROY ARRINGTON, UPDATED NEW MARRIED NAME FOR JENNIFER"
+},
+{
+"date":"2026-12-23",
+"pid":4864,
+"pin":"23A  9     2",
+"site_addr":"10459 ROOSEVELT",
+"change":"OWNER",
+"old_owner":"PROWANT ELYSE OR BOREN SKY",
+"new_owner":"ZALUSKI ANGELICA OR ZALUSKI STEPHANIE",
+"old_mail":"10459 ROOSEVELT DR, KING GEORGE, VA, 22485",
+"old_deed":[
+2441,
+0
+],
+"new_deed":[
+2930,
+0
+],
+"sale_year":2026,
+"sale_price":465000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":4888,
+"pin":"23A  9    41",
+"site_addr":"10389 VAN BUREN",
+"change":"OWNER",
+"old_owner":"IRONWOOD HOMES INC",
+"new_owner":"GEORGE JOHN A III OR GEORGE ANA G",
+"old_mail":"6310 5 MILE CENTER PARK, FREDERICKSBURG, VA, 22407",
+"old_deed":[
+1643,
+0
+],
+"new_deed":[
+3534,
+0
+],
+"sale_year":2026,
+"sale_price":575000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":4961,
+"pin":"23B  2    34",
+"site_addr":"8329 DELEGATE",
+"change":"OWNER",
+"old_owner":"WILSON CHARLES E",
+"new_owner":"POLEY ALEXANDER W",
+"old_mail":"8329 DELEGATE DR, KING GEORGE, VA, 22485",
+"old_deed":[
+59740,
+0
+],
+"new_deed":[
+3754,
+0
+],
+"sale_year":2026,
+"sale_price":347500,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":5053,
+"pin":"24       110",
+"site_addr":"9162 DAHLGREN",
+"change":"OWNER",
+"old_owner":"GRANTOR TRUST OF THOMAS TRUMBOWER THOMAS & FRANK TRUMBOWER TRUSTEES",
+"new_owner":"TRUMBOWER THOMAS TR AND TRUMBOWER FRANK TR",
+"old_mail":"816 LAPORT DR, FORT COLLINS, CO, 80521",
+"old_deed":[
+67529,
+0
+],
+"new_deed":[
+67529,
+0
+],
+"sale_year":2019,
+"sale_price":115000,
+"note":"GRANTOR: SCHENEMANN JEFFREY W OR WHITE MONIC"
+},
+{
+"date":"2026-12-23",
+"pid":5093,
+"pin":"24        13A",
+"site_addr":"8267 KINGS",
+"change":"OWNER",
+"old_owner":"MITCHELL AUBREY S JR OR MITCHELL C STEPHEN",
+"new_owner":"TORRES MADIGRAL SANDRO",
+"old_mail":"13850 NEWLAND RD, WARSAW, VA, 22572",
+"old_deed":[
+2164,
+0
+],
+"new_deed":[
+3275,
+0
+],
+"sale_year":2026,
+"sale_price":445000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":5094,
+"pin":"24        13B",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"MITCHELL AUBREY S JR OR MITCHELL C STEPHEN",
+"new_owner":"TORRES MADIGRAL SANDRO",
+"old_mail":"13850 NEWLAND RD, WARSAW, VA, 22572",
+"old_deed":[
+2164,
+0
+],
+"new_deed":[
+3275,
+0
+],
+"sale_year":2026,
+"sale_price":445000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":5198,
+"pin":"24       161C",
+"site_addr":"10045 KINGS",
+"change":"OWNER",
+"old_owner":"BLUE OWL AUB VA OWNER LLC",
+"new_owner":"EIDOS HOLDINGS LLC",
+"old_mail":"30 N LASALLE ST STE 4140, CHICAGO, IL, 60602",
+"old_deed":[
+2318,
+0
+],
+"new_deed":[
+3711,
+0
+],
+"sale_year":2026,
+"sale_price":2040000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":5235,
+"pin":"24       180",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"ANDERSON HAROLD T & LOTTIE G",
+"new_owner":"ANDERSON HAROLD T",
+"old_mail":"PO BOX 297, KING GEORGE, VA, 22485",
+"old_deed":[
+122,
+245
+],
+"new_deed":[
+122,
+245
+],
+"sale_year":2025,
+"sale_price":0,
+"note":"RIGHT OF SURVIVORSHIP"
+},
+{
+"date":"2026-12-23",
+"pid":5236,
+"pin":"24       181",
+"site_addr":"10508 HUDSON",
+"change":"OWNER",
+"old_owner":"ANDERSON HAROLD T & LOTTIE G",
+"new_owner":"ANDERSON HAROLD T OR LOTTIE G",
+"old_mail":"PO BOX 297, KING GEORGE, VA, 22485",
+"old_deed":[
+122,
+242
+],
+"new_deed":[
+122,
+242
+],
+"sale_year":1974,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":5237,
+"pin":"24       183",
+"site_addr":"10478 HUDSON",
+"change":"OWNER",
+"old_owner":"WEBB SYLVIA J",
+"new_owner":"WEBB RAYMOND B OR WEBB MEGAN A",
+"old_mail":"10478 HUDSON RD, KING GEORGE, VA, 22485",
+"old_deed":[
+668,
+0
+],
+"new_deed":[
+3597,
+0
+],
+"sale_year":2026,
+"sale_price":400000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":5348,
+"pin":"24        60",
+"site_addr":"10218 INDIANTOWN",
+"change":"OWNER",
+"old_owner":"SAMUEL CLAUDETTE",
+"new_owner":"DAVIDSON JOSEPH C",
+"old_mail":"PO BOX 449, KING GEORGE, VA, 22485",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+3358,
+0
+],
+"sale_year":2026,
+"sale_price":330000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":5423,
+"pin":"24A  1     1",
+"site_addr":"8283 KINGS",
+"change":"OWNER",
+"old_owner":"DUBOIS W WAYNE OR RUTH R",
+"new_owner":"DUBOIS RUTH R",
+"old_mail":"PO BOX 573, KING GEORGE, VA, 22485",
+"old_deed":[
+155,
+135
+],
+"new_deed":[
+269,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"W WAYNE DUBOIS DOD 05/23/2026, RIGHT OF SURVIVORSHIP"
+},
+{
+"date":"2026-12-23",
+"pid":5820,
+"pin":"25        50",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"RIDGELINE PROPERTY VENTRUES LLC",
+"new_owner":"RIDGELINE PROPERTY VENTURES LLC",
+"old_mail":"4439 MAJESTIC LN, FAIRFAX, VA, 22033",
+"old_deed":[
+2618,
+0
+],
+"new_deed":[
+2618,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DEED OF GIFT"
+},
+{
+"date":"2026-12-23",
+"pid":5822,
+"pin":"25        50B",
+"site_addr":"11463 RIDGE",
+"change":"OWNER",
+"old_owner":"RIDGELINE PROPERTY VENTRUES LLC",
+"new_owner":"RIDGELINE PROPERTY VENTURES LLC",
+"old_mail":"4439 MAJESTIC LN, FAIRFAX, VA, 22033",
+"old_deed":[
+2618,
+0
+],
+"new_deed":[
+2618,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DEED OF GIFT"
+},
+{
+"date":"2026-12-23",
+"pid":5824,
+"pin":"25        50D",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"RIDGELINE PROPERTY VENTRUES LLC",
+"new_owner":"RIDGELINE PROPERTY VENTURES LLC",
+"old_mail":"4439 MAJESTIC LN, FAIRFAX, VA, 22033",
+"old_deed":[
+2618,
+0
+],
+"new_deed":[
+2618,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DEED OF GIFT"
+},
+{
+"date":"2026-12-23",
+"pid":5825,
+"pin":"25        50E",
+"site_addr":"11463 RIDGE",
+"change":"OWNER",
+"old_owner":"RIDGELINE PROPERTY VENTRUES LLC",
+"new_owner":"RIDGELINE PROPERTY VENTURES LLC",
+"old_mail":"4439 MAJESTIC LN, FAIRFAX, VA, 22033",
+"old_deed":[
+2618,
+0
+],
+"new_deed":[
+2618,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DEED OF GIFT"
+},
+{
+"date":"2026-12-23",
+"pid":5826,
+"pin":"25        50F",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"RIDGELINE PROPERTY VENTRUES LLC",
+"new_owner":"RIDGELINE PROPERTY VENTURES LLC",
+"old_mail":"4439 MAJESTIC LN, FAIRFAX, VA, 22033",
+"old_deed":[
+2618,
+0
+],
+"new_deed":[
+2618,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DEED OF GIFT"
+},
+{
+"date":"2026-12-23",
+"pid":5911,
+"pin":"25        99",
+"site_addr":"12137 RIDGE",
+"change":"OWNER",
+"old_owner":"BARRETO JOHNNY JOHN WILLIAMS OR ALYVIA NYCOLE",
+"new_owner":"CLATER LYNDSEY M TR",
+"old_mail":"12137 RIDGE RD, KING GEORGE, VA, 22485",
+"old_deed":[
+2889,
+0
+],
+"new_deed":[
+3062,
+0
+],
+"sale_year":2026,
+"sale_price":510000,
+"note":"THE LYNDSEY MICHELLE CLATER LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":5985,
+"pin":"26         1",
+"site_addr":"8552 JAMES MADISON",
+"change":"OWNER",
+"old_owner":"JORDAN LEON A OR RUBY L",
+"new_owner":"JORDAN RUBY",
+"old_mail":"9028 JAMES MADISON PKWY, KING GEORGE, VA, 22485",
+"old_deed":[
+163,
+382
+],
+"new_deed":[
+163,
+382
+],
+"sale_year":2022,
+"sale_price":0,
+"note":"RIGHT OF SURVIVORSHIP"
+},
+{
+"date":"2026-12-23",
+"pid":6066,
+"pin":"26        26A",
+"site_addr":"13469 POPLAR NECK",
+"change":"OWNER",
+"old_owner":"KYLE ELIJAH R OR ETALS",
+"new_owner":"KYLE ELIJAH R KYLE LAUREN",
+"old_mail":"13469 POPLAR NECK RD, KING GEORGE, VA, 22485",
+"old_deed":[
+2386,
+0
+],
+"new_deed":[
+3470,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6149,
+"pin":"26        52B",
+"site_addr":"13110 STATE",
+"change":"OWNER",
+"old_owner":"BOWIE JANICE OR RICHMOND III KIPPERS LAUREN OR KIERAN",
+"new_owner":"BOWIE JANICE OR RICHMOND III KOPPERS LAUREN OR KIERAN",
+"old_mail":"13110 STATE RD, KING GEORGE, VA, 22485",
+"old_deed":[
+1626,
+0
+],
+"new_deed":[
+1626,
+0
+],
+"sale_year":2026,
+"sale_price":1026346,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6175,
+"pin":"26        62A",
+"site_addr":"14708 POPLAR NECK",
+"change":"OWNER",
+"old_owner":"CHESTNUT OAKS LLC ET ALS",
+"new_owner":"LANDINO ALFRED J",
+"old_mail":"PO BOX 34, NINDE, VA, 22526",
+"old_deed":[
+140,
+0
+],
+"new_deed":[
+2979,
+0
+],
+"sale_year":2026,
+"sale_price":194000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6205,
+"pin":"26        71A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"FREY LEORA L",
+"new_owner":"SIGMON DERICK II OR SIGMON AMY",
+"old_mail":"14109 RIDGE RD, KING GEORGE, VA, 22485",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+3456,
+0
+],
+"sale_year":2026,
+"sale_price":335000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6206,
+"pin":"26        72",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"FREY LEORA L",
+"new_owner":"SIGMON DERICK II OR SIGMON AMY",
+"old_mail":"14109 RIDGE RD, KING GEORGE, VA, 22485",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+3456,
+0
+],
+"sale_year":2026,
+"sale_price":335000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6207,
+"pin":"26        72A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"FREY LEORA L",
+"new_owner":"SIGMON DERICK II OR SIGMON AMY",
+"old_mail":"14109 RIDGE RD, KING GEORGE, VA, 22485",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+3456,
+0
+],
+"sale_year":2026,
+"sale_price":335000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6208,
+"pin":"26        73",
+"site_addr":"14109 RIDGE",
+"change":"OWNER",
+"old_owner":"FREY LEORA L",
+"new_owner":"SIGMON DERICK II OR SIGMON AMY",
+"old_mail":"14109 RIDGE RD, KING GEORGE, VA, 22485",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+3456,
+0
+],
+"sale_year":2026,
+"sale_price":335000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6316,
+"pin":"26A  3     9A",
+"site_addr":"15078 MISTY",
+"change":"OWNER",
+"old_owner":"BOWLES FRANK P OR ELIZABETH B",
+"new_owner":"BOWLES ELIZABETH B",
+"old_mail":"15078 MISTY LN, KING GEORGE, VA, 22485",
+"old_deed":[
+421,
+287
+],
+"new_deed":[
+421,
+287
+],
+"sale_year":2024,
+"sale_price":0,
+"note":"FRANK PATRICK BOWELS DOD 08-12-2024; RIGHT OF SURVIVORSHIP"
+},
+{
+"date":"2026-12-23",
+"pid":6537,
+"pin":"27        64C",
+"site_addr":"9414 TETOTUM",
+"change":"OWNER",
+"old_owner":"WILKERSON JULIAN M & EMMA MAY",
+"new_owner":"WILKERSON JULIAN M TR EMMA M TR",
+"old_mail":"9414 TETOTUM RD, KING GEORGE, VA, 22485",
+"old_deed":[
+116,
+660
+],
+"new_deed":[
+2925,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE WILKERSON FAMILY LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":6539,
+"pin":"27        64E",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"WILKERSON JULIAN M OR EMMA MAY",
+"new_owner":"WILKERSON JULIAN M TR EMMA M TR",
+"old_mail":"9414 TETOTUM RD, KING GEORGE, VA, 22485",
+"old_deed":[
+198,
+89
+],
+"new_deed":[
+2926,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE WILKERSON FAMILY LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":6564,
+"pin":"27        66A",
+"site_addr":"9392 WINDSOR",
+"change":"OWNER",
+"old_owner":"PINEVIEW LLC ET ALS",
+"new_owner":"HAYHURST TYLER L",
+"old_mail":"PO BOX 34, NINDE, VA, 22526",
+"old_deed":[
+140,
+0
+],
+"new_deed":[
+3736,
+0
+],
+"sale_year":2026,
+"sale_price":355000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6652,
+"pin":"27A  1     3",
+"site_addr":"11328 ROUND HILL ESTATE",
+"change":"OWNER",
+"old_owner":"BLOMBERG PAULINE OR FERRELL HELEN DENISE",
+"new_owner":"BLOMBERG PAULINE",
+"old_mail":"11328 ROUND HILL ESTATE DR, KING GEORGE, VA, 22485",
+"old_deed":[
+40,
+0
+],
+"new_deed":[
+3576,
+0
+],
+"sale_year":2026,
+"sale_price":151720,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6692,
+"pin":"28        17B",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"BAGLEY CINDY",
+"new_owner":"V. B. JESSICA LLC",
+"old_mail":"102 WOODLAND DR, GEORGETOWN, KY, 40324",
+"old_deed":[
+2509,
+0
+],
+"new_deed":[
+3601,
+0
+],
+"sale_year":2026,
+"sale_price":700000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6703,
+"pin":"28        22",
+"site_addr":"17405 ROSIERS CREEK",
+"change":"OWNER",
+"old_owner":"BAGLEY CINDY",
+"new_owner":"V. B. JESSICA LLC",
+"old_mail":"102 WOODLAND DR, GEORGETOWN, KY, 40324",
+"old_deed":[
+2510,
+0
+],
+"new_deed":[
+3601,
+0
+],
+"sale_year":2026,
+"sale_price":700000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6768,
+"pin":"3        11C",
+"site_addr":"2636 LYNN ALLEN",
+"change":"OWNER",
+"old_owner":"ALDERMAN LAURA RALSTON OR MARK",
+"new_owner":"ETU SARAH F OR ETU JORDAN J",
+"old_mail":"2636 LYNN ALLEN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+1125,
+0
+],
+"new_deed":[
+3550,
+0
+],
+"sale_year":2026,
+"sale_price":865000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6802,
+"pin":"3         9",
+"site_addr":"2619 LYNN ALLEN",
+"change":"OWNER",
+"old_owner":"KASPER STEVEN",
+"new_owner":"MC REAL ESTATE INVESTMENTS LLC",
+"old_mail":"805 SW 10TH ST, FORT LAUDERDALE, FL, 33315",
+"old_deed":[
+2074,
+0
+],
+"new_deed":[
+3490,
+0
+],
+"sale_year":2026,
+"sale_price":207850,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":6812,
+"pin":"31        13A",
+"site_addr":"13293 CLEVE",
+"change":"OWNER",
+"old_owner":"BURGESS CHARLENE D OR FIELDS EDWARD OR ANN MARIE",
+"new_owner":"FIELDS EDWARD OR FIELDS ANNE-MARIE",
+"old_mail":"13293 CLEVE DR, KING GEORGE, VA, 22485",
+"old_deed":[
+3487,
+0
+],
+"new_deed":[
+299,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"JOINT TENANTS WITH RIGHTS OF SURVIVIOR SHIP: CHARLENE DARNELL BURGESS DOD 04-24-2026"
+},
+{
+"date":"2026-12-23",
+"pid":6856,
+"pin":"31        45",
+"site_addr":"6309 BERRY PLAINS",
+"change":"OWNER",
+"old_owner":"MODESITT EDWIN RANDOLPH OR GINA M",
+"new_owner":"MODESITT GINA M",
+"old_mail":"PO BOX 146, DOGUE, VA, 22451",
+"old_deed":[
+495,
+356
+],
+"new_deed":[
+495,
+356
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DEATH CERT FOR EDWIN RANDOLPH MODESITT DOD 10-14-2026"
+},
+{
+"date":"2026-12-23",
+"pid":7039,
+"pin":"33       104D",
+"site_addr":"11418 JERSEY",
+"change":"OWNER",
+"old_owner":"HDS REAL ESTATE INVESTMENTS LLC TR",
+"new_owner":"WINDSOR DONALD S",
+"old_mail":"9203 HOLLY LEAF DR, FREDERICKSBURG, VA, 22407",
+"old_deed":[
+1035,
+0
+],
+"new_deed":[
+3309,
+0
+],
+"sale_year":2026,
+"sale_price":379900,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":7162,
+"pin":"33       155",
+"site_addr":"12447 KINGS",
+"change":"OWNER",
+"old_owner":"LEWIS RUTH ASHTON;LIFE ESTATE GARLAND SHIRLEY ET AL",
+"new_owner":"ASHTON VERNELL O",
+"old_mail":"12447 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+285,
+183
+],
+"new_deed":[
+2924,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":7176,
+"pin":"33       167",
+"site_addr":"12388 KINGS",
+"change":"OWNER",
+"old_owner":"PINEVIEW LLC ET ALS",
+"new_owner":"BATES ESTATES 12388 LLC",
+"old_mail":"PO BOX 34, NINDE, VA, 22526",
+"old_deed":[
+140,
+0
+],
+"new_deed":[
+3140,
+0
+],
+"sale_year":2026,
+"sale_price":110000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":7180,
+"pin":"33        18A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"BIGGS BRADLEY RICHARD OR LEINZKING KIELI",
+"new_owner":"ALLEN STANLEY JR OR ALLEN NEDA",
+"old_mail":"13142 MIDWAY RD, KING GEORGE, VA, 22485",
+"old_deed":[
+1329,
+0
+],
+"new_deed":[
+3290,
+0
+],
+"sale_year":2026,
+"sale_price":855000,
+"note":"DEED OF ASSUMPTION (ASSUMPTION AMOUNT 434,238.07)"
+},
+{
+"date":"2026-12-23",
+"pid":7184,
+"pin":"33        19B",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"BIGGS BRADLEY RICHARD OR LEINZKING KIELI",
+"new_owner":"ALLEN STANLEY JR OR ALLEN NEDA",
+"old_mail":"13142 MIDWAY RD, KING GEORGE, VA, 22485",
+"old_deed":[
+1329,
+0
+],
+"new_deed":[
+3290,
+0
+],
+"sale_year":2026,
+"sale_price":855000,
+"note":"DEED OF ASSUMPTION (ASSUMPTION AMOUNT 434,238.07)"
+},
+{
+"date":"2026-12-23",
+"pid":7185,
+"pin":"33        19C",
+"site_addr":"13142 MIDWAY",
+"change":"OWNER",
+"old_owner":"BIGGS BRADLEY RICHARD OR LEINZKING KIELI",
+"new_owner":"ALLEN STANLEY JR OR ALLEN NEDA",
+"old_mail":"13142 MIDWAY RD, KING GEORGE, VA, 22485",
+"old_deed":[
+1329,
+0
+],
+"new_deed":[
+3290,
+0
+],
+"sale_year":2026,
+"sale_price":855000,
+"note":"DEED OF ASSUMPTION (ASSUMPTION AMOUNT 434,238.07)"
+},
+{
+"date":"2026-12-23",
+"pid":7203,
+"pin":"33        30A",
+"site_addr":"13416 MIDWAY",
+"change":"OWNER",
+"old_owner":"ELLER KEVIN J OR REGINA A",
+"new_owner":"ABBOTT MADALYN OR ABBOTT ALEX",
+"old_mail":"13416 MIDWAY DR, KING GEORGE, VA, 22485",
+"old_deed":[
+483,
+694
+],
+"new_deed":[
+3380,
+0
+],
+"sale_year":2026,
+"sale_price":610000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":7224,
+"pin":"33        42",
+"site_addr":"13465 JAMES MADISON",
+"change":"OWNER",
+"old_owner":"SHORT JAMES B OR BENILDA L",
+"new_owner":"SHORT BENILDA L",
+"old_mail":"13465 JAMES MADISON PKWY, KING GEORGE, VA, 22485",
+"old_deed":[
+5340,
+0
+],
+"new_deed":[
+312,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"JAMES BERT SHORT DOD 08-28-2025, RIGHT OF SURVIVORSHIP"
+},
+{
+"date":"2026-12-23",
+"pid":7225,
+"pin":"33        42A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SHORT JAMES B OR BENILDA L",
+"new_owner":"SHORT BENILDA L",
+"old_mail":"13465 JAMES MADISON PKWY, KING GEORGE, VA, 22485",
+"old_deed":[
+314,
+386
+],
+"new_deed":[
+312,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"JAMES BERT SHORT DOD 08-28-2025, RIGHT OF SURVIVORSHIP"
+},
+{
+"date":"2026-12-23",
+"pid":7273,
+"pin":"33        68C",
+"site_addr":"12357 MT ROSE",
+"change":"OWNER",
+"old_owner":"ENSMINGER TROY H",
+"new_owner":"ENSMINGER TROY H ENSMINGER DEBBIE ANN",
+"old_mail":"12357 MT ROSE DR, KING GEORGE, VA, 22485",
+"old_deed":[
+2037,
+0
+],
+"new_deed":[
+2037,
+0
+],
+"sale_year":2022,
+"sale_price":191000,
+"note":"GRANTOR: ENSMINGER FREDDIE F & FRANCES L"
+},
+{
+"date":"2026-12-23",
+"pid":7321,
+"pin":"33        98",
+"site_addr":"13481 JAMES MADISON",
+"change":"OWNER",
+"old_owner":"SHORT JAMES B",
+"new_owner":"ESTATE OF JAMES B SHORT",
+"old_mail":"13465 JAMES MADISON PKWY, KING GEORGE, VA, 22485",
+"old_deed":[
+314,
+384
+],
+"new_deed":[
+312,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"JAMES BERT SHORT DOD 08-28-2025"
+},
+{
+"date":"2026-12-23",
+"pid":7616,
+"pin":"34        70E",
+"site_addr":"",
+"change":"DEED_REF",
+"old_owner":"CANNONE THERESA TR THERESA CANNONE LIVING TRUST",
+"new_owner":"CANNONE THERESA TR THERESA CANNONE LIVING TRUST",
+"old_mail":"30 UNIVERSITY DR, RONKONKOMA, NY, 11779",
+"old_deed":[
+10160,
+0
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2014,
+"sale_price":0,
+"note":"GRANTOR: CANNONE ANTHONY RAYMOND TR"
+},
+{
+"date":"2026-12-23",
+"pid":7678,
+"pin":"34        83",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"WESTBROOKE HOMES LLC",
+"new_owner":"NORWOOD KIMBERLEE D OR HOOD ROBERT T SR",
+"old_mail":"7989 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+1127,
+0
+],
+"new_deed":[
+2974,
+0
+],
+"sale_year":2026,
+"sale_price":95013,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":7693,
+"pin":"34        90",
+"site_addr":"14516 KINGS",
+"change":"OWNER",
+"old_owner":"DAVIS WILLETTE M OR DAVIS G W III",
+"new_owner":"DAVIS III GEORGE W",
+"old_mail":"14516 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+830,
+0
+],
+"new_deed":[
+830,
+0
+],
+"sale_year":2023,
+"sale_price":0,
+"note":"WILLETTE M DAVIS GREENE DOD 08-16-2023 INST 0900000830 DG RIGHT OF SURVIVORSHIP"
+},
+{
+"date":"2026-12-23",
+"pid":7788,
+"pin":"35        17A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"KEYS EREEKA L",
+"new_owner":"PROCTOR DASAN A PROCTOR TANISAHIA OR DANIEL",
+"old_mail":"1123 45TH PLACE SE, WASHINGTON, DC, 20019",
+"old_deed":[
+3008,
+0
+],
+"new_deed":[
+3741,
+0
+],
+"sale_year":2026,
+"sale_price":170000,
+"note":"DASON PROCTOR 1/2 INTEREST,TENANTS IN COMMON WITH 1/2 INTEREST TANISHIA V PROTOR AND DANIEL PROCTOR MARRIED AND RIGHT OF SURVIVORSHIP"
+},
+{
+"date":"2026-12-23",
+"pid":7846,
+"pin":"35        35",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"DAVIS WILLETTE M ETAL",
+"new_owner":"MCDOWNEY ALEXANDER SR ET ALS",
+"old_mail":"16285 STONEY KNOLL RD, KING GEORGE, VA, 22485",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+19,
+239
+],
+"sale_year":2023,
+"sale_price":0,
+"note":"WILLETTE DAVIS (MCDOWNEY GREENE) DOD 08-16-2023 SEE NOTES"
+},
+{
+"date":"2026-12-23",
+"pid":7854,
+"pin":"35         4A",
+"site_addr":"16087 ROUND HILL",
+"change":"OWNER",
+"old_owner":"GILL MARY LOUISE JENKINS JAMES AUSTIN",
+"new_owner":"RIVERA JUSTIN D OR RIVERA TAYLOR N",
+"old_mail":"11457 WINTERS RIDGE, KING GEORGE, VA, 22485",
+"old_deed":[
+51,
+0
+],
+"new_deed":[
+3001,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":7874,
+"pin":"35        56",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"FOGG JAMES RANDOLPH JR ETAL OWSLEY ROBIN F & FOGG RANDY",
+"new_owner":"FOGG JAMES RANDOLPH JR ETAL OWSLEY ROBYN F & FOGG RANDY",
+"old_mail":"1208 PARKSIDE, PEACHTREE CITY, GA, 30269",
+"old_deed":[
+310,
+184
+],
+"new_deed":[
+310,
+184
+],
+"sale_year":1998,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":7893,
+"pin":"35        71",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"EDELF ASSOCIATES LLC",
+"new_owner":"THE NATURE CONSERVANCY",
+"old_mail":"543 LONGFIELD RD, COLONIAL BEACH, VA, 22443",
+"old_deed":[
+1705,
+278
+],
+"new_deed":[
+3387,
+0
+],
+"sale_year":2026,
+"sale_price":900000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":7896,
+"pin":"35        71C",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"EDELF ASSOCIATES LLC",
+"new_owner":"THE NATURE CONSERVANCY",
+"old_mail":"543 LONGFIELD RD, COLONIAL BEACH, VA, 22443",
+"old_deed":[
+1705,
+278
+],
+"new_deed":[
+3387,
+0
+],
+"sale_year":2026,
+"sale_price":900000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8044,
+"pin":"39        32",
+"site_addr":"12245 SALEM CHURCH",
+"change":"OWNER",
+"old_owner":"MORRIS ROBERT C OR CECILIA B",
+"new_owner":"MORRIS XAVIER C TR ROBERT & CECILIA MORRIS IRR TR",
+"old_mail":"12245 SALEM CHURCH RD, KING GEORGE, VA, 22485",
+"old_deed":[
+2266,
+0
+],
+"new_deed":[
+3745,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"XAVIER MORRIS TRUSTEE OF THE ROBERT AND CECILIA MORRIS IRREVOCABLE TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":8168,
+"pin":"40        49E",
+"site_addr":"15073 STONEY KNOLL",
+"change":"OWNER",
+"old_owner":"FIELDS DWIGHT G OR CAROLYN C",
+"new_owner":"FIELDS DWIGHT TR FIELDS CAROLYN TR",
+"old_mail":"15073 STONEY KNOLL RD, KING GEORGE, VA, 22485",
+"old_deed":[
+290,
+199
+],
+"new_deed":[
+3158,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE FIELDS FAMILY TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":8176,
+"pin":"40        55",
+"site_addr":"15267 KINGS",
+"change":"OWNER",
+"old_owner":"PHILYAW JACKIE LEE OR SANDRA MARIE",
+"new_owner":"ROLLINS TROY A OR ROLLINS DIANA",
+"old_mail":"15267 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+4688,
+0
+],
+"new_deed":[
+3166,
+0
+],
+"sale_year":2026,
+"sale_price":493000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8344,
+"pin":"41        53",
+"site_addr":"17003 KINGS",
+"change":"OWNER",
+"old_owner":"ALLENSWORTH F L ESTATE & GRIGSBY MA",
+"new_owner":"WESTON HOMES INC",
+"old_mail":"9 WAKEFIELD AVE, FREDERICKSBURG, VA, 22405",
+"old_deed":[
+166,
+193
+],
+"new_deed":[
+3771,
+0
+],
+"sale_year":2026,
+"sale_price":125000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8390,
+"pin":"5         5J",
+"site_addr":"5405 CHATTERTON",
+"change":"OWNER",
+"old_owner":"SEGAR THOMAS L JR OR BARBARA L",
+"new_owner":"SEGAR BARBARA TR SEGAR FAMILY TRUST",
+"old_mail":"12100 CHANCELLORS VILLAGE LN, FREDERICKSBURG, VA, 22407",
+"old_deed":[
+461,
+630
+],
+"new_deed":[
+2961,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THOMAS L SEGAR JR DOD 02/09/2024"
+},
+{
+"date":"2026-12-23",
+"pid":8502,
+"pin":"8        23",
+"site_addr":"5434 STRAWBERRY",
+"change":"OWNER",
+"old_owner":"FRAZER RICHARD A & PATRICIA B",
+"new_owner":"HAWKINS ISAIAH OR HAWKINS LOYE",
+"old_mail":"12100 CHANCELLORS VILLAGE LN APT 4317, FREDERICKSBURG, VA, 22407",
+"old_deed":[
+100,
+156
+],
+"new_deed":[
+2959,
+0
+],
+"sale_year":2026,
+"sale_price":540000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8516,
+"pin":"8        31",
+"site_addr":"13429 DAHLGREN",
+"change":"OWNER",
+"old_owner":"ESMOND CODY J OR LEIGH K",
+"new_owner":"SOMERS LUKE R",
+"old_mail":"13429 DAHLGREN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+1767,
+0
+],
+"new_deed":[
+3059,
+0
+],
+"sale_year":2026,
+"sale_price":460000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8696,
+"pin":"8C  1     4",
+"site_addr":"5381 STRAWBERRY",
+"change":"OWNER",
+"old_owner":"JONES JOSEPH P;JR OR TERRIE L",
+"new_owner":"MEEHAN FELECIA E L OR MEEHAN RONALD L II",
+"old_mail":"5381 STRAWBERRY LN, KING GEORGE, VA, 22485",
+"old_deed":[
+68810,
+0
+],
+"new_deed":[
+3560,
+0
+],
+"sale_year":2026,
+"sale_price":560000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8719,
+"pin":"9        32",
+"site_addr":"15299 BALLANTRAE",
+"change":"OWNER",
+"old_owner":"STEPHENS DOUGLAS OR TANYA",
+"new_owner":"SCHRINER RAYMOND OR DERR-SCHRINER REBECCA",
+"old_mail":"15299 BALLANTRAE AVE, KING GEORGE, VA, 22485",
+"old_deed":[
+873,
+0
+],
+"new_deed":[
+3141,
+0
+],
+"sale_year":2026,
+"sale_price":755000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8774,
+"pin":"9        48",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"MATTHEWS J L LLC",
+"new_owner":"MATHIAS HOLDINGS LLC",
+"old_mail":"3914 HALSEY ST, KENSINGTON, MD, 20895",
+"old_deed":[
+354,
+0
+],
+"new_deed":[
+1664,
+0
+],
+"sale_year":2026,
+"sale_price":900000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8777,
+"pin":"9         5",
+"site_addr":"3542 MATHIAS POINT",
+"change":"OWNER",
+"old_owner":"BROAD WATER INNOVATIONS",
+"new_owner":"POTOMAC VIEW KG LLC",
+"old_mail":"2108 WEST LABURNUM AVE, RICHMOND, VA, 23227",
+"old_deed":[
+260,
+0
+],
+"new_deed":[
+5407,
+0
+],
+"sale_year":2020,
+"sale_price":2500000,
+"note":"GRANTOR: PR FARM LLC"
+},
+{
+"date":"2026-12-23",
+"pid":8789,
+"pin":"9        55A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"CARLOS SHARON OR ELDRIDGE ARZELLAR",
+"new_owner":"CAROLS SHARON S",
+"old_mail":"16475 SCHOOL HOUSE RD, KING GEORGE, VA, 22485",
+"old_deed":[
+528,
+528
+],
+"new_deed":[
+2945,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8790,
+"pin":"9        55B",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"CARLOS SHARON OR ELDRIDGE ARZELLAR",
+"new_owner":"CAROLS SHARON S",
+"old_mail":"16475 SCHOOL HOUSE RD, KING GEORGE, VA, 22485",
+"old_deed":[
+528,
+528
+],
+"new_deed":[
+2945,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8796,
+"pin":"9        57",
+"site_addr":"16475 SCHOOL HOUSE",
+"change":"OWNER",
+"old_owner":"CARLOS SHARON OR ELDRIDGE ARZELLAR",
+"new_owner":"CAROLS SHARON S",
+"old_mail":"16475 SCHOOL HOUSE RD, KING GEORGE, VA, 22485",
+"old_deed":[
+528,
+528
+],
+"new_deed":[
+2945,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8924,
+"pin":"9B  1    12",
+"site_addr":"4498 POTOMAC",
+"change":"OWNER",
+"old_owner":"BUMBRY ALONZA BENJAMIN",
+"new_owner":"RIVER POTOMAC LLC",
+"old_mail":"28 TREMBLANT CT, LUTHERVILLE, MD, 21093",
+"old_deed":[
+449,
+173
+],
+"new_deed":[
+3588,
+0
+],
+"sale_year":2026,
+"sale_price":106000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":8937,
+"pin":"9B  1    20A",
+"site_addr":"4396 POTOMAC",
+"change":"OWNER",
+"old_owner":"D & R HOME ENTERPRISES LLC",
+"new_owner":"JACKSON JORDAN N OR AUTH DANIELLE P",
+"old_mail":"3360 GOUGH DR, WALDORF, MD, 20602",
+"old_deed":[
+26040,
+0
+],
+"new_deed":[
+3152,
+0
+],
+"sale_year":2026,
+"sale_price":320000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":9004,
+"pin":"9C 11   185",
+"site_addr":"4299 DANUBE",
+"change":"OWNER",
+"old_owner":"CARNEY JEFFREY H OR JULIENNE",
+"new_owner":"CARNEY JEFFREY TR CARNEY JULIENNE TR",
+"old_mail":"4299 DANUBE DR, KING GEORGE, VA, 22485",
+"old_deed":[
+326,
+609
+],
+"new_deed":[
+3607,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE JEFFREY AND JULIENNE CARNEY LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":9023,
+"pin":"9C 12   204",
+"site_addr":"4366 SAVANNAH",
+"change":"OWNER",
+"old_owner":"BEATTY JONATHAN M",
+"new_owner":"SECRETARY OF VETERANS AFFAIRS",
+"old_mail":"4366 SAVANNAH ST, KING GEORGE, VA, 22485",
+"old_deed":[
+67922,
+0
+],
+"new_deed":[
+3544,
+0
+],
+"sale_year":2026,
+"sale_price":155000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":9143,
+"pin":"9C  9   109",
+"site_addr":"4356 CHESAPEAKE",
+"change":"OWNER",
+"old_owner":"THORNE BRENDA JOYCE",
+"new_owner":"DUTT IAN A",
+"old_mail":"4356 CHESAPEAKE PLACE, KING GEORGE, VA, 22485",
+"old_deed":[
+28240,
+0
+],
+"new_deed":[
+3624,
+0
+],
+"sale_year":2026,
+"sale_price":295000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":9145,
+"pin":"9C  9   111",
+"site_addr":"4395 ALBEMARLE",
+"change":"OWNER",
+"old_owner":"TREMPER WILLIAM DAVID III OR LORI J",
+"new_owner":"TREMPER WILLIAM DAVID III",
+"old_mail":"4395 ALBEMARLE CT, KING GEORGE, VA, 22485",
+"old_deed":[
+251,
+131
+],
+"new_deed":[
+251,
+131
+],
+"sale_year":2002,
+"sale_price":0,
+"note":"LORI JO TREMPTER DOD 05-26-2002 DEATH CERTIFICATE"
+},
+{
+"date":"2026-12-23",
+"pid":9314,
+"pin":"9F  2    61",
+"site_addr":"5209 DRAKES",
+"change":"OWNER",
+"old_owner":"SIMM LINDSAY M",
+"new_owner":"BARNETT GEORGIANNA M",
+"old_mail":"5209 DRAKES CT, KING GEORGE, VA, 22485",
+"old_deed":[
+1066,
+0
+],
+"new_deed":[
+3638,
+0
+],
+"sale_year":2026,
+"sale_price":340000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":9358,
+"pin":"16E  2     1",
+"site_addr":"12270 CLEYDAEL",
+"change":"OWNER",
+"old_owner":"PIERSON KENNETH L JR OR LORA L",
+"new_owner":"PIERSON LORA L",
+"old_mail":"12270 CLEYDAEL BLVD, KING GEORGE, VA, 22485",
+"old_deed":[
+415,
+273
+],
+"new_deed":[
+415,
+273
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DEATH CERT FOR KENNETH LAWTON PIERSON JR DOD 10-22-2026"
+},
+{
+"date":"2026-12-23",
+"pid":9507,
+"pin":"21A  7   127",
+"site_addr":"1183 OAKLAND",
+"change":"OWNER",
+"old_owner":"TERCZAK ZACHARY A",
+"new_owner":"LEFORT TODD",
+"old_mail":"1183 OAKLAND DR, KING GEORGE, VA, 22485",
+"old_deed":[
+6215,
+0
+],
+"new_deed":[
+2971,
+0
+],
+"sale_year":2026,
+"sale_price":426000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":9518,
+"pin":"21A  7   138",
+"site_addr":"1087 GARNER",
+"change":"OWNER",
+"old_owner":"FORINGER MORIAH ELIZABETH OR SMITH CHRISTOPHER ROBERT",
+"new_owner":"DE LEON ADILENE JUAREZ MARIA O",
+"old_mail":"1087 GARNER DR, KING GEORGE, VA, 22485",
+"old_deed":[
+31430,
+0
+],
+"new_deed":[
+3514,
+0
+],
+"sale_year":2026,
+"sale_price":365000,
+"note":"TENANTS IN COMMON 99% INTEREST UNTO ADILENE DE LEON AND 1% INTEREST UNTO MARIA ORALIE JUAREX"
+},
+{
+"date":"2026-12-23",
+"pid":9543,
+"pin":"21A  7   195",
+"site_addr":"8546 BUSH",
+"change":"OWNER",
+"old_owner":"HEFLIN ROBERT C JR OR HEFLIN JULIE F",
+"new_owner":"HEFLIN ROBERT C JR TR HEFLIN JULIE F TR",
+"old_mail":"8546 BUSH ST, KING GEORGE, VA, 22485",
+"old_deed":[
+357,
+0
+],
+"new_deed":[
+3555,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DEED OF GIFT FOR THE ROBERT AND JULIE HELFIN TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":9628,
+"pin":"23E  1     8",
+"site_addr":"10016 FRANCIS FOLSOM",
+"change":"OWNER",
+"old_owner":"COURTNEY GREGORY E",
+"new_owner":"PECK CODY T OR PECK STACEY",
+"old_mail":"10016 FRANCIS FOLSOM DR, KING GEORGE, VA, 22485",
+"old_deed":[
+733,
+0
+],
+"new_deed":[
+2962,
+0
+],
+"sale_year":2026,
+"sale_price":450000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":9650,
+"pin":"28        22A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"BAGLEY CINDY",
+"new_owner":"V. B. JESSICA LLC",
+"old_mail":"102 WOODLAND DR, GEORGETOWN, KY, 40324",
+"old_deed":[
+2508,
+0
+],
+"new_deed":[
+3601,
+0
+],
+"sale_year":2026,
+"sale_price":700000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":9982,
+"pin":"14         6M",
+"site_addr":"6209 DIAMOND VIEW",
+"change":"OWNER",
+"old_owner":"DANIELSON JOHN III OR MOORE MICHELLE",
+"new_owner":"DANIELSON JOHN III OR DANIELSON MICHELLE L M",
+"old_mail":"803 SUNKEN RD, FREDERICKSBURG, VA, 22401",
+"old_deed":[
+2995,
+0
+],
+"new_deed":[
+2995,
+0
+],
+"sale_year":2021,
+"sale_price":160000,
+"note":"GRANTOR: ELLIS JOY H W"
+},
+{
+"date":"2026-12-23",
+"pid":10028,
+"pin":"14E  1    32",
+"site_addr":"7825 FITZHUGH",
+"change":"OWNER",
+"old_owner":"COZAD JR MICHAEL C OR SAGHAFI KATRIN",
+"new_owner":"COZAD MICHAEL JR TR SAGHAFI KATRIN TR",
+"old_mail":"7204 SONTAG WAY, SPRINGFIELD, VA, 22153",
+"old_deed":[
+1294,
+0
+],
+"new_deed":[
+3420,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":10100,
+"pin":"16F  1    14",
+"site_addr":"12027 DAHLGREN",
+"change":"OWNER",
+"old_owner":"ROSE WILLIAM C",
+"new_owner":"ROSE ANITA J ET ALS",
+"old_mail":"PO BOX 22, KING GEORGE, VA, 22485",
+"old_deed":[
+160,
+0
+],
+"new_deed":[
+249,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"ET ALS: CARRIE HUBBARD BRAXTON AND DANA ROSE BAILEY"
+},
+{
+"date":"2026-12-23",
+"pid":10137,
+"pin":"16F  1    48",
+"site_addr":"6261 SALISBURY RETREAT",
+"change":"OWNER",
+"old_owner":"PEREZ GREGORY A OR THERESA M",
+"new_owner":"PEREZ GREGORY TR PEREZ THERESA TR",
+"old_mail":"6261 SALISBURY RETREAT, KING GEORGE, VA, 22485",
+"old_deed":[
+532,
+475
+],
+"new_deed":[
+2970,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"GREGORY AND THERESA PEREZ LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":10242,
+"pin":"21A  8    65",
+"site_addr":"9007 MULLEN",
+"change":"OWNER",
+"old_owner":"BENSON DONALD B",
+"new_owner":"BENSON DONALD TR DONALD B BENSON LIV TR",
+"old_mail":"9007 MULLEN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+295,
+640
+],
+"new_deed":[
+3443,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE DONALD B BENSON LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":10330,
+"pin":"25         9A",
+"site_addr":"10975 COLBYS",
+"change":"OWNER",
+"old_owner":"MARQUEZ MARCUS A",
+"new_owner":"CLARKE SANDRA",
+"old_mail":"PO BOX 1261, KING GEORGE, VA, 22485",
+"old_deed":[
+339,
+335
+],
+"new_deed":[
+2977,
+0
+],
+"sale_year":2026,
+"sale_price":439900,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":10423,
+"pin":"35        76A",
+"site_addr":"17162 WOLFTRAP",
+"change":"OWNER",
+"old_owner":"JONES JEREMY W OR JENNIFER R",
+"new_owner":"JONES JEREMY W",
+"old_mail":"17162 WOLF TRAP RD, KING GEORGE, VA, 22485",
+"old_deed":[
+4073,
+0
+],
+"new_deed":[
+4073,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"JENNIFER RENEE JONES DOD 11-22-2026, RIGHT OF SURVIVORSHIP"
+},
+{
+"date":"2026-12-23",
+"pid":10555,
+"pin":"9G  1   174",
+"site_addr":"17021 VILLAGE",
+"change":"OWNER",
+"old_owner":"MCCUNE MAURICE L ESTATE ET ALS",
+"new_owner":"LINAO BRANDHO R LINAO ANGELENA D",
+"old_mail":"18071 THREE NOTCH RD, LEXINGTON PARK, MD, 20653",
+"old_deed":[
+155,
+0
+],
+"new_deed":[
+3695,
+0
+],
+"sale_year":2026,
+"sale_price":350000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":10619,
+"pin":"15C  2     7",
+"site_addr":"9486 MOHAWK",
+"change":"OWNER",
+"old_owner":"TUTHILL HARRIETT S OR IRVIN CRAIG TUTHILL",
+"new_owner":"TUTHILL IRVIN CRAIG",
+"old_mail":"9486 MOWHAWK DR, KING GEORGE, VA, 22485",
+"old_deed":[
+64800,
+0
+],
+"new_deed":[
+64800,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"HARRIETT SUE TUTHILL DOD 09/16/2026, RIGHT OF SURVIVORSHIP"
+},
+{
+"date":"2026-12-23",
+"pid":10705,
+"pin":"27         8E",
+"site_addr":"15497 RIDGE",
+"change":"OWNER",
+"old_owner":"REV TRST MARY SHACKLETON HILLIARD",
+"new_owner":"SCHNEIDER BRUCE S OR SCHNEIDER LYNETTE C",
+"old_mail":"10007 OYSTER SHELL LN, KING GEORGE, VA, 22485",
+"old_deed":[
+176,
+0
+],
+"new_deed":[
+3405,
+0
+],
+"sale_year":2026,
+"sale_price":1050000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":10768,
+"pin":"34B  1    15B",
+"site_addr":"12378 BEAVER",
+"change":"OWNER",
+"old_owner":"MCDONNELL THOMAS FRANCIS OR PATRICIA ANN",
+"new_owner":"MCDONNELL THOMAS OR ET ALS",
+"old_mail":"12378 BEAVER DR, KING GEORGE, VA, 22485",
+"old_deed":[
+4226,
+0
+],
+"new_deed":[
+2967,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"RIGHT OF SURVIVORSHIP, THOMAS MCDONNELL, PATRICIA MCDONNELL AND WILLIAM CONKLIN-MCDONNELL"
+},
+{
+"date":"2026-12-23",
+"pid":10794,
+"pin":"8D1 1    57",
+"site_addr":"13481 HARRYBERRY",
+"change":"OWNER",
+"old_owner":"WINDSOR DONALD OR PATRICIA",
+"new_owner":"BARNETT MICHAEL D OR BARNETT MARGARET L",
+"old_mail":"13481 HARRYBERRY LN, KING GEORGE, VA, 22485",
+"old_deed":[
+1957,
+0
+],
+"new_deed":[
+3297,
+0
+],
+"sale_year":2026,
+"sale_price":750000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":10924,
+"pin":"13        63L",
+"site_addr":"6476 FAIRVIEW",
+"change":"OWNER",
+"old_owner":"RADLEY VINCENT PB TR THE VINCENT PB RADLEY REVOC LIVING",
+"new_owner":"THE VINCENT PB RADLEY TRUST",
+"old_mail":"6476 FAIRVIEW DR, KING GEORGE, VA, 22485",
+"old_deed":[
+1872,
+0
+],
+"new_deed":[
+302,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"VINCENT PB RADLEY DOD 10-03-2026"
+},
+{
+"date":"2026-12-23",
+"pid":10959,
+"pin":"12        65C",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"THURSTON BRITTENY M OR JOSHUA BLAYDES",
+"new_owner":"THURSTON BRITTNEY M OR THURSTON JOSHUA BLAYDES",
+"old_mail":"6 SHORT CIR, FREDERICKSBURG, VA, 22408",
+"old_deed":[
+5659,
+0
+],
+"new_deed":[
+5659,
+0
+],
+"sale_year":2021,
+"sale_price":0,
+"note":"GRANTOR: THURSTON BRITTENY MICHELLE"
+},
+{
+"date":"2026-12-23",
+"pid":11045,
+"pin":"18A1 1     3A",
+"site_addr":"5186 WATERFRONT",
+"change":"OWNER",
+"old_owner":"PALIVODA STANLEY S OR CHMELARSKY SL",
+"new_owner":"SP INVESTMENT PROPERTIES LLC",
+"old_mail":"PO BOX 1352, DAHLGREN, VA, 22448",
+"old_deed":[
+315,
+586
+],
+"new_deed":[
+3435,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":11046,
+"pin":"18A1 1     3B",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"PALIVODA STANLEY S OR CHMELARSKY SL",
+"new_owner":"SP INVESTMENT PROPERTIES LLC",
+"old_mail":"PO BOX 1352, DAHLGREN, VA, 22448",
+"old_deed":[
+315,
+586
+],
+"new_deed":[
+3435,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":11129,
+"pin":"15C 3A    31",
+"site_addr":"7534 MATTAPONI",
+"change":"DEED_REF",
+"old_owner":"RORRER ROGER R JR OR CHRISTA D",
+"new_owner":"RORRER ROGER R JR OR CHRISTA D",
+"old_mail":"7534 MATTAPONI LN, KING GEORGE, VA, 22485",
+"old_deed":[
+190,
+0
+],
+"new_deed":[
+0,
+0
+],
+"sale_year":2008,
+"sale_price":199000,
+"note":"GRANTOR: HSBC MORTGAGE SERVICES INC"
+},
+{
+"date":"2026-12-23",
+"pid":11169,
+"pin":"25        50J",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"RIDGELINE PROPERTY VENTRUES LLC",
+"new_owner":"RIDGELINE PROPERTY VENTURES LLC",
+"old_mail":"4439 MAJESTIC LN, FAIRFAX, VA, 22033",
+"old_deed":[
+2618,
+0
+],
+"new_deed":[
+2618,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"DEED OF GIFT"
+},
+{
+"date":"2026-12-23",
+"pid":11333,
+"pin":"17B  1   117",
+"site_addr":"6990 VINING",
+"change":"OWNER",
+"old_owner":"DACHOS JONATHAN B OR KERRY ANNE",
+"new_owner":"DACHOS JONATHAN TR KERRY-ANNE TR",
+"old_mail":"6990 VINING CT, KING GEORGE, VA, 22485",
+"old_deed":[
+491,
+41
+],
+"new_deed":[
+2934,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":11439,
+"pin":"15   4    69",
+"site_addr":"8315 SADDLE",
+"change":"OWNER",
+"old_owner":"BRETON DENNIS W OR KIMBERLY M",
+"new_owner":"BRENTON DENNIS W TR BRENTON KIMBERLY M TR",
+"old_mail":"8315 SADDLE DR, KING GEORGE, VA, 22485",
+"old_deed":[
+100360,
+0
+],
+"new_deed":[
+3553,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE DENNIS & KIMBERLY BRENTON LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":11543,
+"pin":"21   2    23",
+"site_addr":"10105 WORMAN",
+"change":"OWNER",
+"old_owner":"SCHWARZROCK DON J JR",
+"new_owner":"FLANAGAN JOSEPH OR FLANAGAN KATHLEEN",
+"old_mail":"10105 WORMAN DR, KING GEORGE, VA, 22485",
+"old_deed":[
+1533,
+0
+],
+"new_deed":[
+3347,
+0
+],
+"sale_year":2026,
+"sale_price":789000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":11550,
+"pin":"21   2    30",
+"site_addr":"9956 WORMAN",
+"change":"OWNER",
+"old_owner":"ROWE CHRISTOPHER OR LISA",
+"new_owner":"MANES JOSHUA OR MANES KIMBERLY",
+"old_mail":"9956 WORMAN DR, KING GEORGE, VA, 22485",
+"old_deed":[
+509,
+601
+],
+"new_deed":[
+3391,
+0
+],
+"sale_year":2026,
+"sale_price":849000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":11745,
+"pin":"12B  1    14",
+"site_addr":"8832 MULLEN",
+"change":"OWNER",
+"old_owner":"TUCKER BERNARD W OR RUTH E",
+"new_owner":"GRANADOS-ANDRADE SULEYBY OR QUINTANILLA JOSE",
+"old_mail":"8832 MULLEN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+553,
+63
+],
+"new_deed":[
+3475,
+0
+],
+"sale_year":2026,
+"sale_price":482400,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":11759,
+"pin":"12B  1    28",
+"site_addr":"8927 MULLEN",
+"change":"OWNER",
+"old_owner":"MCKEEL JACKIE M & MICHAEL",
+"new_owner":"MCKEEL JACKIE TR MCKEEL MICHAEL TR",
+"old_mail":"8927 MULLEN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+541,
+5
+],
+"new_deed":[
+3134,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"JACKIE MICHELLE MCKEEL REVOCABLE LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":11766,
+"pin":"12B  1    36",
+"site_addr":"8896 MULLEN",
+"change":"OWNER",
+"old_owner":"CAVANO NICHOLAS B TR CAVANO KIMBERLY V TR",
+"new_owner":"BRAGG LINDA M",
+"old_mail":"8896 MULLEN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+2852,
+0
+],
+"new_deed":[
+3533,
+0
+],
+"sale_year":2026,
+"sale_price":495000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":11800,
+"pin":"21A 10   114",
+"site_addr":"1262 WINFIELD",
+"change":"OWNER",
+"old_owner":"ABOAGYE KWASI A OR GYIMAH MIRIAM",
+"new_owner":"WALSEMAN ISAAC OR BAXTER DJANEE",
+"old_mail":"4204 SKIPFARE CT, WOODBRIDGE, VA, 22192",
+"old_deed":[
+534,
+487
+],
+"new_deed":[
+3652,
+0
+],
+"sale_year":2026,
+"sale_price":525000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":11835,
+"pin":"21A 11    82",
+"site_addr":"9140 MULLEN",
+"change":"OWNER",
+"old_owner":"SALO FREDERICK MITCHELL JR OR SUSAN",
+"new_owner":"BURKHART AMBER L OR BURKHART KENNETH D",
+"old_mail":"9140 MULLEN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+485,
+786
+],
+"new_deed":[
+3538,
+0
+],
+"sale_year":2026,
+"sale_price":535000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":11851,
+"pin":"21A 11    98",
+"site_addr":"9024 MULLEN",
+"change":"OWNER",
+"old_owner":"GRINER CHARLES D AND BRENDA J",
+"new_owner":"MECCA CHRISTINA OR NISSEL KARA J",
+"old_mail":"9024 MULLEN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+789,
+0
+],
+"new_deed":[
+3449,
+0
+],
+"sale_year":2026,
+"sale_price":430000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12010,
+"pin":"9G  2    20",
+"site_addr":"4165 CHATHAM",
+"change":"OWNER",
+"old_owner":"ROGINSKY JACOB",
+"new_owner":"ROGINSKY JOSHUA",
+"old_mail":"4165 CHATHAM DR, KING GEORGE, VA, 22485",
+"old_deed":[
+110730,
+0
+],
+"new_deed":[
+2229,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"REVOCABLE TRANSER OF DEATH DEED, JACOB ROGINSKY DOD 08-09-2026,"
+},
+{
+"date":"2026-12-23",
+"pid":12113,
+"pin":"18A2 2     5",
+"site_addr":"6116 SCHOONER",
+"change":"OWNER",
+"old_owner":"SCHRINER RAYMOND G IV",
+"new_owner":"DERSERAUX JAMES D III",
+"old_mail":"6116 SCHOONER CIR, KING GEORGE, VA, 22485",
+"old_deed":[
+67340,
+0
+],
+"new_deed":[
+3113,
+0
+],
+"sale_year":2026,
+"sale_price":550000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12143,
+"pin":"18A2 2    33",
+"site_addr":"17088 WINDWARD",
+"change":"OWNER",
+"old_owner":"HAGER JOHN OR LYNDA",
+"new_owner":"LOUIE JENNIFER LAI-JHING",
+"old_mail":"17088 WINDWARD LN, KING GEORGE, VA, 22485",
+"old_deed":[
+53170,
+0
+],
+"new_deed":[
+3322,
+0
+],
+"sale_year":2026,
+"sale_price":538000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12215,
+"pin":"16   2    69",
+"site_addr":"6813 NORTH STUART",
+"change":"DEED_REF",
+"old_owner":"TESSIER EDWARD J",
+"new_owner":"TESSIER EDWARD J",
+"old_mail":"6813 N STUART RD, KING GEORGE, VA, 22485",
+"old_deed":[
+57410,
+0
+],
+"new_deed":[
+3366,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12300,
+"pin":"12   5     5",
+"site_addr":"6098 SEDGEWICK",
+"change":"OWNER",
+"old_owner":"CROCKETT ASHLEIGH D",
+"new_owner":"JAMES AARON OR JAMES ANDREA",
+"old_mail":"6098 SEDGEWICK CT, KING GEORGE, VA, 22485",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+4113,
+0
+],
+"sale_year":2020,
+"sale_price":650000,
+"note":"GRANTOR: CROCKETT ASHLEIGH D"
+},
+{
+"date":"2026-12-23",
+"pid":12334,
+"pin":"9        35EE",
+"site_addr":"5215 KINGS WOOD",
+"change":"OWNER",
+"old_owner":"SP INVESTMENT PROPERTIES LLC",
+"new_owner":"THE BEHAVIOR PLACE LLC",
+"old_mail":"17243 DAHLGREN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+2272,
+0
+],
+"new_deed":[
+3315,
+0
+],
+"sale_year":2026,
+"sale_price":645000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12414,
+"pin":"21   4     2",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"CURTIN REALTY & INVESTMENTS LLC",
+"new_owner":"KING GEORGE PARCELS REALTY LLC",
+"old_mail":"2068 BRANDT RD, YORK, SC, 29745",
+"old_deed":[
+1248,
+0
+],
+"new_deed":[
+3378,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12415,
+"pin":"21   4     6",
+"site_addr":"11084 DENNIS W KERNS",
+"change":"OWNER",
+"old_owner":"CURTIN REALTY & INVESTMENTS LLC",
+"new_owner":"KING GEORGE PARCELS REALTY LLC",
+"old_mail":"2068 BRANDT RD, YORK, SC, 29745",
+"old_deed":[
+1248,
+0
+],
+"new_deed":[
+3378,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12544,
+"pin":"24   3    24",
+"site_addr":"8271 MAMIES",
+"change":"OWNER",
+"old_owner":"ARCHER STEVE OR AMANDA",
+"new_owner":"DITTO MATTHEW L",
+"old_mail":"8271 MAMIES PLACE, KING GEORGE, VA, 22485",
+"old_deed":[
+68190,
+0
+],
+"new_deed":[
+3756,
+0
+],
+"sale_year":2026,
+"sale_price":399900,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12628,
+"pin":"9   6     3",
+"site_addr":"5423 WINDSOR",
+"change":"OWNER",
+"old_owner":"MILLER KEVIN J",
+"new_owner":"PAGE LEE LLC",
+"old_mail":"5423 WINDSOR DR, KING GEORGE, VA, 22485",
+"old_deed":[
+17650,
+0
+],
+"new_deed":[
+306000,
+0
+],
+"sale_year":2026,
+"sale_price":3746,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12675,
+"pin":"15  10    30",
+"site_addr":"6710 GINSENG",
+"change":"OWNER",
+"old_owner":"KJOSA ADAM T OR KJOSA MARIANA",
+"new_owner":"QUIGLEY MATTHEW M",
+"old_mail":"6710 GINSENG LN, KING GEORGE, VA, 22485",
+"old_deed":[
+567,
+0
+],
+"new_deed":[
+3520,
+0
+],
+"sale_year":2026,
+"sale_price":550000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12685,
+"pin":"15  10    40",
+"site_addr":"6610 GINSENG",
+"change":"OWNER",
+"old_owner":"JPI-CALEDON CROSSING HOLDING LLC",
+"new_owner":"T O'TOOLE BUILDER INC",
+"old_mail":"1300 PRINCESS ANNE ST, FREDERICKSBURG, VA, 22401",
+"old_deed":[
+32270,
+0
+],
+"new_deed":[
+3611,
+0
+],
+"sale_year":2026,
+"sale_price":240900,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12686,
+"pin":"15  10    41",
+"site_addr":"6600 GINSENG",
+"change":"OWNER",
+"old_owner":"JPI-CALEDON CROSSING HOLDING LLC",
+"new_owner":"T O'TOOLE BUILDER INC",
+"old_mail":"1300 PRINCESS ANNE ST, FREDERICKSBURG, VA, 22401",
+"old_deed":[
+32270,
+0
+],
+"new_deed":[
+3611,
+0
+],
+"sale_year":2026,
+"sale_price":240900,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12687,
+"pin":"15  10    42",
+"site_addr":"6601 GINSENG",
+"change":"OWNER",
+"old_owner":"JPI-CALEDON CROSSING HOLDING LLC",
+"new_owner":"T O'TOOLE BUILDER INC",
+"old_mail":"1300 PRINCESS ANNE ST, FREDERICKSBURG, VA, 22401",
+"old_deed":[
+32270,
+0
+],
+"new_deed":[
+3611,
+0
+],
+"sale_year":2026,
+"sale_price":240900,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12688,
+"pin":"15  10    43",
+"site_addr":"6611 GINSENG",
+"change":"OWNER",
+"old_owner":"JPI-CALEDON CROSSING HOLD 2011 LLC",
+"new_owner":"T O'TOOLE BUILDER INC",
+"old_mail":"1300 PRINCESS ANNE ST, FREDERICKSBURG, VA, 22401",
+"old_deed":[
+65200,
+0
+],
+"new_deed":[
+3611,
+0
+],
+"sale_year":2026,
+"sale_price":240900,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12711,
+"pin":"17        54B",
+"site_addr":"8169 JAMES MADISON",
+"change":"OWNER",
+"old_owner":"DATTA VINOD K OR RITA",
+"new_owner":"DIGITAL HOSPITALITY LLC",
+"old_mail":"6843 MURRAY LN, ANNANDALE, VA, 22003",
+"old_deed":[
+535,
+261
+],
+"new_deed":[
+3295,
+0
+],
+"sale_year":2026,
+"sale_price":200000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12736,
+"pin":"31   2    78",
+"site_addr":"5921 COAKLEY",
+"change":"OWNER",
+"old_owner":"BRADLEY KENNETH R OR SARAH K",
+"new_owner":"GEGESHIDZE VAMEKH OR GEGESHIDZE CINDY",
+"old_mail":"5921 COAKLEY DR, KING GEORGE, VA, 22485",
+"old_deed":[
+1158,
+0
+],
+"new_deed":[
+3043,
+0
+],
+"sale_year":2026,
+"sale_price":604000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12757,
+"pin":"17   4     1",
+"site_addr":"13132 BERTHAVILLE",
+"change":"DEED_REF",
+"old_owner":"CLARKSTON T E",
+"new_owner":"CLARKSTON T E",
+"old_mail":"13132 BERTHAVILLE ROAD, KING GEORGE, VA, 22485",
+"old_deed":[
+27610,
+795
+],
+"new_deed":[
+0,
+795
+],
+"sale_year":2006,
+"sale_price":0,
+"note":"GRANTOR: SJS INC&NEW HOMES INC& CLARKSTON TE"
+},
+{
+"date":"2026-12-23",
+"pid":12763,
+"pin":"23   3    12",
+"site_addr":"5948 PARSONS",
+"change":"OWNER",
+"old_owner":"MCDOWNEY TAMARA LAQUETTE OR DOMINIQUE STEVEN",
+"new_owner":"MCDOWNEY TAMARA L",
+"old_mail":"5948 PARSONS LN, KING GEORGE, VA, 22485",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+3364,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"REMOVED DOMINIQUE STEVEN MCDOWNEY FROM DEED"
+},
+{
+"date":"2026-12-23",
+"pid":12820,
+"pin":"23   3   104",
+"site_addr":"11721 HOPYARD",
+"change":"OWNER",
+"old_owner":"ONEILL ROBERT F OR TERESA M",
+"new_owner":"O'NEILL ROBERT TR O'NEILL TERESA TR",
+"old_mail":"11721 HOPYARD DR, KING GEORGE, VA, 22485",
+"old_deed":[
+3440,
+0
+],
+"new_deed":[
+3630,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE ROBERT AND TERESA O'NEILL LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":12865,
+"pin":"22   4     2A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"WRIGHT TANYA A OR HOWE FREDERIC III",
+"new_owner":"HOWE HOLDINGS LLC",
+"old_mail":"311 CANNON CIRCLE, FREDERICKSBURG, VA, 22401",
+"old_deed":[
+1848,
+201
+],
+"new_deed":[
+3425,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":12866,
+"pin":"22   4     2B",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"WRIGHT TANYA A OR HOWE FREDERIC III",
+"new_owner":"HOWE HOLDINGS LLC",
+"old_mail":"311 CANNON CIRCLE, FREDERICKSBURG, VA, 22401",
+"old_deed":[
+1848,
+201
+],
+"new_deed":[
+3426,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":13089,
+"pin":"23   5   176",
+"site_addr":"5785 COAKLEY",
+"change":"OWNER",
+"old_owner":"GEGESHIDZE VAMEKH",
+"new_owner":"KING JOHN-PAUL K OR KING KIERIAN E",
+"old_mail":"5785 COAKLEY DR, KING GEORGE, VA, 22485",
+"old_deed":[
+8540,
+0
+],
+"new_deed":[
+3609,
+0
+],
+"sale_year":2026,
+"sale_price":498000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":13235,
+"pin":"23   1     1A",
+"site_addr":"7969 KINGS",
+"change":"OWNER",
+"old_owner":"FL INVESTMENTS LLC",
+"new_owner":"MEDCONDO LLC",
+"old_mail":"6308 FIVE MILE CENTRE PK S 215, FREDERICKSBURG, VA, 22407",
+"old_deed":[
+106870,
+0
+],
+"new_deed":[
+3723,
+0
+],
+"sale_year":2026,
+"sale_price":500000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":13236,
+"pin":"23   1     1B",
+"site_addr":"7967 KINGS",
+"change":"OWNER",
+"old_owner":"FL INVESTMENTS LLC",
+"new_owner":"MEDCONDO LLC",
+"old_mail":"6308 FIVE MILE CENTRE PK S 215, FREDERICKSBURG, VA, 22407",
+"old_deed":[
+106870,
+0
+],
+"new_deed":[
+3723,
+0
+],
+"sale_year":2026,
+"sale_price":500000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":13383,
+"pin":"9   8    21",
+"site_addr":"3852 CORTLAND",
+"change":"OWNER",
+"old_owner":"LEE PHILIP J OR DAINA M",
+"new_owner":"HERRMANN LUCAS WAYNE",
+"old_mail":"9405 WHISPER CT, CHARLOTTE HALL, MD, 20622",
+"old_deed":[
+4260,
+0
+],
+"new_deed":[
+3647,
+0
+],
+"sale_year":2026,
+"sale_price":425000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":13400,
+"pin":"22       111E",
+"site_addr":"9375 HOMESTEAD",
+"change":"OWNER",
+"old_owner":"R&W HOMES INC",
+"new_owner":"SACKETT KYLE J OR SACKETT NICOLE M",
+"old_mail":"12091 JESSE LN, RUTHER GLEN, VA, 22546",
+"old_deed":[
+3023,
+0
+],
+"new_deed":[
+3063,
+0
+],
+"sale_year":2026,
+"sale_price":532300,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":13538,
+"pin":"27        19V",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"HOPKINS DOUGLAS A OR HOPKINS HEIDI S",
+"new_owner":"HOPKINS KENNETH R OR HOPKINS PAIGE J",
+"old_mail":"10223 ALDEN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+694,
+0
+],
+"new_deed":[
+3351,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":13615,
+"pin":"13        63N",
+"site_addr":"5429 CALEDON",
+"change":"OWNER",
+"old_owner":"RADLEY VINCENT PB TR THE VINCENT PB RADLEY REVOC LIVING",
+"new_owner":"THE VINCENT PB RADLEY TRUST",
+"old_mail":"6476 FAIRVIEW DR, KING GEORGE, VA, 22485",
+"old_deed":[
+1874,
+0
+],
+"new_deed":[
+302,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"VINCENT PB RADLEY DOD 10-03-2026"
+},
+{
+"date":"2026-12-23",
+"pid":13650,
+"pin":"9        81B",
+"site_addr":"4567 JAMES MADISON",
+"change":"OWNER",
+"old_owner":"MCDANIEL CAR WASH LLC",
+"new_owner":"BAYSIDE CAR WASH LLC",
+"old_mail":"8755 DAHLGREN RD, KING GEORGE, VA, 22485",
+"old_deed":[
+57320,
+0
+],
+"new_deed":[
+3445,
+0
+],
+"sale_year":2026,
+"sale_price":1529000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":13701,
+"pin":"22       111F",
+"site_addr":"9388 HOMESTEAD",
+"change":"OWNER",
+"old_owner":"R&W HOMES INC",
+"new_owner":"LEE JENNIFER OR SEYMORE JUSTIN",
+"old_mail":"12091 JESSE LN, RUTHER GLEN, VA, 22546",
+"old_deed":[
+3023,
+0
+],
+"new_deed":[
+3495,
+0
+],
+"sale_year":2026,
+"sale_price":509000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":13987,
+"pin":"32        67A",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"JORDAN LEON A SR OR RUBY L",
+"new_owner":"JORDAN RUBY L",
+"old_mail":"9028 JAMES MADISON PKWY, KING GEORGE, VA, 22485",
+"old_deed":[
+54330,
+0
+],
+"new_deed":[
+54330,
+0
+],
+"sale_year":2022,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":14284,
+"pin":"25   7    53",
+"site_addr":"11417 ORCHID",
+"change":"OWNER",
+"old_owner":"LOWE BRENDA D OR STEVEN D",
+"new_owner":"MIMS JAMES W TR MIMS DEBRA S TR",
+"old_mail":"11417 ORCHID LN, KING GEORGE, VA, 22485",
+"old_deed":[
+50,
+0
+],
+"new_deed":[
+3439,
+0
+],
+"sale_year":2026,
+"sale_price":740000,
+"note":"THE JAMES WESLEY MIM AND DEBRA SUSAN MIMS LIVING TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":14322,
+"pin":"33       152B",
+"site_addr":"14365 BONFIRE",
+"change":"OWNER",
+"old_owner":"STEELE MICHAEL L OR TANJA",
+"new_owner":"JUSZCZAK MATTHEW C OR JUSZCZAK ASHLEY A R D",
+"old_mail":"14365 BONFIRE LN, KING GEORGE, VA, 22485",
+"old_deed":[
+36490,
+0
+],
+"new_deed":[
+3613,
+0
+],
+"sale_year":2026,
+"sale_price":625000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":14451,
+"pin":"1        30",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"WESTBROOKE HOMES LLC",
+"new_owner":"HOOKER RICHARD S OR HOOKER PHADRA Y",
+"old_mail":"7989 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+2444,
+0
+],
+"new_deed":[
+3569,
+0
+],
+"sale_year":2026,
+"sale_price":545900,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":14594,
+"pin":"23  12   767",
+"site_addr":"11267 EMERALD",
+"change":"OWNER",
+"old_owner":"KREPP KAREN L OR DENNIS L",
+"new_owner":"KREPP DENNIS L TR KREPP KAREN L TR",
+"old_mail":"11267 EMERALD DR, KING GEORGE, VA, 22485",
+"old_deed":[
+2631,
+0
+],
+"new_deed":[
+3656,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"THE DENNIS AND KAREN KREPP FAMILY TRUST"
+},
+{
+"date":"2026-12-23",
+"pid":14662,
+"pin":"9   9    10B",
+"site_addr":"4235 MARKET",
+"change":"OWNER",
+"old_owner":"MP KING GEORGE LLC",
+"new_owner":"KING GEORGE PARTNERS LLC",
+"old_mail":"8009 WOLFTRAP RD, VIENNA, VA, 22027",
+"old_deed":[
+51570,
+0
+],
+"new_deed":[
+3342,
+0
+],
+"sale_year":2026,
+"sale_price":6400000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":14693,
+"pin":"26        63C",
+"site_addr":"14444 TEAL",
+"change":"OWNER",
+"old_owner":"GERDING JACOB E III OR GERDING JACOB IV",
+"new_owner":"GERDING JACOB E III OR GERDING JACOB E IV",
+"old_mail":"14444 TEAL LN, KING GEORGE, VA, 22485",
+"old_deed":[
+1773,
+0
+],
+"new_deed":[
+261,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"RECORDED WILL WITH CONT RIGHT OF SURVIVORSHIP BTW GERDING III AND GERDING IV"
+},
+{
+"date":"2026-12-23",
+"pid":15006,
+"pin":"27        43B",
+"site_addr":"11308 COYOTE",
+"change":"OWNER",
+"old_owner":"WESTON HOMES INC",
+"new_owner":"WITTER CLAYTON JOSEPH OR WITTER ELIZABETH",
+"old_mail":"17407 WILD CHERRY LANE, KING GEORGE, VA, 22485",
+"old_deed":[
+1079,
+0
+],
+"new_deed":[
+3719,
+0
+],
+"sale_year":2026,
+"sale_price":640547,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15023,
+"pin":"23  15   877",
+"site_addr":"6235 BOBCAT",
+"change":"OWNER",
+"old_owner":"OLIVER ALEXIS",
+"new_owner":"OLIVIER ALEXIS",
+"old_mail":"6235 BOBCAT LN, KING GEORGE, VA, 22485",
+"old_deed":[
+819,
+0
+],
+"new_deed":[
+819,
+0
+],
+"sale_year":2024,
+"sale_price":465000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15600,
+"pin":"25  12   123",
+"site_addr":"10680 WISTERIA",
+"change":"OWNER",
+"old_owner":"OLIVER KAYA D",
+"new_owner":"OLIVER KAYE D TR KAYE D OLIVER LIVING TR",
+"old_mail":"10680 WISTERIA LN, KING GEORGE, VA, 22485",
+"old_deed":[
+227,
+0
+],
+"new_deed":[
+3744,
+0
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15748,
+"pin":"28        28P",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"COULTRIP ROSALIE K",
+"new_owner":"WESTBROOKE HOMES LLC",
+"old_mail":"1921 MUNDY POINT RD, CALLAO, VA, 22435",
+"old_deed":[
+631,
+0
+],
+"new_deed":[
+2954,
+0
+],
+"sale_year":2026,
+"sale_price":250000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15759,
+"pin":"34       119E",
+"site_addr":"15188 ROUND HILL",
+"change":"OWNER",
+"old_owner":"WESTBROOKE HOMES LLC",
+"new_owner":"LADD CHARLES B OR LADD MADELEINE",
+"old_mail":"7989 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+2010,
+0
+],
+"new_deed":[
+3014,
+0
+],
+"sale_year":2026,
+"sale_price":630415,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15760,
+"pin":"34       119D",
+"site_addr":"15162 ROUND HILL",
+"change":"OWNER",
+"old_owner":"WESTBROOKE HOMES LLC",
+"new_owner":"FOSTER KIERSTEN OR FOSTER CARTER",
+"old_mail":"7989 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+2012,
+0
+],
+"new_deed":[
+3011,
+0
+],
+"sale_year":2026,
+"sale_price":683895,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15770,
+"pin":"16F  1    E4",
+"site_addr":"5360 PROVIDENCE",
+"change":"OWNER",
+"old_owner":"WESTBROOKE HOMES LLC",
+"new_owner":"HAYMAN ERIC S OR HAYMAN SHARESA M",
+"old_mail":"7989 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+818,
+0
+],
+"new_deed":[
+3502,
+0
+],
+"sale_year":2026,
+"sale_price":566169,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15771,
+"pin":"16F  1    E5",
+"site_addr":"5363 PROVIDENCE",
+"change":"OWNER",
+"old_owner":"WESTBROOKE HOMES LLC",
+"new_owner":"FALCO THOMAS OR FALCO CATHERINE",
+"old_mail":"7989 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+287,
+0
+],
+"new_deed":[
+2996,
+0
+],
+"sale_year":2026,
+"sale_price":985972,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15783,
+"pin":"12        18G",
+"site_addr":"8038 PASSAPATANZY",
+"change":"OWNER",
+"old_owner":"ATLANTIC BUILDERS LTD",
+"new_owner":"LANE RODNEY H OR LANE MARY K",
+"old_mail":"1955 EMANCIPATION HWY STE 201, FREDERICKSBURG, VA, 22401",
+"old_deed":[
+1056,
+0
+],
+"new_deed":[
+3320,
+0
+],
+"sale_year":2026,
+"sale_price":655577,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15790,
+"pin":"15        53J",
+"site_addr":"10016 PATAWOMEK",
+"change":"OWNER",
+"old_owner":"WESTBROOKE HOMES LLC",
+"new_owner":"PITTS DANIEL H",
+"old_mail":"7989 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+1970,
+0
+],
+"new_deed":[
+3299,
+0
+],
+"sale_year":2026,
+"sale_price":525329,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15791,
+"pin":"15        53K",
+"site_addr":"7559 INDIANTOWN",
+"change":"OWNER",
+"old_owner":"WESTBROOKE HOMES LLC",
+"new_owner":"ROSS JAMES S OR ROSS LINDA A",
+"old_mail":"7989 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+949,
+0
+],
+"new_deed":[
+3499,
+0
+],
+"sale_year":2026,
+"sale_price":881724,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15793,
+"pin":"15        53N",
+"site_addr":"7589 INDIANTOWN",
+"change":"OWNER",
+"old_owner":"WESTBROOKE HOMES LLC",
+"new_owner":"WATT CHRISTIAN",
+"old_mail":"7989 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+949,
+0
+],
+"new_deed":[
+3037,
+0
+],
+"sale_year":2026,
+"sale_price":527202,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15794,
+"pin":"15        53P",
+"site_addr":"7591 INDIANTOWN",
+"change":"OWNER",
+"old_owner":"WESTBROOKE HOMES LLC",
+"new_owner":"MILLER RAMIA",
+"old_mail":"7989 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+951,
+0
+],
+"new_deed":[
+3135,
+0
+],
+"sale_year":2026,
+"sale_price":745385,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15795,
+"pin":"15        53Q",
+"site_addr":"7621 INDIANTOWN",
+"change":"OWNER",
+"old_owner":"WESTBROOK HOMES LLC",
+"new_owner":"BAKER GARRETT T OR BAKER NANCY V",
+"old_mail":"7989 KINGS HWY, KING GEORGE, VA, 22485",
+"old_deed":[
+1552,
+0
+],
+"new_deed":[
+3178,
+0
+],
+"sale_year":2026,
+"sale_price":732710,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15824,
+"pin":"40   5    23",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"EMORY WILLIAM LARRY JR",
+"new_owner":"EMORY JR WILLIAM LARRY",
+"old_mail":"11034 BLOOMSBURY RD, KING GEORGE, VA, 22485",
+"old_deed":[
+3395,
+0
+],
+"new_deed":[
+3395,
+0
+],
+"sale_year":2025,
+"sale_price":200000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15829,
+"pin":"27A  1     9A",
+"site_addr":"11190 ROUND HILL ESTATE",
+"change":"OWNER",
+"old_owner":"LEGACY CUSTOM HOMES INC",
+"new_owner":"OESTERWINTER CARY",
+"old_mail":"8673 TRUMPET CT, KING GEORGE, VA, 22485",
+"old_deed":[
+1751,
+0
+],
+"new_deed":[
+3273,
+0
+],
+"sale_year":2026,
+"sale_price":389000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15862,
+"pin":"34        61D",
+"site_addr":"13450 ROUND HILL",
+"change":"OWNER",
+"old_owner":"WESTON HOMES INC",
+"new_owner":"LEONARD WILBUR R III OR LEONARD MAGHAN M",
+"old_mail":"17047 WILD CHERRY LN, KING GEORGE, VA, 22485",
+"old_deed":[
+2187,
+0
+],
+"new_deed":[
+3281,
+0
+],
+"sale_year":2026,
+"sale_price":604467,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15892,
+"pin":"25  14   186",
+"site_addr":"9234 LEATHERWOOD",
+"change":"OWNER",
+"old_owner":"QUALITY BUILT HOMES INC",
+"new_owner":"LOSORDO KEITH J OR LOSORDO AILEEN R",
+"old_mail":"5341 KETCH RD STE 200, PRINCE FREDERICK, MD, 20678",
+"old_deed":[
+35070,
+0
+],
+"new_deed":[
+3100,
+0
+],
+"sale_year":2026,
+"sale_price":675844,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15910,
+"pin":"25  14   204",
+"site_addr":"12067 GREENBRIER",
+"change":"OWNER",
+"old_owner":"QUALITY BUILT HOMES INC",
+"new_owner":"JOHNSON CHRISTOPHER C OR JOHNSON DEBRA D",
+"old_mail":"5341 KETCH RD STE 200, PRINCE FREDERICK, MD, 20678",
+"old_deed":[
+35070,
+0
+],
+"new_deed":[
+3016,
+0
+],
+"sale_year":2026,
+"sale_price":685649,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15912,
+"pin":"25  14   206",
+"site_addr":"12062 GREENBRIER",
+"change":"OWNER",
+"old_owner":"QUALITY BUILT HOMES INC",
+"new_owner":"THE CAVANO LIVING TRUST",
+"old_mail":"5341 KETCH RD STE 200, PRINCE FREDERICK, MD, 20678",
+"old_deed":[
+35070,
+0
+],
+"new_deed":[
+3776,
+0
+],
+"sale_year":2026,
+"sale_price":921352,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15962,
+"pin":"24   9     2",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SOUTHALL DEVELOPMENT CORP",
+"new_owner":"WESTBROOKE HOMES LLC",
+"old_mail":"17039 MERCHANTS DR, RUTHER GLEN, VA, 22546",
+"old_deed":[
+1365,
+0
+],
+"new_deed":[
+3372,
+0
+],
+"sale_year":2026,
+"sale_price":725000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15963,
+"pin":"24   9     3",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SOUTHALL DEVELOPMENT CORP",
+"new_owner":"WESTBROOKE HOMES LLC",
+"old_mail":"17039 MERCHANTS DR, RUTHER GLEN, VA, 22546",
+"old_deed":[
+1365,
+0
+],
+"new_deed":[
+3372,
+0
+],
+"sale_year":2026,
+"sale_price":725000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15972,
+"pin":"24   9    12",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SOUTHALL DEVELOPMENT CORP",
+"new_owner":"WESTBROOKE HOMES LLC",
+"old_mail":"17039 MERCHANTS DR, RUTHER GLEN, VA, 22546",
+"old_deed":[
+1365,
+0
+],
+"new_deed":[
+3372,
+0
+],
+"sale_year":2026,
+"sale_price":725000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15993,
+"pin":"24   9    33",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SOUTHALL DEVELOPMENT CORP",
+"new_owner":"WESTBROOKE HOMES LLC",
+"old_mail":"17039 MERCHANTS DR, RUTHER GLEN, VA, 22546",
+"old_deed":[
+1365,
+0
+],
+"new_deed":[
+3372,
+0
+],
+"sale_year":2026,
+"sale_price":725000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":15994,
+"pin":"24   9    34",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SOUTHALL DEVELOPMENT CORP",
+"new_owner":"WESTBROOKE HOMES LLC",
+"old_mail":"17039 MERCHANTS DR, RUTHER GLEN, VA, 22546",
+"old_deed":[
+1365,
+0
+],
+"new_deed":[
+3372,
+0
+],
+"sale_year":2026,
+"sale_price":725000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":16049,
+"pin":"39        22R",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"SCHOUWEILER JACOB AND SCHOUWEILER JENAVEVE",
+"new_owner":"SCHOUWEILER JEFFREY C OR SCHOUWEILER KAREN",
+"old_mail":"15446 REBEL RUN, KING GEORGE, VA, 22485",
+"old_deed":[
+3679,
+0
+],
+"new_deed":[
+3694,
+0
+],
+"sale_year":2026,
+"sale_price":106000,
+"note":""
+},
+{
+"date":"2026-12-23",
+"pid":16053,
+"pin":"13        63H",
+"change":"NEW_PARCEL",
+"new_owner":"PAIGE N ROAN V"
+},
+{
+"date":"2026-12-23",
+"pid":16054,
+"pin":"26        62J",
+"change":"NEW_PARCEL",
+"new_owner":"LANDINO ALFRED OR MARY B"
+},
+{
+"date":"2026-12-23",
+"pid":16055,
+"pin":"26        62K",
+"change":"NEW_PARCEL",
+"new_owner":"LANDINO ALFRED OR MARY B"
+},
+{
+"date":"2026-12-23",
+"pid":16056,
+"pin":"15         1GG",
+"change":"NEW_PARCEL",
+"new_owner":"NEWTON CHRISTOPHER BLAIR OR NEWTON REBECCA D"
+},
+{
+"date":"2026-12-23",
+"pid":16057,
+"pin":"24       147A",
+"change":"NEW_PARCEL",
+"new_owner":"MASON CARLEY R"
+},
+{
+"date":"2026-12-23",
+"pid":16058,
+"pin":"27        48C",
+"change":"NEW_PARCEL",
+"new_owner":"HOY SARAH BETH OR HOY NATHAN WILLIAM"
+}
+]
