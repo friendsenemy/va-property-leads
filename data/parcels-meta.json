@@ -3,7 +3,7 @@
  "non_parcel_rows": 291,
  "duplicate_polygons": 330,
  "parcels": 14441,
- "generated_at": "2026-12-23T14:56:59+00:00",
+ "generated_at": "2026-12-24T14:53:40+00:00",
  "source": "https://services2.arcgis.com/S8zMJrpz61FbvL5t/arcgis/rest/services/Parcels/FeatureServer/0",
  "county": "King George",
  "state": "VA",
@@ -18,5 +18,5 @@
   "ASSOCIATION": 115,
   "CEMETERY": 13
  },
- "changes_this_run": 256
+ "changes_this_run": 0
 }
