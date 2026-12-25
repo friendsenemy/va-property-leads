@@ -1,5 +1,3554 @@
 [
 {
+"date":"2026-12-25",
+"pid":5001159,
+"pin":"5999-33-8944-000",
+"change":"NEW_PARCEL",
+"new_owner":"CECCA JAY D; CECCA LINDA LEE"
+},
+{
+"date":"2026-12-25",
+"pid":5001251,
+"pin":"6000-76-9440-000",
+"change":"NEW_PARCEL",
+"new_owner":"HICKERSON DONALD EDWARD; HICKERSON SHIRLEY KAY"
+},
+{
+"date":"2026-12-25",
+"pid":5001259,
+"pin":"6000-82-7762-000",
+"change":"NEW_PARCEL",
+"new_owner":"BLICHARZ THOMAS J; BLICHARZ CHERYL"
+},
+{
+"date":"2026-12-25",
+"pid":5001281,
+"pin":"6000-90-3602-000",
+"change":"NEW_PARCEL",
+"new_owner":"SPRING HERBERT B; SPRING MICHELLE"
+},
+{
+"date":"2026-12-25",
+"pid":5001386,
+"pin":"6001-56-3787-000",
+"change":"NEW_PARCEL",
+"new_owner":"PARABLE VINEYARDS LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5001684,
+"pin":"6011-34-6383-000",
+"change":"NEW_PARCEL",
+"new_owner":"YOUNG DANIEL E; YOUNG LAURA D"
+},
+{
+"date":"2026-12-25",
+"pid":5002213,
+"pin":"6023-28-2478-000",
+"change":"NEW_PARCEL",
+"new_owner":"EMBREY KEVIN J"
+},
+{
+"date":"2026-12-25",
+"pid":5002256,
+"pin":"6023-65-7919-000",
+"change":"NEW_PARCEL",
+"new_owner":"UNITED STATES OF AMERICA"
+},
+{
+"date":"2026-12-25",
+"pid":5002543,
+"pin":"6031-62-3657-000",
+"change":"NEW_PARCEL",
+"new_owner":"GTP ACQUISITION PARTNERS II LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5002562,
+"pin":"6031-92-2540-000",
+"change":"NEW_PARCEL",
+"new_owner":"HYDE MARGARET G TRUSTEE HYDE MARGARET G REVOC LVG TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5002875,
+"pin":"6040-32-2502-000",
+"change":"NEW_PARCEL",
+"new_owner":"SMITH THURMAN H III; SMITH PHYLLIS K"
+},
+{
+"date":"2026-12-25",
+"pid":5002899,
+"pin":"6040-41-5661-000",
+"change":"NEW_PARCEL",
+"new_owner":"NOBILE MARC PIERRE TRUSTEE; NOBILE, MARC & MELISSA LVG TRUST NOBILE MELISSA ANNE TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5002917,
+"pin":"6040-47-3359-000",
+"change":"NEW_PARCEL",
+"new_owner":"PRITCHETT TINA M"
+},
+{
+"date":"2026-12-25",
+"pid":5003020,
+"pin":"6040-81-4551-000",
+"change":"NEW_PARCEL",
+"new_owner":"INMAN JOHN L; INMAN CORALEE B"
+},
+{
+"date":"2026-12-25",
+"pid":5003027,
+"pin":"6040-83-5040-000",
+"change":"NEW_PARCEL",
+"new_owner":"EICKHOFF RALPH V JR; EICKHOFF JANE C"
+},
+{
+"date":"2026-12-25",
+"pid":5003061,
+"pin":"6041-01-8939-000",
+"change":"NEW_PARCEL",
+"new_owner":"LONGMIRE JAMES; LADEROUTE KELLY"
+},
+{
+"date":"2026-12-25",
+"pid":5003152,
+"pin":"6041-50-2126-000",
+"change":"NEW_PARCEL",
+"new_owner":"HUTCHISON JEDIDIAH; HUTCHISON ALYSSA"
+},
+{
+"date":"2026-12-25",
+"pid":5003327,
+"pin":"6042-73-5648-000",
+"change":"NEW_PARCEL",
+"new_owner":"BECKMAN JEAN R TRUSTEE BECKMAN JEAN R REVOCABLE TRUST OF THE"
+},
+{
+"date":"2026-12-25",
+"pid":5003353,
+"pin":"6043-02-8332-000",
+"change":"NEW_PARCEL",
+"new_owner":"LONG VISION LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5003370,
+"pin":"6043-58-2718-000",
+"change":"NEW_PARCEL",
+"new_owner":"SHERVIN BERKELEY MOORE JR TRUSTEE; SHERVIN, CHERI PAYNE TRUSTEE; SHERVIN, CHERI PAYNE REVOC TRUST SHERVIN BERKELEY MOORE JR REVOC TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5003456,
+"pin":"6050-02-1271-000",
+"change":"NEW_PARCEL",
+"new_owner":"LAUVER KATHERINE A TRUSTEE; PORTER, GERALDINE A IRREVOC TRUST PORTER JUSTIN T TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5003861,
+"pin":"6054-75-1399-000",
+"change":"NEW_PARCEL",
+"new_owner":"UPPERVILLE BUSINESS PARK LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5003986,
+"pin":"6054-95-1510-000",
+"change":"NEW_PARCEL",
+"new_owner":"FINE MICHAEL"
+},
+{
+"date":"2026-12-25",
+"pid":5004044,
+"pin":"6060-40-5339-000",
+"change":"NEW_PARCEL",
+"new_owner":"MORGAN JEFFREY; MORGAN CRISTINA"
+},
+{
+"date":"2026-12-25",
+"pid":5004116,
+"pin":"6060-50-8509-000",
+"change":"NEW_PARCEL",
+"new_owner":"GREEN DAVID H IV; NICOLIELO LUCIANA C"
+},
+{
+"date":"2026-12-25",
+"pid":5004411,
+"pin":"6061-58-3674-000",
+"change":"NEW_PARCEL",
+"new_owner":"RECTORTOWN UNITED METHODIST CHURCH TRUSTEES"
+},
+{
+"date":"2026-12-25",
+"pid":5004861,
+"pin":"6070-32-7671-000",
+"change":"NEW_PARCEL",
+"new_owner":"JENNINGS DAVID C; JENNINGS CHRISTINE A"
+},
+{
+"date":"2026-12-25",
+"pid":5004939,
+"pin":"6071-09-6237-000",
+"change":"NEW_PARCEL",
+"new_owner":"PRESIDIO FARM LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5005046,
+"pin":"6072-54-9491-000",
+"site_addr":"7775 OLD CARTERS MILL RD",
+"change":"OWNER",
+"old_owner":"MATTHEWS ORVILLE C III; MATTHEWS LINDAJEAN IVES",
+"new_owner":"MATTHEWS ORVILLE C III TRUSTEE; MATTHEWS, ORVILLE C III REV TRUST; MATTHEWS, LINDAJEAN IVES TRUSTEE; MATTHEWS, ORVILLE C III TRUSTEE; MATTHEWS, LINDAJEAN IVES REV TRUST MATTHEWS LINDAJEAN IVES TRUSTEE;",
+"old_mail":"7773 OLD CARTERS MILL RD, MARSHALL, VA, 20115",
+"old_deed":[
+1831,
+847
+],
+"new_deed":[
+1832,
+1140
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5005098,
+"pin":"6073-37-1885-000",
+"site_addr":"7570 PLUM RUN LN",
+"change":"OWNER",
+"old_owner":"PATUSKY KIERNAN SLATER; PATUSKY CHRISTOPHER",
+"new_owner":"PATUSKY CHRISTOPHER TRUSTEE; CP REV LVG TRUST DATED 09/28/2023; PATUSKY, KIERNAN SLATER TRUSTEE; PATUSKY, CHRISTOPHER TRUSTEE; KSP REV LVG TRUST DATED 09/28/2023 PATUSKY KIERNAN SLATER TRUSTEE; ;",
+"old_mail":"PO BOX 673, UPPERVILLE, VA, 20185",
+"old_deed":[
+1624,
+380
+],
+"new_deed":[
+1832,
+1648
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-25",
+"pid":5005168,
+"pin":"6074-21-9496-000",
+"change":"NEW_PARCEL",
+"new_owner":"PLUM RUN FARM LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5005173,
+"pin":"6074-40-9828-000",
+"change":"NEW_PARCEL",
+"new_owner":"NICOLL PETER D V; NICOLL PATRICIA W"
+},
+{
+"date":"2026-12-25",
+"pid":5005293,
+"pin":"6080-81-7852-000",
+"change":"NEW_PARCEL",
+"new_owner":"BYRNLEY FARM LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5005299,
+"pin":"6080-98-5132-000",
+"change":"NEW_PARCEL",
+"new_owner":"OHRSTROM CLARKE"
+},
+{
+"date":"2026-12-25",
+"pid":5005545,
+"pin":"6083-87-6199-000",
+"site_addr":"6384 JOHN S MOSBY HWY",
+"change":"OWNER",
+"old_owner":"GOODALL GREGORY S TRUSTEE GOODALL GREGORY S REVOCABLE TRUST",
+"new_owner":"SANDOVAL ROJAS ALEJANDRA V; LUJAN SALAZAR LIMBERT A",
+"old_mail":"6384 JOHN S MOSBY HWY, MIDDLEBURG, VA, 20117",
+"old_deed":[
+1629,
+890
+],
+"new_deed":[
+1832,
+1615
+],
+"sale_year":2026,
+"sale_price":525000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5005546,
+"pin":"6083-87-7338-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"GOODALL GREGORY S TRUSTEE GOODALL GREGORY S REVOCABLE TRUST",
+"new_owner":"SANDOVAL ROJAS ALEJANDRA V; LUJAN SALAZAR LIMBERT A",
+"old_mail":"6384 JOHN S MOSBY HWY, MIDDLEBURG, VA, 20117",
+"old_deed":[
+1629,
+890
+],
+"new_deed":[
+1832,
+1615
+],
+"sale_year":2026,
+"sale_price":525000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5005571,
+"pin":"6090-10-3335-000",
+"change":"NEW_PARCEL",
+"new_owner":"KINGSTON RANCH DEVELOPMENT LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5005612,
+"pin":"6090-61-0585-000",
+"change":"NEW_PARCEL",
+"new_owner":"GREATER KINLOCH LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5005846,
+"pin":"6092-09-8459-000",
+"change":"NEW_PARCEL",
+"new_owner":"HICKORY SPINNEY LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5005999,
+"pin":"6869-26-2827-000",
+"change":"NEW_PARCEL",
+"new_owner":"OLINGER JUDY CORNWELL"
+},
+{
+"date":"2026-12-25",
+"pid":5006080,
+"pin":"6869-78-4486-000",
+"change":"NEW_PARCEL",
+"new_owner":"HAWES WENDY A TRUSTEE; FRAZIER, WILLIAM R SR REVOC LVG TRUST U/; HAWES, WENDY A FBO; HAWES, WENDY A TRUSTEE; SHARE B - CHILDS SEPARATE TRUST OF; FRAZIER, GLADYS R REVOC LVG TRUST U/; HAWES, WENDY A FBO SHARE B - CHILDS SEPARATE TRUST OF"
+},
+{
+"date":"2026-12-25",
+"pid":5006100,
+"pin":"6869-85-9956-000",
+"change":"NEW_PARCEL",
+"new_owner":"CRL PARTNERSHIP L P"
+},
+{
+"date":"2026-12-25",
+"pid":5006184,
+"pin":"6877-87-9675-000",
+"change":"NEW_PARCEL",
+"new_owner":"BONILLA MELVYN A"
+},
+{
+"date":"2026-12-25",
+"pid":5006308,
+"pin":"6877-97-1799-000",
+"change":"NEW_PARCEL",
+"new_owner":"HARRINGTON ALYSSA MARIE; HARRINGTON DAVID ANTHONY"
+},
+{
+"date":"2026-12-25",
+"pid":5006476,
+"pin":"6877-98-7821-000",
+"change":"NEW_PARCEL",
+"new_owner":"HOWARD SCOTT D; TODD ELIZABETH M"
+},
+{
+"date":"2026-12-25",
+"pid":5006723,
+"pin":"6878-74-6658-000",
+"change":"NEW_PARCEL",
+"new_owner":"COOPER LISA O; OLINGER GREGORY D"
+},
+{
+"date":"2026-12-25",
+"pid":5006731,
+"pin":"6878-75-5194-000",
+"change":"NEW_PARCEL",
+"new_owner":"WARD ELIZABETH F"
+},
+{
+"date":"2026-12-25",
+"pid":5006791,
+"pin":"6878-90-8112-000",
+"change":"NEW_PARCEL",
+"new_owner":"ANDES JANE; ANDES JANE A A/K/A"
+},
+{
+"date":"2026-12-25",
+"pid":5006809,
+"pin":"6878-91-0545-000",
+"change":"NEW_PARCEL",
+"new_owner":"SHIPE WALTER R III; SHIPE SANDRA P"
+},
+{
+"date":"2026-12-25",
+"pid":5007216,
+"pin":"6887-08-5412-000",
+"change":"NEW_PARCEL",
+"new_owner":"PARKER ANGELA L; PARKER ANDREW"
+},
+{
+"date":"2026-12-25",
+"pid":5007249,
+"pin":"6887-08-8394-000",
+"change":"NEW_PARCEL",
+"new_owner":"22 INVESTMENTS LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5007319,
+"pin":"6887-13-2347-000",
+"change":"NEW_PARCEL",
+"new_owner":"BEACH GREGORY R"
+},
+{
+"date":"2026-12-25",
+"pid":5007320,
+"pin":"6887-13-3205-000",
+"change":"NEW_PARCEL",
+"new_owner":"REMINGTON RIVER LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5007338,
+"pin":"6887-17-1845-000",
+"change":"NEW_PARCEL",
+"new_owner":"BK GRACELAND LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5007356,
+"pin":"6887-17-4254-000",
+"change":"NEW_PARCEL",
+"new_owner":"CARRILLO ALVARADO ARMANDO A; CARRILLO NOELIA A"
+},
+{
+"date":"2026-12-25",
+"pid":5007537,
+"pin":"6887-19-1505-000",
+"change":"NEW_PARCEL",
+"new_owner":"REMINGTON DENTAL PROPERTIES LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5007559,
+"pin":"6887-19-5544-000",
+"site_addr":"11876 POLAND CT",
+"change":"OWNER",
+"old_owner":"SMOOT GREGORY WAYNE; BALDWIN SAMANTHA LYNN",
+"new_owner":"CUPPLES DALTON DAVIDSON; ROWLAND JESSICA ELSBETH",
+"old_mail":"11876 POLAND CT, REMINGTON, VA, 22734",
+"old_deed":[
+1573,
+140
+],
+"new_deed":[
+1832,
+1228
+],
+"sale_year":2026,
+"sale_price":490000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5007573,
+"pin":"6887-24-6869-000",
+"change":"NEW_PARCEL",
+"new_owner":"LOPEZ JOSE LUIS; CARDIEL HERNANDEZ LUCY"
+},
+{
+"date":"2026-12-25",
+"pid":5007651,
+"pin":"6887-37-4072-000",
+"change":"NEW_PARCEL",
+"new_owner":"WILHELM JESSICA ANN"
+},
+{
+"date":"2026-12-25",
+"pid":5007866,
+"pin":"6887-57-1586-000",
+"change":"NEW_PARCEL",
+"new_owner":"CHILDRESS JOHNATHAN W"
+},
+{
+"date":"2026-12-25",
+"pid":5007893,
+"pin":"6887-57-7977-000",
+"change":"NEW_PARCEL",
+"new_owner":"FRANKLIN HENRY A JR; FRANKLIN HELEN LOUISE"
+},
+{
+"date":"2026-12-25",
+"pid":5007917,
+"pin":"6887-58-3425-000",
+"change":"NEW_PARCEL",
+"new_owner":"HUGHES MELISSA L"
+},
+{
+"date":"2026-12-25",
+"pid":5008017,
+"pin":"6888-00-2402-000",
+"change":"NEW_PARCEL",
+"new_owner":"BRAMBLE SHARON A TRUSTEE BRAMBLE SHARON A REVOC LVG TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5008031,
+"pin":"6888-00-4320-000",
+"change":"NEW_PARCEL",
+"new_owner":"HEFLIN RAYMOND S TRUSTEE; HEFLIN, ALICE W TRUSTEE HEFLIN ALICE W TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5008057,
+"pin":"6888-00-9849-000",
+"change":"NEW_PARCEL",
+"new_owner":"SARUBBI-GARMAN ANNE PATRICIA"
+},
+{
+"date":"2026-12-25",
+"pid":5008093,
+"pin":"6888-07-7527-000",
+"change":"NEW_PARCEL",
+"new_owner":"WAHDAN ADEL OKASHA; WAHDAN SUSAN ELIZABETH"
+},
+{
+"date":"2026-12-25",
+"pid":5008120,
+"pin":"6888-11-7680-000",
+"change":"NEW_PARCEL",
+"new_owner":"LEES GLEN PROPERTY OWNERS ASSOC INC"
+},
+{
+"date":"2026-12-25",
+"pid":5008171,
+"pin":"6888-21-8934-000",
+"change":"NEW_PARCEL",
+"new_owner":"BEALS HALEY; BEALS WILLIAM SAMUEL"
+},
+{
+"date":"2026-12-25",
+"pid":5008266,
+"pin":"6888-28-5394-000",
+"change":"NEW_PARCEL",
+"new_owner":"MOOTHRU LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5008279,
+"pin":"6888-32-2650-000",
+"change":"NEW_PARCEL",
+"new_owner":"LAINEZ MANUELA DE JESUS; ALFARO ALFARO, MARIA; ALFARO ALFARO JOSE B"
+},
+{
+"date":"2026-12-25",
+"pid":5008828,
+"pin":"6889-52-4516-000",
+"change":"NEW_PARCEL",
+"new_owner":"SOUTHCOATE VILLAGE HOMEOWNERS ASSOCIATION INC THE"
+},
+{
+"date":"2026-12-25",
+"pid":5008940,
+"pin":"6889-60-5367-000",
+"change":"NEW_PARCEL",
+"new_owner":"DEGLOPPER ROGER B; DEGLOPPER JULIE A"
+},
+{
+"date":"2026-12-25",
+"pid":5009043,
+"pin":"6889-70-1901-000",
+"change":"NEW_PARCEL",
+"new_owner":"MAUCK MELVIN L JR; MAUCK TINA LEE"
+},
+{
+"date":"2026-12-25",
+"pid":5009110,
+"pin":"6889-73-3185-000",
+"site_addr":"6826 BRIANWOOD CT",
+"change":"OWNER",
+"old_owner":"BAUTISTA CHINCHILLA MARIO R",
+"new_owner":"SHREWSBURY KEVIN J; ANASTAS DONNA",
+"old_mail":"6826 BRIANWOOD CT, BEALETON, VA, 22712",
+"old_deed":[
+1648,
+1802
+],
+"new_deed":[
+1832,
+1391
+],
+"sale_year":2026,
+"sale_price":450000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5009205,
+"pin":"6889-82-2893-000",
+"change":"NEW_PARCEL",
+"new_owner":"WOLFE LAWRENCE D II; WOLFE DOROTHY IRENE"
+},
+{
+"date":"2026-12-25",
+"pid":5009275,
+"pin":"6889-85-5397-000",
+"change":"NEW_PARCEL",
+"new_owner":"MULLINS CHRISTINA M; MULLINS BEAU B"
+},
+{
+"date":"2026-12-25",
+"pid":5009318,
+"pin":"6889-86-5761-000",
+"change":"NEW_PARCEL",
+"new_owner":"ULLOA JOSE JR"
+},
+{
+"date":"2026-12-25",
+"pid":5009470,
+"pin":"6889-94-0644-000",
+"change":"NEW_PARCEL",
+"new_owner":"SNEED JAMES A; SNEED SHANNON"
+},
+{
+"date":"2026-12-25",
+"pid":5009716,
+"pin":"6895-79-2458-000",
+"change":"NEW_PARCEL",
+"new_owner":"HOFFMAN CHARLES DUANE; HOFFMAN BRENDA LEE"
+},
+{
+"date":"2026-12-25",
+"pid":5009724,
+"pin":"6895-88-7051-000",
+"change":"NEW_PARCEL",
+"new_owner":"WILLINGHAM THOMAS A; WILLINGHAM SUSAN E"
+},
+{
+"date":"2026-12-25",
+"pid":5009818,
+"pin":"6897-11-5587-000",
+"change":"NEW_PARCEL",
+"new_owner":"HERREN FARMS LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5009824,
+"pin":"6897-33-0477-000",
+"change":"NEW_PARCEL",
+"new_owner":"OTT MORGAN B III"
+},
+{
+"date":"2026-12-25",
+"pid":5009916,
+"pin":"6898-78-7554-000",
+"change":"NEW_PARCEL",
+"new_owner":"RIVAS WILLIAM A GARAY"
+},
+{
+"date":"2026-12-25",
+"pid":5009919,
+"pin":"6898-79-2573-000",
+"change":"NEW_PARCEL",
+"new_owner":"MORAIS VINEYARDS LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5010060,
+"pin":"6899-07-4935-000",
+"change":"NEW_PARCEL",
+"new_owner":"BERKLEY JORDAN; BERKLEY DANIELLE M"
+},
+{
+"date":"2026-12-25",
+"pid":5010091,
+"pin":"6899-07-9411-000",
+"change":"NEW_PARCEL",
+"new_owner":"AYERS JAMES JOSEPH SR; AYERS PAULA ANN"
+},
+{
+"date":"2026-12-25",
+"pid":5010182,
+"pin":"6899-09-0807-000",
+"change":"NEW_PARCEL",
+"new_owner":"PONCE-MEXICANO DAVID; PONCE-CRUZ QUETZALI PATRICIA"
+},
+{
+"date":"2026-12-25",
+"pid":5010445,
+"pin":"6899-22-7665-116",
+"change":"NEW_PARCEL",
+"new_owner":"CRUZ JOSE MAURICIO"
+},
+{
+"date":"2026-12-25",
+"pid":5010459,
+"pin":"6899-22-7665-206",
+"change":"NEW_PARCEL",
+"new_owner":"WELSCHEN SVEN; WELSCHEN NINA"
+},
+{
+"date":"2026-12-25",
+"pid":5010523,
+"pin":"6899-24-3666-000",
+"change":"NEW_PARCEL",
+"new_owner":"GIBSON C DONALD; GIBSON LISA E C"
+},
+{
+"date":"2026-12-25",
+"pid":5010589,
+"pin":"6899-32-0361-510",
+"site_addr":"6403 SCHOOLHOUSE RD UNIT #J",
+"change":"OWNER",
+"old_owner":"LEWIS GREGORY ALLEN TRUSTEE; LEWIS, DONETTE SCHATZER TRUSTEE; LEWIS, DONETTE SCHATZER REVOC TRUST LEWIS GREGORY ALLEN REVOC TRUST",
+"new_owner":"POMAHUACRI CRISTIAN; JAYO SACCACO MAXIMILIANA L",
+"old_mail":"6403 SCHOOLHOUSE RD #J, BEALETON, VA, 22712",
+"old_deed":[
+1517,
+1603
+],
+"new_deed":[
+1832,
+1502
+],
+"sale_year":2026,
+"sale_price":232000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5010663,
+"pin":"6899-33-6039-208",
+"site_addr":"6185 WILLOW PL UNIT #208",
+"change":"OWNER",
+"old_owner":"BELL JOHN E",
+"new_owner":"BAXTER DONALD M",
+"old_mail":"8639 SUMTER CT, MANASSAS, VA, 20111",
+"old_deed":[
+1579,
+762
+],
+"new_deed":[
+1832,
+1174
+],
+"sale_year":2026,
+"sale_price":247097,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5010851,
+"pin":"6899-43-1208-101",
+"change":"NEW_PARCEL",
+"new_owner":"FINIZOLA FRIEDERIKA G; WARHURST, MARGHERITA GIOVANNA; FINIZOLA FREDERICA G A/K/A"
+},
+{
+"date":"2026-12-25",
+"pid":5011056,
+"pin":"6899-45-6456-000",
+"change":"NEW_PARCEL",
+"new_owner":"DIBBLE DYANA K"
+},
+{
+"date":"2026-12-25",
+"pid":5011521,
+"pin":"6925-56-0592-000",
+"change":"NEW_PARCEL",
+"new_owner":"CARTER LARRY ROYACE; CARTER PEGGY L"
+},
+{
+"date":"2026-12-25",
+"pid":5011622,
+"pin":"6926-32-9110-000",
+"change":"NEW_PARCEL",
+"new_owner":"MITCHELL JAI-AHMAL; MITCHELL JASON ANDREW"
+},
+{
+"date":"2026-12-25",
+"pid":5011679,
+"pin":"6926-76-2528-000",
+"change":"NEW_PARCEL",
+"new_owner":"RANCHO DE LA LEY LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5011838,
+"pin":"6927-58-5865-000",
+"change":"NEW_PARCEL",
+"new_owner":"KOFINIS CHRIS; CHRISTIDIS PATRICIA PEGGY"
+},
+{
+"date":"2026-12-25",
+"pid":5011958,
+"pin":"6928-41-8194-000",
+"change":"NEW_PARCEL",
+"new_owner":"MT MORRIS COMMUNITY CEMETERY"
+},
+{
+"date":"2026-12-25",
+"pid":5012536,
+"pin":"6935-83-0268-000",
+"change":"NEW_PARCEL",
+"new_owner":"WINDER JOSHUA CHARLES; SMITH ELIZABETH A"
+},
+{
+"date":"2026-12-25",
+"pid":5012940,
+"pin":"6938-69-5535-000",
+"change":"NEW_PARCEL",
+"new_owner":"PREECE NIGEL A JR"
+},
+{
+"date":"2026-12-25",
+"pid":5013029,
+"pin":"6943-79-7680-000",
+"change":"NEW_PARCEL",
+"new_owner":"CALARCO CAROLYN A"
+},
+{
+"date":"2026-12-25",
+"pid":5013065,
+"pin":"6944-08-5710-000",
+"change":"NEW_PARCEL",
+"new_owner":"TRNKA DEBORAH L; TRNKA GREGORY R"
+},
+{
+"date":"2026-12-25",
+"pid":5013123,
+"pin":"6944-19-4006-000",
+"change":"NEW_PARCEL",
+"new_owner":"BROOKS NELSON C HEIRS; BROOKS, LEWIS EDWARD HEIRS; BROOKS, WILLIAM HENRY HEIRS; WILLIAMS, ELLA BROOKS HEIRS; FARMER, ROXIE HEIRS; BROOKS, BESSIE HEIRS; BROOKS, LESSIE HEIRS; BROOKS, ALDRIDGE HEIRS; BROOKS EARLY HEIRS"
+},
+{
+"date":"2026-12-25",
+"pid":5013497,
+"pin":"6945-59-5841-000",
+"change":"NEW_PARCEL",
+"new_owner":"JACKSON WILLIAM; JACKSON ALISON"
+},
+{
+"date":"2026-12-25",
+"pid":5013523,
+"pin":"6945-65-1820-000",
+"change":"NEW_PARCEL",
+"new_owner":"BEAGIN KEVIN E; BEAGIN DIANA"
+},
+{
+"date":"2026-12-25",
+"pid":5013543,
+"pin":"6945-68-4605-000",
+"change":"NEW_PARCEL",
+"new_owner":"HITCHCOCK WALTER ANDREW JR TRUSTEE; HITCHCOCK, WALTER ANDREW JR REVOC LVG TRUST; HITCHCOCK, JOSEPHA GODEFRIEDA TRUSTEE A/K/A; HITCHCOCK, JOSINE VAN D REVOC LVG TRUST HITCHCOCK JOSINE VAN D TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5014063,
+"pin":"6948-38-3701-000",
+"change":"NEW_PARCEL",
+"new_owner":"CORDEIRO ANTHONY S TRUSTEE; CORDEIRO-TAYLOR FAMILY REVOC TRUST CORDEIRO MARY ELIZABETH TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5014067,
+"pin":"6948-47-5527-000",
+"change":"NEW_PARCEL",
+"new_owner":"MOCHARY MARY TRUSTEE MOCHARY MARY MANAGEMENT TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5014268,
+"pin":"6949-90-8535-000",
+"change":"NEW_PARCEL",
+"new_owner":"MARTINELL ROBERT G"
+},
+{
+"date":"2026-12-25",
+"pid":5014558,
+"pin":"6954-59-5693-000",
+"site_addr":"7401 DUDIE RD",
+"change":"OWNER",
+"old_owner":"CRANDALL PATRICIA S; CRANDALL, PATRICIA S REV INTER VIVOS TRUST CRANDALL PATRICIA S TRUSTEE",
+"new_owner":"CRANDALL PATRICIA S TRUSTEE; CRANDALL, PATRICIA S REV INTER VIVOS TRUST CRANDALL JAMES D TRUSTEE",
+"old_mail":"338 GARREN CREEK RD, FAIRVIEW, NC, 28730",
+"old_deed":[
+1831,
+849
+],
+"new_deed":[
+1832,
+1324
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-25",
+"pid":5014826,
+"pin":"6955-95-3718-000",
+"change":"NEW_PARCEL",
+"new_owner":"HEFFER MICHAEL GLENN CO-TRUSTEE; HAPPY HEFFER HOMESTEAD TRUST HEFFER SARAH ANN CO-TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5015111,
+"pin":"6957-28-1964-000",
+"change":"NEW_PARCEL",
+"new_owner":"WHITE GLORIA MARIE TRUSTEE WHITE GLORIA MARIE REVOC TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5015270,
+"pin":"6958-14-6794-000",
+"change":"NEW_PARCEL",
+"new_owner":"GRIMSLEY MICHAEL LEE"
+},
+{
+"date":"2026-12-25",
+"pid":5015387,
+"pin":"6958-38-7138-000",
+"change":"NEW_PARCEL",
+"new_owner":"SALYARDS JORDAN"
+},
+{
+"date":"2026-12-25",
+"pid":5015390,
+"pin":"6958-42-1641-000",
+"change":"NEW_PARCEL",
+"new_owner":"JENKINS MICHELLE; WRIGHT BLAKE"
+},
+{
+"date":"2026-12-25",
+"pid":5015473,
+"pin":"6958-92-6744-000",
+"change":"NEW_PARCEL",
+"new_owner":"CLOVER HILL CONSERVATION LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5015481,
+"pin":"6959-00-0086-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"THORPE LARRY LEE",
+"new_owner":"THORPE TINA R",
+"old_mail":"PO BOX 274, MARSHALL, VA, 20116",
+"old_deed":[
+759,
+98
+],
+"new_deed":[
+1832,
+1553
+],
+"sale_year":2026,
+"sale_price":155000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5015511,
+"pin":"6959-11-5204-000",
+"change":"NEW_PARCEL",
+"new_owner":"SPONSLER JONATHAN D; SPONSLER ANDREA D"
+},
+{
+"date":"2026-12-25",
+"pid":5015538,
+"pin":"6959-20-3760-000",
+"change":"NEW_PARCEL",
+"new_owner":"GLASCOCK RONNIE"
+},
+{
+"date":"2026-12-25",
+"pid":5015705,
+"pin":"6959-71-7281-000",
+"change":"NEW_PARCEL",
+"new_owner":"HARRIS DORIS P"
+},
+{
+"date":"2026-12-25",
+"pid":5015775,
+"pin":"6959-91-3282-000",
+"change":"NEW_PARCEL",
+"new_owner":"ALISS LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5015930,
+"pin":"6961-39-7731-000",
+"change":"NEW_PARCEL",
+"new_owner":"HOWARD DENNIS EUGENE; HOWARD BETH ANNE"
+},
+{
+"date":"2026-12-25",
+"pid":5016007,
+"pin":"6961-61-9118-000",
+"change":"NEW_PARCEL",
+"new_owner":"DODSON SANDRA"
+},
+{
+"date":"2026-12-25",
+"pid":5016311,
+"pin":"6962-56-9270-000",
+"change":"NEW_PARCEL",
+"new_owner":"JORDAN SCOTT"
+},
+{
+"date":"2026-12-25",
+"pid":5016364,
+"pin":"6962-69-0432-000",
+"change":"NEW_PARCEL",
+"new_owner":"FOSTER LEONARD S; FOSTER CATHERINE G"
+},
+{
+"date":"2026-12-25",
+"pid":5016419,
+"pin":"6963-17-5108-000",
+"change":"NEW_PARCEL",
+"new_owner":"NASH ALAN W"
+},
+{
+"date":"2026-12-25",
+"pid":5016461,
+"pin":"6963-58-3602-000",
+"change":"NEW_PARCEL",
+"new_owner":"GENDRON SUSAN L"
+},
+{
+"date":"2026-12-25",
+"pid":5016494,
+"pin":"6964-03-2795-000",
+"change":"NEW_PARCEL",
+"new_owner":"YEARGIN DAVID"
+},
+{
+"date":"2026-12-25",
+"pid":5016654,
+"pin":"6965-05-7785-000",
+"change":"NEW_PARCEL",
+"new_owner":"SAVERINO NICK JOSEPH; SAVERINO PATRICIA MICHELLE"
+},
+{
+"date":"2026-12-25",
+"pid":5016857,
+"pin":"6966-00-1154-000",
+"change":"NEW_PARCEL",
+"new_owner":"FLETCHER KEITH N II"
+},
+{
+"date":"2026-12-25",
+"pid":5016884,
+"pin":"6966-24-4257-000",
+"change":"NEW_PARCEL",
+"new_owner":"MILLER CRAIG G; MILLER LAUREN S"
+},
+{
+"date":"2026-12-25",
+"pid":5016966,
+"pin":"6966-74-0206-000",
+"change":"NEW_PARCEL",
+"new_owner":"MOREHOUSE MARK WARREN; MOREHOUSE KATHLEEN MARA"
+},
+{
+"date":"2026-12-25",
+"pid":5017026,
+"pin":"6967-09-3792-000",
+"change":"NEW_PARCEL",
+"new_owner":"CLOVER HILL CONSERVATION LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5017033,
+"pin":"6967-20-6301-000",
+"change":"NEW_PARCEL",
+"new_owner":"FREELY JAMES J; REED COLLEEN"
+},
+{
+"date":"2026-12-25",
+"pid":5017074,
+"pin":"6967-48-8620-000",
+"change":"NEW_PARCEL",
+"new_owner":"CLOVER HILL CONSERVATION LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5017084,
+"pin":"6967-56-4334-000",
+"change":"NEW_PARCEL",
+"new_owner":"CLOVER HILL CONSERVATION LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5017171,
+"pin":"6968-46-9901-000",
+"change":"NEW_PARCEL",
+"new_owner":"WAVELAND LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5017182,
+"pin":"6968-71-6280-000",
+"change":"NEW_PARCEL",
+"new_owner":"CLOVER HILL CONSERVATION LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5017280,
+"pin":"6969-37-3044-000",
+"change":"NEW_PARCEL",
+"new_owner":"WRIGHT TINA J"
+},
+{
+"date":"2026-12-25",
+"pid":5017351,
+"pin":"6969-47-4064-000",
+"site_addr":"5006 MILO ST",
+"change":"OWNER",
+"old_owner":"OLD SALEM COMMUNITY DEVELOPMENT LLC",
+"new_owner":"THEROS RHYS WILLIAM",
+"old_mail":"9900 MAIN ST #500, FAIRFAX, VA, 22031",
+"old_deed":[
+1410,
+797
+],
+"new_deed":[
+1832,
+1580
+],
+"sale_year":2026,
+"sale_price":700000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5017368,
+"pin":"6969-47-6061-000",
+"site_addr":"5164 CARTERS CROSSING AVE",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"LAGUARDIA JOHN NICHOLAS; LAGUARDIA ROSE MARY",
+"old_mail":"11700 PLAZA AMERICA DR #500, RESTON, VA, 20190",
+"old_deed":[
+1817,
+1485
+],
+"new_deed":[
+1832,
+1364
+],
+"sale_year":2026,
+"sale_price":778800,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5017402,
+"pin":"6969-47-9065-000",
+"site_addr":"5140 CARTERS CROSSING",
+"change":"OWNER",
+"old_owner":"OLD SALEM COMMUNITY DEVELOPMENT LLC",
+"new_owner":"LUNDY JOSEPH A; LUNDY THERESA",
+"old_mail":"9900 MAIN ST #500, FAIRFAX, VA, 22031",
+"old_deed":[
+1410,
+797
+],
+"new_deed":[
+1832,
+1527
+],
+"sale_year":2026,
+"sale_price":800000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5017517,
+"pin":"6969-56-7521-000",
+"site_addr":"2590 BLUE RIDGE",
+"change":"OWNER",
+"old_owner":"OLD SALEM COMMUNITY DEVELOPMENT LLC",
+"new_owner":"AZIZ ALLAN; MOHAMMED SHAIMA",
+"old_mail":"9900 MAIN ST #500, FAIRFAX, VA, 22031",
+"old_deed":[
+1410,
+797
+],
+"new_deed":[
+1832,
+1472
+],
+"sale_year":2026,
+"sale_price":840000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5017640,
+"pin":"6969-58-1526-000",
+"change":"NEW_PARCEL",
+"new_owner":"MNJ REAL ESTATE LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5017772,
+"pin":"6969-59-4314-000",
+"change":"NEW_PARCEL",
+"new_owner":"THOMPSON VANCE J; THOMPSON WYNDALE F"
+},
+{
+"date":"2026-12-25",
+"pid":5017867,
+"pin":"6969-66-8628-000",
+"change":"NEW_PARCEL",
+"new_owner":"MARSHALL COMMUNITY HOMEOWNERS ASSOCIATION"
+},
+{
+"date":"2026-12-25",
+"pid":5017884,
+"pin":"6969-67-0973-000",
+"change":"NEW_PARCEL",
+"new_owner":"CENSULLO JOSEPH"
+},
+{
+"date":"2026-12-25",
+"pid":5018098,
+"pin":"6969-68-6906-000",
+"change":"NEW_PARCEL",
+"new_owner":"MARSHALL CORNER LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5018101,
+"pin":"6969-68-7339-000",
+"change":"NEW_PARCEL",
+"new_owner":"FLORENCIA ZAC LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5018153,
+"pin":"6969-69-0598-000",
+"change":"NEW_PARCEL",
+"new_owner":"SHIREY CHRISTOPHER A"
+},
+{
+"date":"2026-12-25",
+"pid":5018342,
+"pin":"6969-78-5168-000",
+"change":"NEW_PARCEL",
+"new_owner":"THORPE STEVEN W"
+},
+{
+"date":"2026-12-25",
+"pid":5018457,
+"pin":"6969-89-7011-000",
+"change":"NEW_PARCEL",
+"new_owner":"MAIN STREET LIMITED PARTNERSHIP"
+},
+{
+"date":"2026-12-25",
+"pid":5018645,
+"pin":"6970-30-6222-000",
+"change":"NEW_PARCEL",
+"new_owner":"SPINKS ROBERT"
+},
+{
+"date":"2026-12-25",
+"pid":5018726,
+"pin":"6970-42-3627-000",
+"change":"NEW_PARCEL",
+"new_owner":"WASHINGTON PATRICIA ANN"
+},
+{
+"date":"2026-12-25",
+"pid":5018731,
+"pin":"6970-43-1561-000",
+"change":"NEW_PARCEL",
+"new_owner":"COOPER ANDREW D"
+},
+{
+"date":"2026-12-25",
+"pid":5018779,
+"pin":"6970-62-6075-000",
+"change":"NEW_PARCEL",
+"new_owner":"SMITH PAUL W JR; SMITH JOY K"
+},
+{
+"date":"2026-12-25",
+"pid":5018917,
+"pin":"6971-34-5573-000",
+"change":"NEW_PARCEL",
+"new_owner":"POWERS MICHAEL BRIAN; INTRAVAIA EVA ROSA"
+},
+{
+"date":"2026-12-25",
+"pid":5018948,
+"pin":"6971-37-8480-000",
+"change":"NEW_PARCEL",
+"new_owner":"LARKIN JOHN E; LARKIN SUSAN R"
+},
+{
+"date":"2026-12-25",
+"pid":5018972,
+"pin":"6971-40-7439-000",
+"change":"NEW_PARCEL",
+"new_owner":"YATES REDA JEANELL; WARREN, CONSTANCE A; CRANE, CONSTANCE A N/K/A; BRANNON, DIANE; WARREN, DIANE ELAINE N/K/A; KENNEDY, SHARI; BROWN REDA N/K/A"
+},
+{
+"date":"2026-12-25",
+"pid":5018991,
+"pin":"6971-44-2186-000",
+"change":"NEW_PARCEL",
+"new_owner":"TURNER RENEE L"
+},
+{
+"date":"2026-12-25",
+"pid":5019070,
+"pin":"6971-54-9435-000",
+"change":"NEW_PARCEL",
+"new_owner":"SOBOTKA WILLIAM F III TRUSTEE; SOBOTKA LIVING TRUST U/ SOBOTKA DEBORAH A TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5019131,
+"pin":"6971-64-0123-000",
+"change":"NEW_PARCEL",
+"new_owner":"COOK CORY; COOK KIMBERLY"
+},
+{
+"date":"2026-12-25",
+"pid":5019265,
+"pin":"6972-01-5890-000",
+"change":"NEW_PARCEL",
+"new_owner":"GOLDEN RUN PROPERTY LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5019314,
+"pin":"6972-53-8696-000",
+"change":"NEW_PARCEL",
+"new_owner":"GREAT RUN ESTATES LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5019431,
+"pin":"6973-88-5288-000",
+"change":"NEW_PARCEL",
+"new_owner":"LOLLYPOP PROPERTIES LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5019648,
+"pin":"6974-66-0511-000",
+"change":"NEW_PARCEL",
+"new_owner":"LEGER LAUREN; LEGER PHILLIP"
+},
+{
+"date":"2026-12-25",
+"pid":5019766,
+"pin":"6974-79-0537-000",
+"change":"NEW_PARCEL",
+"new_owner":"PENDERS STEVEN J; QUENELL EILEEN C"
+},
+{
+"date":"2026-12-25",
+"pid":5019920,
+"pin":"6974-88-8869-000",
+"change":"NEW_PARCEL",
+"new_owner":"TAYLOR SUE-ELLEN"
+},
+{
+"date":"2026-12-25",
+"pid":5019982,
+"pin":"6974-91-5058-000",
+"change":"NEW_PARCEL",
+"new_owner":"PIPER FRANCES ELAINE"
+},
+{
+"date":"2026-12-25",
+"pid":5020103,
+"pin":"6974-95-8612-000",
+"change":"NEW_PARCEL",
+"new_owner":"WORKMAN TOMMY W; WORKMAN JULIE A"
+},
+{
+"date":"2026-12-25",
+"pid":5020205,
+"pin":"6974-98-2636-000",
+"change":"NEW_PARCEL",
+"new_owner":"TSELIDES STEVEN J; SMITH JOHNNA ELIZABETH"
+},
+{
+"date":"2026-12-25",
+"pid":5020243,
+"pin":"6974-98-7728-000",
+"change":"NEW_PARCEL",
+"new_owner":"CAMPET MARC G; CAMPET MELISSA C"
+},
+{
+"date":"2026-12-25",
+"pid":5020581,
+"pin":"6976-21-7811-000",
+"change":"NEW_PARCEL",
+"new_owner":"ROUGEAU BRIAN J"
+},
+{
+"date":"2026-12-25",
+"pid":5020627,
+"pin":"6976-53-8601-000",
+"change":"NEW_PARCEL",
+"new_owner":"JONES RHYS"
+},
+{
+"date":"2026-12-25",
+"pid":5020766,
+"pin":"6977-24-0998-000",
+"change":"NEW_PARCEL",
+"new_owner":"ARUNDEL MARGARET C CO-TRUSTEE; ARUNDEL, MARGARET C REVOC TRUST ADAMS JOHN B JR CO-TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5020788,
+"pin":"6977-45-8944-000",
+"site_addr":"5634 MERRY OAKS RD",
+"change":"OWNER",
+"old_owner":"ANDREWS JOHN E; ANDREWS KELLY M",
+"new_owner":"WILLOW OAK POND LLC",
+"old_mail":"PO BOX 1199, WARRENTON, VA, 20188",
+"old_deed":[
+1827,
+448
+],
+"new_deed":[
+1832,
+1109
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5020866,
+"pin":"6977-89-3576-000",
+"site_addr":"5478 JAMES MADISON HWY",
+"change":"OWNER",
+"old_owner":"LANGLEY CHRISTOPHER",
+"new_owner":"LANGLEY CHRISTOPHER; LANGLEY PATRICIA",
+"old_mail":"5478 JAMES MADISON HWY, THE PLAINS, VA, 20198",
+"old_deed":[
+1735,
+1355
+],
+"new_deed":[
+1832,
+1171
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-25",
+"pid":5021665,
+"pin":"6980-74-0344-000",
+"change":"NEW_PARCEL",
+"new_owner":"HARNE WAYNE I"
+},
+{
+"date":"2026-12-25",
+"pid":5021737,
+"pin":"6980-86-9694-000",
+"change":"NEW_PARCEL",
+"new_owner":"PEACH PHILLIP RAYMOND; PEACH REBECCA BOYCE"
+},
+{
+"date":"2026-12-25",
+"pid":5021917,
+"pin":"6981-31-9948-000",
+"change":"NEW_PARCEL",
+"new_owner":"GREEN MEADOWS HOMEOWNERS ASSOCIATION"
+},
+{
+"date":"2026-12-25",
+"pid":5022139,
+"pin":"6981-89-0684-000",
+"change":"NEW_PARCEL",
+"new_owner":"THOMAS RONALD BRUCE; LECLAIRE AMANDA STAR"
+},
+{
+"date":"2026-12-25",
+"pid":5022266,
+"pin":"6982-33-7904-000",
+"change":"NEW_PARCEL",
+"new_owner":"REZELMAN ANN MARIE; DAILY ZANE"
+},
+{
+"date":"2026-12-25",
+"pid":5022441,
+"pin":"6982-71-0080-000",
+"change":"NEW_PARCEL",
+"new_owner":"CHRISTENSEN MATTHEW; CHRISTENSEN ERICA"
+},
+{
+"date":"2026-12-25",
+"pid":5022549,
+"pin":"6983-15-2262-000",
+"change":"NEW_PARCEL",
+"new_owner":"POLLARD LEWIS B"
+},
+{
+"date":"2026-12-25",
+"pid":5022779,
+"pin":"6983-60-1485-000",
+"change":"NEW_PARCEL",
+"new_owner":"FOSTER ALICE"
+},
+{
+"date":"2026-12-25",
+"pid":5023010,
+"pin":"6983-97-7050-000",
+"change":"NEW_PARCEL",
+"new_owner":"VIRGINIA ELECTRIC & POWER CO"
+},
+{
+"date":"2026-12-25",
+"pid":5023281,
+"pin":"6984-04-9617-000",
+"change":"NEW_PARCEL",
+"new_owner":"WARRENTON INVESTMENTS INC"
+},
+{
+"date":"2026-12-25",
+"pid":5023423,
+"pin":"6984-07-5645-000",
+"change":"NEW_PARCEL",
+"new_owner":"OBRIEN SHAWN"
+},
+{
+"date":"2026-12-25",
+"pid":5023424,
+"pin":"6984-07-5774-000",
+"site_addr":"264 NORFOLK DR",
+"change":"DEED_REF",
+"old_owner":"WEHRLE MICHAEL S; WEHRLE SHARON M",
+"new_owner":"WEHRLE MICHAEL S; WEHRLE SHARON M",
+"old_mail":"11219 WOLFE CT, BEALETON, VA, 22712",
+"old_deed":[
+1787,
+889
+],
+"new_deed":[
+1832,
+1612
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"CNFD: confirmation deed"
+},
+{
+"date":"2026-12-25",
+"pid":5023455,
+"pin":"6984-08-1786-000",
+"change":"NEW_PARCEL",
+"new_owner":"EDWARDS ANTHONY C; EDWARDS DANA"
+},
+{
+"date":"2026-12-25",
+"pid":5023484,
+"pin":"6984-08-7008-000",
+"change":"NEW_PARCEL",
+"new_owner":"WALTON JAMES A; WALTON KAREN P"
+},
+{
+"date":"2026-12-25",
+"pid":5023540,
+"pin":"6984-09-6478-000",
+"change":"NEW_PARCEL",
+"new_owner":"HAZELGROVE JOHN A; HAZELGROVE RUTH P"
+},
+{
+"date":"2026-12-25",
+"pid":5023625,
+"pin":"6984-11-2761-000",
+"change":"NEW_PARCEL",
+"new_owner":"MORAN JOSEPH ROBERT; MORSE SHERRY LYNN"
+},
+{
+"date":"2026-12-25",
+"pid":5023959,
+"pin":"6984-18-6000-000",
+"change":"NEW_PARCEL",
+"new_owner":"BROADVIEW PROPERTY LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5023979,
+"pin":"6984-19-0251-000",
+"change":"NEW_PARCEL",
+"new_owner":"EARLEY DENISE D"
+},
+{
+"date":"2026-12-25",
+"pid":5024008,
+"pin":"6984-19-2352-000",
+"change":"NEW_PARCEL",
+"new_owner":"AYALA ENRIQUE; AYALA, LUCIA CONCEPCION; AYALA, SOFIA ISABELLE; AYALA ADA CORINA; ;"
+},
+{
+"date":"2026-12-25",
+"pid":5024048,
+"pin":"6984-20-3592-000",
+"change":"NEW_PARCEL",
+"new_owner":"OWENS ADRIAN MARCUS; OWENS RALUCA IOANA"
+},
+{
+"date":"2026-12-25",
+"pid":5024100,
+"pin":"6984-21-8070-000",
+"change":"NEW_PARCEL",
+"new_owner":"SUDDUTH JOHN D POST NO 72 INC"
+},
+{
+"date":"2026-12-25",
+"pid":5024236,
+"pin":"6984-23-9846-000",
+"change":"NEW_PARCEL",
+"new_owner":"FAUQUIER COUNTY BD OF SUPERVISORS"
+},
+{
+"date":"2026-12-25",
+"pid":5024463,
+"pin":"6984-25-8886-000",
+"change":"NEW_PARCEL",
+"new_owner":"GRAHAM KYLE D; ARNOLD SARAH A"
+},
+{
+"date":"2026-12-25",
+"pid":5024500,
+"pin":"6984-26-4232-000",
+"change":"NEW_PARCEL",
+"new_owner":"BROWN LEVI G"
+},
+{
+"date":"2026-12-25",
+"pid":5024566,
+"pin":"6984-27-0912-000",
+"site_addr":"305 JACKSON ST",
+"change":"OWNER",
+"old_owner":"JENKINS TONYA D; JENKINS, CHRISTINA L; JENKINS, CHARLES E; JENKINS TONYA A/K/A",
+"new_owner":"US SECRETARY OF HOUSING & URBAN DEVELOPMENT",
+"old_mail":"305 JACKSON ST, WARRENTON, VA, 20186",
+"old_deed":[
+0,
+0
+],
+"new_deed":[
+1832,
+1360
+],
+"sale_year":2026,
+"sale_price":436000,
+"note":"CM/D: commissioner's deed (court-ordered sale)"
+},
+{
+"date":"2026-12-25",
+"pid":5024704,
+"pin":"6984-31-2980-000",
+"change":"NEW_PARCEL",
+"new_owner":"BENJELLOUN MOHAMED; BENJELLOUN LISBETH"
+},
+{
+"date":"2026-12-25",
+"pid":5024797,
+"pin":"6984-32-1914-000",
+"change":"NEW_PARCEL",
+"new_owner":"WEBB DAVID C; WEBB ROSEMARIE K"
+},
+{
+"date":"2026-12-25",
+"pid":5024804,
+"pin":"6984-32-2647-000",
+"change":"NEW_PARCEL",
+"new_owner":"WELCH ANDREW R; WELCH FIONA J"
+},
+{
+"date":"2026-12-25",
+"pid":5024831,
+"pin":"6984-32-9222-000",
+"change":"NEW_PARCEL",
+"new_owner":"SILK ROAD PROPERTIES LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5024948,
+"pin":"6984-33-7215-000",
+"change":"NEW_PARCEL",
+"new_owner":"GRAHAM-GEORGE LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5025223,
+"pin":"6984-37-9511-000",
+"change":"NEW_PARCEL",
+"new_owner":"168 NORTH VIEW CIRCLE LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5025371,
+"pin":"6984-41-0317-000",
+"change":"NEW_PARCEL",
+"new_owner":"FENNER SEAN B; FENNER EMILY S"
+},
+{
+"date":"2026-12-25",
+"pid":5025386,
+"pin":"6984-41-1384-000",
+"change":"NEW_PARCEL",
+"new_owner":"MOORE PATRICK; MOORE ANNA"
+},
+{
+"date":"2026-12-25",
+"pid":5025551,
+"pin":"6984-42-4467-002",
+"change":"NEW_PARCEL",
+"new_owner":"FIFTH STREET ENTERPRISES"
+},
+{
+"date":"2026-12-25",
+"pid":5025569,
+"pin":"6984-42-5331-004",
+"change":"NEW_PARCEL",
+"new_owner":"FIFTH STREET ENTERPRISES"
+},
+{
+"date":"2026-12-25",
+"pid":5025587,
+"pin":"6984-42-6628-000",
+"change":"NEW_PARCEL",
+"new_owner":"EVERGREEN VENTURES LLC; GEMINI LEE STREET LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5025614,
+"pin":"6984-42-7281-006",
+"change":"NEW_PARCEL",
+"new_owner":"LIPSCOMB ALEC JOHN"
+},
+{
+"date":"2026-12-25",
+"pid":5025892,
+"pin":"6984-44-8505-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"LEWIS GEORGE JR; LEWIS RASSA",
+"new_owner":"FAUQUIER HABITAT FOR HUMANITY INC",
+"old_mail":"136 HAITI ST, WARRENTON, VA, 20186",
+"old_deed":[
+823,
+528
+],
+"new_deed":[
+1832,
+1423
+],
+"sale_year":2026,
+"sale_price":180000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5025894,
+"pin":"6984-44-8520-000",
+"site_addr":"136 HAITI ST",
+"change":"OWNER",
+"old_owner":"LEWIS GEORGE JR; LEWIS RASSA",
+"new_owner":"FAUQUIER HABITAT FOR HUMANITY INC",
+"old_mail":"136 HAITI ST, WARRENTON, VA, 20186",
+"old_deed":[
+823,
+528
+],
+"new_deed":[
+1832,
+1423
+],
+"sale_year":2026,
+"sale_price":180000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5025920,
+"pin":"6984-45-0594-000",
+"change":"NEW_PARCEL",
+"new_owner":"WADE CHRISTINE E"
+},
+{
+"date":"2026-12-25",
+"pid":5025975,
+"pin":"6984-45-5749-000",
+"change":"NEW_PARCEL",
+"new_owner":"REHALUK JEFFREY K; REHALUK LAURA A"
+},
+{
+"date":"2026-12-25",
+"pid":5026215,
+"pin":"6984-50-2562-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"WINE E E INC",
+"new_owner":"WINCO INC",
+"old_mail":"PO BOX 1747, MANASSAS, VA, 20108",
+"old_deed":[
+432,
+27
+],
+"new_deed":[
+1832,
+1695
+],
+"sale_year":2026,
+"sale_price":247900,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5026249,
+"pin":"6984-50-5636-000",
+"site_addr":"416 FALMOUTH ST",
+"change":"OWNER",
+"old_owner":"WINE E E INC",
+"new_owner":"WINCO INC",
+"old_mail":"PO BOX 1747, MANASSAS, VA, 20108",
+"old_deed":[
+375,
+293
+],
+"new_deed":[
+1832,
+1695
+],
+"sale_year":2026,
+"sale_price":247900,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5026487,
+"pin":"6984-53-1579-000",
+"change":"NEW_PARCEL",
+"new_owner":"MARTIN KATHLEEN"
+},
+{
+"date":"2026-12-25",
+"pid":5026516,
+"pin":"6984-53-6806-000",
+"change":"NEW_PARCEL",
+"new_owner":"COOMBS JENNIFER D"
+},
+{
+"date":"2026-12-25",
+"pid":5026522,
+"pin":"6984-53-9251-000",
+"change":"NEW_PARCEL",
+"new_owner":"LEONARD ERIN E"
+},
+{
+"date":"2026-12-25",
+"pid":5027072,
+"pin":"6984-64-4515-111",
+"change":"NEW_PARCEL",
+"new_owner":"RUBIS KATHLEEN V TRUSTEE RUBIS KATHLEEN V TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5027309,
+"pin":"6984-67-6990-000",
+"change":"NEW_PARCEL",
+"new_owner":"BONSHIRE TODD A; BONSHIRE NATALIE K"
+},
+{
+"date":"2026-12-25",
+"pid":5027350,
+"pin":"6984-68-0268-000",
+"change":"NEW_PARCEL",
+"new_owner":"AGB WARRANTY SERVICES LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5027376,
+"pin":"6984-68-2112-000",
+"change":"NEW_PARCEL",
+"new_owner":"HIGHLANDS OF WARRENTON COMM ASSOC INC"
+},
+{
+"date":"2026-12-25",
+"pid":5027825,
+"pin":"6984-90-8751-000",
+"site_addr":"8093 MEETZE RD",
+"change":"OWNER",
+"old_owner":"ANDREWS KELLY M; ANDREWS JOHN E",
+"new_owner":"JOLLY INVESTMENTS LLC",
+"old_mail":"PO BOX 1199, WARRENTON, VA, 20188",
+"old_deed":[
+1828,
+2209
+],
+"new_deed":[
+1832,
+1111
+],
+"sale_year":2026,
+"sale_price":0,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5027900,
+"pin":"6984-94-5420-000",
+"change":"NEW_PARCEL",
+"new_owner":"KIESER DAVID; KIESER REBECCA"
+},
+{
+"date":"2026-12-25",
+"pid":5027905,
+"pin":"6984-94-9303-000",
+"change":"NEW_PARCEL",
+"new_owner":"WARRENTON CHASE HOMEOWNERS ASSOCIATION"
+},
+{
+"date":"2026-12-25",
+"pid":5027981,
+"pin":"6984-96-3330-000",
+"change":"NEW_PARCEL",
+"new_owner":"MUNIZ JOSE I; MUNIZ JOSE A/K/A"
+},
+{
+"date":"2026-12-25",
+"pid":5028109,
+"pin":"6985-05-7799-000",
+"change":"NEW_PARCEL",
+"new_owner":"CEMETERY - FOOTE F E DESCENDANTS"
+},
+{
+"date":"2026-12-25",
+"pid":5028184,
+"pin":"6985-22-5841-000",
+"change":"NEW_PARCEL",
+"new_owner":"LUNA MARCO A; LUNA KATIA L"
+},
+{
+"date":"2026-12-25",
+"pid":5028192,
+"pin":"6985-22-9905-000",
+"change":"NEW_PARCEL",
+"new_owner":"WORKING CHRISTOPHER W; WORKING LORI R"
+},
+{
+"date":"2026-12-25",
+"pid":5028206,
+"pin":"6985-23-8238-000",
+"change":"NEW_PARCEL",
+"new_owner":"SELLNER COREY; SCOTT FELICIA"
+},
+{
+"date":"2026-12-25",
+"pid":5028803,
+"pin":"6985-72-4433-000",
+"change":"NEW_PARCEL",
+"new_owner":"DEL AGUILA RODRIGO; DEL AGUILA LIDYA"
+},
+{
+"date":"2026-12-25",
+"pid":5028929,
+"pin":"6985-76-1607-000",
+"change":"NEW_PARCEL",
+"new_owner":"ALLEN BRENDAN MICHAEL; MCDERMOTT AILEEN E"
+},
+{
+"date":"2026-12-25",
+"pid":5028936,
+"pin":"6985-76-4227-000",
+"change":"NEW_PARCEL",
+"new_owner":"CATE HOLLIS LANIER JR; CATE, VICKI MARIE A/K/A; CLATTERBUCK VICKI MARIE"
+},
+{
+"date":"2026-12-25",
+"pid":5029094,
+"pin":"6985-84-5785-000",
+"change":"NEW_PARCEL",
+"new_owner":"BERKEY TYLER; BERKEY TAYLOR"
+},
+{
+"date":"2026-12-25",
+"pid":5029137,
+"pin":"6985-85-9183-000",
+"change":"NEW_PARCEL",
+"new_owner":"WHITE RICHARD MELVIN; WHITE JACQUELINE"
+},
+{
+"date":"2026-12-25",
+"pid":5029219,
+"pin":"6985-91-8626-000",
+"change":"NEW_PARCEL",
+"new_owner":"RAVINSKAS MICHAEL; RAVINSKAS LAM CAO"
+},
+{
+"date":"2026-12-25",
+"pid":5029274,
+"pin":"6985-93-7298-000",
+"change":"NEW_PARCEL",
+"new_owner":"VALDEZ ERIC"
+},
+{
+"date":"2026-12-25",
+"pid":5029305,
+"pin":"6985-94-6170-000",
+"change":"NEW_PARCEL",
+"new_owner":"CROOKS STEPHEN"
+},
+{
+"date":"2026-12-25",
+"pid":5029325,
+"pin":"6985-97-0200-000",
+"change":"NEW_PARCEL",
+"new_owner":"CARR DANIEL F"
+},
+{
+"date":"2026-12-25",
+"pid":5029449,
+"pin":"6986-15-9678-000",
+"change":"NEW_PARCEL",
+"new_owner":"MCMANN JOHN J; MCMANN ELNA J"
+},
+{
+"date":"2026-12-25",
+"pid":5029472,
+"pin":"6986-22-5352-000",
+"change":"NEW_PARCEL",
+"new_owner":"JENNINGS KEVIN H"
+},
+{
+"date":"2026-12-25",
+"pid":5029574,
+"pin":"6986-68-6282-000",
+"change":"NEW_PARCEL",
+"new_owner":"COVATI DANIELLE L; ROSS RODNEY"
+},
+{
+"date":"2026-12-25",
+"pid":5029634,
+"pin":"6987-07-9122-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"MUSIC BETSY A",
+"new_owner":"SMALE MELINDA",
+"old_mail":"15031 ROLLING RIDGE RD, HAYMARKET, VA, 20169",
+"old_deed":[
+1495,
+1649
+],
+"new_deed":[
+1832,
+1137
+],
+"sale_year":2026,
+"sale_price":370000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5029830,
+"pin":"6989-07-1709-000",
+"change":"NEW_PARCEL",
+"new_owner":"SOMMERHOFF KURT TRUSTEE; SOMMERHOFF FAMILY TRUST U/ SOMMERHOFF AMY L TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5030073,
+"pin":"6989-97-4948-000",
+"change":"NEW_PARCEL",
+"new_owner":"N F ADAMS & SONS LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5030306,
+"pin":"6990-16-0463-000",
+"change":"NEW_PARCEL",
+"new_owner":"WATKINS STEVEN E; WATKINS AKOU KAREH"
+},
+{
+"date":"2026-12-25",
+"pid":5030457,
+"pin":"6990-79-1342-000",
+"change":"NEW_PARCEL",
+"new_owner":"VALLADARES GABRIEL ANTONIO ARRIOLA SR; GOMEZ DE ARRIOLA CLAUDIA CAROLINA"
+},
+{
+"date":"2026-12-25",
+"pid":5030485,
+"pin":"6990-84-1751-000",
+"change":"NEW_PARCEL",
+"new_owner":"MESSICK O B & SONS INC"
+},
+{
+"date":"2026-12-25",
+"pid":5030538,
+"pin":"6991-10-0772-000",
+"change":"NEW_PARCEL",
+"new_owner":"FISHER RICHARD J; FISHER KATRINA MULLINS"
+},
+{
+"date":"2026-12-25",
+"pid":5030576,
+"pin":"6991-24-9385-000",
+"change":"NEW_PARCEL",
+"new_owner":"DIAZ FELIX E CO-TRUSTEE; DIAZ REV TRUST DATED 03/19/2025 DIAZ DEBRA S CO-TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5030616,
+"pin":"6991-34-0505-000",
+"change":"NEW_PARCEL",
+"new_owner":"MATHWIN DAVID P; MATHWIN LINDA C"
+},
+{
+"date":"2026-12-25",
+"pid":5030753,
+"pin":"6992-03-3504-000",
+"change":"NEW_PARCEL",
+"new_owner":"CANAS PINEDA YESENIA"
+},
+{
+"date":"2026-12-25",
+"pid":5030773,
+"pin":"6992-13-6389-000",
+"change":"NEW_PARCEL",
+"new_owner":"JORDAN DOUGLAS E; JORDAN LESLIE H"
+},
+{
+"date":"2026-12-25",
+"pid":5030833,
+"pin":"6992-56-9747-000",
+"change":"NEW_PARCEL",
+"new_owner":"MITCHELL TERRY L; MITCHELL, JEANNIE N; MITCHELL LIVIA"
+},
+{
+"date":"2026-12-25",
+"pid":5030853,
+"pin":"6992-67-7530-000",
+"change":"NEW_PARCEL",
+"new_owner":"LYNN JONATHAN S; LYNN ELIZABETH F"
+},
+{
+"date":"2026-12-25",
+"pid":5031006,
+"pin":"6993-14-9102-000",
+"change":"NEW_PARCEL",
+"new_owner":"MAURO WILLIAM F; MAURO PEGGY W"
+},
+{
+"date":"2026-12-25",
+"pid":5031154,
+"pin":"6993-51-7863-000",
+"site_addr":"8696 MEETZE RD",
+"change":"OWNER",
+"old_owner":"UNGER RICHARD ALLEN",
+"new_owner":"UNGER RICHARD ALLEN; UNGER SHARRON P",
+"old_mail":"8696 MEETZE RD, WARRENTON, VA, 20187",
+"old_deed":[
+1407,
+442
+],
+"new_deed":[
+1832,
+1159
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-25",
+"pid":5031155,
+"pin":"6993-51-8669-000",
+"site_addr":"",
+"change":"OWNER",
+"old_owner":"UNGER RICHARD ALLEN",
+"new_owner":"UNGER RICHARD ALLEN; UNGER SHARRON P",
+"old_mail":"8696 MEETZE RD, WARRENTON, VA, 20187",
+"old_deed":[
+1407,
+442
+],
+"new_deed":[
+1832,
+1159
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-25",
+"pid":5031410,
+"pin":"6994-05-9999-000",
+"change":"NEW_PARCEL",
+"new_owner":"KOLOVICH BRIAN; KOLOVICH IRENE CHEMISTO"
+},
+{
+"date":"2026-12-25",
+"pid":5031479,
+"pin":"6994-12-0560-000",
+"change":"NEW_PARCEL",
+"new_owner":"RFI WC LC"
+},
+{
+"date":"2026-12-25",
+"pid":5031488,
+"pin":"6994-12-8345-000",
+"change":"NEW_PARCEL",
+"new_owner":"WOODHAMS JAMES SWITHIN; WOODHAMS LAURIE LYNN"
+},
+{
+"date":"2026-12-25",
+"pid":5031503,
+"pin":"6994-13-3673-000",
+"change":"NEW_PARCEL",
+"new_owner":"CHAPPELL BILL CODY; CHAPPELL KRISTINA M"
+},
+{
+"date":"2026-12-25",
+"pid":5031508,
+"pin":"6994-13-6855-000",
+"change":"NEW_PARCEL",
+"new_owner":"RFI WC LC"
+},
+{
+"date":"2026-12-25",
+"pid":5031535,
+"pin":"6994-15-6089-000",
+"change":"NEW_PARCEL",
+"new_owner":"JAKUM JOSHUA A TRUSTEE; JAKUM, JOSHUA A REVOCABLE TRUST JAKUM JENNIFER E TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5031666,
+"pin":"6994-24-8315-000",
+"change":"NEW_PARCEL",
+"new_owner":"FITZPATRICK JAMES EDWARD IV; FITZPATRICK JENNIFER LEE"
+},
+{
+"date":"2026-12-25",
+"pid":5031713,
+"pin":"6994-28-9552-000",
+"change":"NEW_PARCEL",
+"new_owner":"CEDAR RUN HOME LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5032074,
+"pin":"6994-89-8875-000",
+"change":"NEW_PARCEL",
+"new_owner":"VIERA CINTRON CHARLES; AGUIRRE YADIRA MARGARITA"
+},
+{
+"date":"2026-12-25",
+"pid":5032096,
+"pin":"6994-99-6619-000",
+"change":"NEW_PARCEL",
+"new_owner":"RANC CHRISTOPHER L; KHAN, KHUSHBOO; RANC CHRISTOPHER LAWRENCE A/K/A"
+},
+{
+"date":"2026-12-25",
+"pid":5032124,
+"pin":"6995-01-2049-000",
+"change":"NEW_PARCEL",
+"new_owner":"HARRIS MARY CATHERINE; HARRIS MARCUS CLAYBORN"
+},
+{
+"date":"2026-12-25",
+"pid":5032579,
+"pin":"6995-44-6634-000",
+"change":"NEW_PARCEL",
+"new_owner":"VASQUEZ FRAN VASQUEZ; ZEVALLOS GHIORZO ANGELA"
+},
+{
+"date":"2026-12-25",
+"pid":5032669,
+"pin":"6995-54-9176-000",
+"change":"NEW_PARCEL",
+"new_owner":"OTEY SARAH M"
+},
+{
+"date":"2026-12-25",
+"pid":5032671,
+"pin":"6995-55-3273-000",
+"site_addr":"8091 SIDE HILL DR",
+"change":"OWNER",
+"old_owner":"RAZMOWAR FARZANA",
+"new_owner":"BAATH RAVINDER S; BAATH JASVIR K",
+"old_mail":"8091 SIDE HILL DR, WARRENTON, VA, 20187",
+"old_deed":[
+1411,
+205
+],
+"new_deed":[
+1832,
+1698
+],
+"sale_year":2026,
+"sale_price":850000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5032685,
+"pin":"6995-60-1933-000",
+"change":"NEW_PARCEL",
+"new_owner":"MCCLINTOCK BLAKELY; MCCLINTOCK DANIELA"
+},
+{
+"date":"2026-12-25",
+"pid":5032830,
+"pin":"6995-70-2652-000",
+"change":"NEW_PARCEL",
+"new_owner":"JONES DENNIS K; CUTLER-JONES DOLORES J"
+},
+{
+"date":"2026-12-25",
+"pid":5032881,
+"pin":"6995-73-8723-000",
+"change":"NEW_PARCEL",
+"new_owner":"AMATO ROGER V REVOCABLE TRUST AMATO SUSAN D REVOCABLE TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5032950,
+"pin":"6995-79-0180-112",
+"site_addr":"6696 CLUB HOUSE LN UNIT #112",
+"change":"OWNER",
+"old_owner":"GREENE MICHAEL H TRUSTEE; GREENE FAMILY JOINT DECL OF TRUST GREENE BARBARA L TRUSTEE",
+"new_owner":"GREENE BARBARA L TRUSTEE GREENE FAMILY JOINT DECL OF TRUST",
+"old_mail":"6696 CLUB HOUSE LN #112, WARRENTON, VA, 20187",
+"old_deed":[
+1624,
+2345
+],
+"new_deed":[
+1624,
+2345
+],
+"sale_year":2020,
+"sale_price":299500,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5033021,
+"pin":"6995-84-2378-000",
+"change":"NEW_PARCEL",
+"new_owner":"FLOOD BRYAN W; FLOOD JODI K"
+},
+{
+"date":"2026-12-25",
+"pid":5033037,
+"pin":"6995-85-1487-000",
+"change":"NEW_PARCEL",
+"new_owner":"HORTON TIMOTHY F TRUSTEE; HORTON FAMILY TRUST U/ HORTON CAMILLE E TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5033108,
+"pin":"6995-89-2285-030",
+"change":"NEW_PARCEL",
+"new_owner":"ECKELBERRY DEAN F; ECKELBERRY EUNSOOK Y"
+},
+{
+"date":"2026-12-25",
+"pid":5033331,
+"pin":"6995-96-8477-000",
+"site_addr":"5467 BALDWIN ST",
+"change":"OWNER",
+"old_owner":"BOLEN BILLY J; BOLEN BARBARA A",
+"new_owner":"GRAYS MILL LLC",
+"old_mail":"5467 BALDWIN ST, WARRENTON, VA, 20187",
+"old_deed":[
+1498,
+2197
+],
+"new_deed":[
+1832,
+1658
+],
+"sale_year":2026,
+"sale_price":800000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5033526,
+"pin":"6996-60-3669-000",
+"change":"NEW_PARCEL",
+"new_owner":"EDWARDS LARRY E TRUSTEE; POEHLER, WINNIE G EDWARDS LARRY E REVOCABLE TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5033564,
+"pin":"6996-67-8349-000",
+"change":"NEW_PARCEL",
+"new_owner":"CAMPBELL DAVID; MAXEY AUTUMN ROCHELLE"
+},
+{
+"date":"2026-12-25",
+"pid":5033586,
+"pin":"6996-70-9865-000",
+"change":"NEW_PARCEL",
+"new_owner":"JOHNSON KIRK HOWARD TRUSTEE JOHNSON KIRK & PAMELA LVG TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5033628,
+"pin":"6996-74-8733-000",
+"change":"NEW_PARCEL",
+"new_owner":"GRIFFIN MICHAEL PETER; GRIFFIN JOANNA YAROSLAVNA"
+},
+{
+"date":"2026-12-25",
+"pid":5033637,
+"pin":"6996-76-0465-000",
+"change":"NEW_PARCEL",
+"new_owner":"LOWE LEON C"
+},
+{
+"date":"2026-12-25",
+"pid":5033981,
+"pin":"6997-72-6633-000",
+"change":"NEW_PARCEL",
+"new_owner":"ASHER RICHARD C CO-TRUSTEE; ASHER, RICHARD C & DIANA V TRUST ASHER DIANA V CO-TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5034079,
+"pin":"6999-07-0337-000",
+"site_addr":"6451 MAIN ST",
+"change":"OWNER",
+"old_owner":"THE PLAINS TOWN FUND",
+"new_owner":"TOWN OF THE PLAINS",
+"old_mail":"31 WINCHESTER ST, WARRENTON, VA, 20186",
+"old_deed":[
+1831,
+612
+],
+"new_deed":[
+1832,
+1143
+],
+"sale_year":2026,
+"sale_price":0,
+"note":"D/G: deed of gift"
+},
+{
+"date":"2026-12-25",
+"pid":5034177,
+"pin":"6999-08-8940-000",
+"change":"NEW_PARCEL",
+"new_owner":"SAMIA ROBERT"
+},
+{
+"date":"2026-12-25",
+"pid":5034220,
+"pin":"6999-19-1326-500",
+"change":"NEW_PARCEL",
+"new_owner":"WILLIAMS ELLEN JANIS TRUSTEE; EVANS, ELLEN JANIS WILLIAMS REVOC TRUST EVANS ELLEN JANIS WILLIAMS TRUSTEE A/K/A"
+},
+{
+"date":"2026-12-25",
+"pid":5034498,
+"pin":"7003-52-1081-000",
+"change":"NEW_PARCEL",
+"new_owner":"ROWLEY POLLY PACK TRUSTEE; ROWLEY, JAMES MATHERS JR; JANES, ALICE MAXINE ROWLEY ROWLEY POLLY PACK REVOC TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5034658,
+"pin":"7012-70-3532-000",
+"change":"NEW_PARCEL",
+"new_owner":"BAKER ROBERT W; TRZEPACZ PAULA T"
+},
+{
+"date":"2026-12-25",
+"pid":5035094,
+"pin":"7805-72-3979-000",
+"change":"NEW_PARCEL",
+"new_owner":"LINTON AARON W; LINTON CYNTHIA D"
+},
+{
+"date":"2026-12-25",
+"pid":5035101,
+"pin":"7805-76-2168-000",
+"change":"NEW_PARCEL",
+"new_owner":"RILEY KYLE LEWIS; RILEY ALYSSA NOEL MERGLER"
+},
+{
+"date":"2026-12-25",
+"pid":5035116,
+"pin":"7805-78-8470-000",
+"change":"NEW_PARCEL",
+"new_owner":"EMBREY JEREMY R"
+},
+{
+"date":"2026-12-25",
+"pid":5035502,
+"pin":"7807-78-3793-000",
+"change":"NEW_PARCEL",
+"new_owner":"RITCHIE CALVIN L TRUST TRUSTEES"
+},
+{
+"date":"2026-12-25",
+"pid":5035517,
+"pin":"7808-03-8805-000",
+"change":"NEW_PARCEL",
+"new_owner":"ARVIZU AMADO AGUILLON TRUSTEE AGUILLON AMADO REVOC INTER VIVOS TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5035562,
+"pin":"7808-18-6386-000",
+"change":"NEW_PARCEL",
+"new_owner":"SHULL CLIFTON L JR"
+},
+{
+"date":"2026-12-25",
+"pid":5035605,
+"pin":"7808-44-5264-000",
+"change":"NEW_PARCEL",
+"new_owner":"RODRIGUEZ FRANCISCO ARTURO"
+},
+{
+"date":"2026-12-25",
+"pid":5035800,
+"pin":"7809-84-3431-000",
+"change":"NEW_PARCEL",
+"new_owner":"WORMAN VIRGINIA G"
+},
+{
+"date":"2026-12-25",
+"pid":5035916,
+"pin":"7814-30-2872-000",
+"change":"NEW_PARCEL",
+"new_owner":"FULCHER DONNA L"
+},
+{
+"date":"2026-12-25",
+"pid":5035933,
+"pin":"7814-39-3773-000",
+"change":"NEW_PARCEL",
+"new_owner":"JOCK JOEL M; JOCK SHEILA M"
+},
+{
+"date":"2026-12-25",
+"pid":5036479,
+"pin":"7816-51-2671-000",
+"change":"NEW_PARCEL",
+"new_owner":"HIVELY GERALD M; HIVELY MILDRED L"
+},
+{
+"date":"2026-12-25",
+"pid":5036564,
+"pin":"7816-66-8564-000",
+"change":"NEW_PARCEL",
+"new_owner":"BOWEN BOYD R; BOWEN DEBORAH"
+},
+{
+"date":"2026-12-25",
+"pid":5036586,
+"pin":"7816-71-2966-000",
+"change":"NEW_PARCEL",
+"new_owner":"HOCKMAN FRANCIS E; BURCHETT KIMBERLY L"
+},
+{
+"date":"2026-12-25",
+"pid":5036598,
+"pin":"7816-77-2655-000",
+"change":"NEW_PARCEL",
+"new_owner":"DODSON SADIE M"
+},
+{
+"date":"2026-12-25",
+"pid":5036630,
+"pin":"7816-92-1092-000",
+"change":"NEW_PARCEL",
+"new_owner":"ODOM KENNETH D; ODOM KIMBERLY U"
+},
+{
+"date":"2026-12-25",
+"pid":5036703,
+"pin":"7817-22-8706-000",
+"change":"NEW_PARCEL",
+"new_owner":"NEWQUIST S RENEE"
+},
+{
+"date":"2026-12-25",
+"pid":5036913,
+"pin":"7817-78-4188-000",
+"change":"NEW_PARCEL",
+"new_owner":"RINKER CYNTHIA O"
+},
+{
+"date":"2026-12-25",
+"pid":5036961,
+"pin":"7817-98-7462-000",
+"change":"NEW_PARCEL",
+"new_owner":"WILHELM MATTHEW; WILHELM MARY"
+},
+{
+"date":"2026-12-25",
+"pid":5036968,
+"pin":"7818-03-2832-000",
+"change":"NEW_PARCEL",
+"new_owner":"MENDEZ HUETE EDWIN NOEL; CANTE MORALES ELVIA CATALINA"
+},
+{
+"date":"2026-12-25",
+"pid":5037101,
+"pin":"7818-94-5644-000",
+"change":"NEW_PARCEL",
+"new_owner":"BARB RICHARD M; BARB BETTY B"
+},
+{
+"date":"2026-12-25",
+"pid":5037258,
+"pin":"7819-70-4712-000",
+"change":"NEW_PARCEL",
+"new_owner":"MOORE KATHLYN N TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5037374,
+"pin":"7824-31-6062-000",
+"change":"NEW_PARCEL",
+"new_owner":"CHASEN JOSH"
+},
+{
+"date":"2026-12-25",
+"pid":5037439,
+"pin":"7824-59-5147-000",
+"change":"NEW_PARCEL",
+"new_owner":"ERBE JUSTIN L; ERBE, ASHLEIGH DIANE; ERBE JOSEPH W"
+},
+{
+"date":"2026-12-25",
+"pid":5037495,
+"pin":"7825-00-5290-000",
+"change":"NEW_PARCEL",
+"new_owner":"BELANI KISHIN G TEE; BELANI, KISHIN G LIVING TR; BELANI, RENUKA K LIVING TR; BELANI RENUKA K TEE"
+},
+{
+"date":"2026-12-25",
+"pid":5037838,
+"pin":"7827-29-3317-000",
+"change":"NEW_PARCEL",
+"new_owner":"PERRY CHRISTOPHER STEVEN; PERRY TINA MARIE"
+},
+{
+"date":"2026-12-25",
+"pid":5037863,
+"pin":"7827-39-1143-000",
+"change":"NEW_PARCEL",
+"new_owner":"RESCH JEAN ANN TRUSTEE; RESCH FAMILY TRUST 03/12/2026 RESCH ROBERT ANTHONY TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5037941,
+"pin":"7828-06-0150-000",
+"change":"NEW_PARCEL",
+"new_owner":"PATTON WILLIAM C; PATTON JACQUELINE E"
+},
+{
+"date":"2026-12-25",
+"pid":5037992,
+"pin":"7828-36-3981-000",
+"change":"NEW_PARCEL",
+"new_owner":"MERCADO RICARDO"
+},
+{
+"date":"2026-12-25",
+"pid":5038054,
+"pin":"7828-71-1445-000",
+"change":"NEW_PARCEL",
+"new_owner":"GROVE ERIC R; GROVE DEBORAH B"
+},
+{
+"date":"2026-12-25",
+"pid":5038063,
+"pin":"7828-79-2607-000",
+"change":"NEW_PARCEL",
+"new_owner":"BROWNING MICHELLE LYNN"
+},
+{
+"date":"2026-12-25",
+"pid":5038615,
+"pin":"7838-03-4975-000",
+"site_addr":"3220 COURTNEY SCHOOL RD",
+"change":"OWNER",
+"old_owner":"ROGERS BART S",
+"new_owner":"FAYLOR ROBERT E; FAYLOR FRANCES R",
+"old_mail":"1178 GOBBLER RUN LN, MIDLAND, VA, 22728",
+"old_deed":[
+1831,
+979
+],
+"new_deed":[
+1832,
+1655
+],
+"sale_year":2026,
+"sale_price":650000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5038616,
+"pin":"7838-03-5019-000",
+"change":"NEW_PARCEL",
+"new_owner":"PUSEY EVELYN LOUISE"
+},
+{
+"date":"2026-12-25",
+"pid":5038839,
+"pin":"7839-57-8117-000",
+"change":"NEW_PARCEL",
+"new_owner":"ZOAR BAPTIST CHURCH TEES"
+},
+{
+"date":"2026-12-25",
+"pid":5039036,
+"pin":"7847-47-5253-000",
+"change":"NEW_PARCEL",
+"new_owner":"BLACKWELL JOSHUA MARK; BLACKWELL LYDIA MALONEY"
+},
+{
+"date":"2026-12-25",
+"pid":5039096,
+"pin":"7847-72-5548-000",
+"change":"NEW_PARCEL",
+"new_owner":"PIRO GINA"
+},
+{
+"date":"2026-12-25",
+"pid":5039139,
+"pin":"7847-85-4854-000",
+"change":"NEW_PARCEL",
+"new_owner":"KINDER BARRY; KINDER NATALIE ROSE"
+},
+{
+"date":"2026-12-25",
+"pid":5039141,
+"pin":"7847-85-9277-000",
+"site_addr":"12331 MEYER LN",
+"change":"OWNER",
+"old_owner":"BARNES EVELYN L TRUSTEE BARNES EVELYN L REVOC TRUST",
+"new_owner":"ISAACS NATHAN; MILLER JULIA MARIE",
+"old_mail":"12331 MEYER LN, STAFFORD, VA, 22556",
+"old_deed":[
+1414,
+1505
+],
+"new_deed":[
+1832,
+1288
+],
+"sale_year":2026,
+"sale_price":540000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5039176,
+"pin":"7848-07-2762-000",
+"change":"NEW_PARCEL",
+"new_owner":"VIRGINIA ELECTRIC & POWER COMPANY"
+},
+{
+"date":"2026-12-25",
+"pid":5039371,
+"pin":"7849-49-4760-000",
+"change":"NEW_PARCEL",
+"new_owner":"BURGESS JUANITA C"
+},
+{
+"date":"2026-12-25",
+"pid":5039385,
+"pin":"7849-57-5506-000",
+"change":"NEW_PARCEL",
+"new_owner":"DAVIS HUNTER HAYNES"
+},
+{
+"date":"2026-12-25",
+"pid":5040026,
+"pin":"7901-37-7045-000",
+"change":"NEW_PARCEL",
+"new_owner":"GONZALEZ ELSA E; GUEVARA ESTUARDO"
+},
+{
+"date":"2026-12-25",
+"pid":5040056,
+"pin":"7901-46-1015-000",
+"change":"NEW_PARCEL",
+"new_owner":"CAREY CAROLYN W"
+},
+{
+"date":"2026-12-25",
+"pid":5040201,
+"pin":"7901-83-3750-000",
+"change":"NEW_PARCEL",
+"new_owner":"POTTER JEFFREY L"
+},
+{
+"date":"2026-12-25",
+"pid":5040387,
+"pin":"7902-73-0907-000",
+"change":"NEW_PARCEL",
+"new_owner":"GRACE EPISCOPAL CHURCH TEES"
+},
+{
+"date":"2026-12-25",
+"pid":5040455,
+"pin":"7903-00-7812-000",
+"change":"NEW_PARCEL",
+"new_owner":"HIDEAWAY LEGACY 5412 5442 LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5040595,
+"pin":"7903-66-4663-000",
+"change":"NEW_PARCEL",
+"new_owner":"LEWIS KENNETH A TRUSTEE; LEWIS, KENNETH A REVOC LVG TRUST; LEWIS, MARSHA L TRUSTEE; LEWIS, KENNETH A TRUSTEE; LEWIS, MARSHA L REVOC LVG TRUST LEWIS MARSHA L TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5040667,
+"pin":"7904-09-2751-000",
+"change":"NEW_PARCEL",
+"new_owner":"SHOWALTER JAMES M; JOHNSON SHERRY L"
+},
+{
+"date":"2026-12-25",
+"pid":5040693,
+"pin":"7904-18-6830-000",
+"change":"NEW_PARCEL",
+"new_owner":"ELMORE INVESTMENT COMPANY LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5041050,
+"pin":"7905-10-6916-000",
+"change":"NEW_PARCEL",
+"new_owner":"ORNDOFF RONALD E; ORNDOFF DIANE K"
+},
+{
+"date":"2026-12-25",
+"pid":5041113,
+"pin":"7905-14-9211-000",
+"change":"NEW_PARCEL",
+"new_owner":"BIECHER JAMES R"
+},
+{
+"date":"2026-12-25",
+"pid":5041118,
+"pin":"7905-15-1336-000",
+"change":"NEW_PARCEL",
+"new_owner":"SCHEFER CHARLES W L; SCHEFER CAROL SCOTT"
+},
+{
+"date":"2026-12-25",
+"pid":5041287,
+"pin":"7905-27-2731-000",
+"change":"NEW_PARCEL",
+"new_owner":"WOLF FREDERICK KARL TRUSTEE WOLF FREDERICK K LIVING TRUST U/"
+},
+{
+"date":"2026-12-25",
+"pid":5041436,
+"pin":"7905-35-8226-000",
+"change":"NEW_PARCEL",
+"new_owner":"BRAMLETT JON; BRAMLETT KRISTEN"
+},
+{
+"date":"2026-12-25",
+"pid":5041587,
+"pin":"7905-45-4973-000",
+"change":"NEW_PARCEL",
+"new_owner":"ITTNER MICHAEL; ITTNER ELIZABETH"
+},
+{
+"date":"2026-12-25",
+"pid":5041640,
+"pin":"7905-48-4009-000",
+"change":"NEW_PARCEL",
+"new_owner":"AHN SUNGMIN"
+},
+{
+"date":"2026-12-25",
+"pid":5041677,
+"pin":"7905-51-4725-000",
+"change":"NEW_PARCEL",
+"new_owner":"WOOD CECELIA MARIE"
+},
+{
+"date":"2026-12-25",
+"pid":5041794,
+"pin":"7905-57-1226-000",
+"change":"NEW_PARCEL",
+"new_owner":"CAMPEOL ANN P"
+},
+{
+"date":"2026-12-25",
+"pid":5041938,
+"pin":"7905-64-4867-000",
+"change":"NEW_PARCEL",
+"new_owner":"NICKERSON WARREN V; TAYLOR SHANTEL M"
+},
+{
+"date":"2026-12-25",
+"pid":5042134,
+"pin":"7905-76-0168-000",
+"change":"NEW_PARCEL",
+"new_owner":"KMIECINSKI JOSEPH V; KMIECINSKI HEATHER E"
+},
+{
+"date":"2026-12-25",
+"pid":5042189,
+"pin":"7905-81-2890-000",
+"change":"NEW_PARCEL",
+"new_owner":"RICE JAMES H TRUSTEE RICE JAMES H TRUST DATED 12/22/25"
+},
+{
+"date":"2026-12-25",
+"pid":5042194,
+"pin":"7905-81-6709-000",
+"change":"NEW_PARCEL",
+"new_owner":"FARYNIARZ DENISE; OREFICE, JAMES; OREFICE, MARGARET; FARYNIARZ WALTER SHERMAN"
+},
+{
+"date":"2026-12-25",
+"pid":5042356,
+"pin":"7905-90-7807-000",
+"change":"NEW_PARCEL",
+"new_owner":"WILSON WILLARD D JR; WILSON LISA G"
+},
+{
+"date":"2026-12-25",
+"pid":5042378,
+"pin":"7905-91-5069-000",
+"change":"NEW_PARCEL",
+"new_owner":"FERGUSON SHANNON; FERGUSON HOLLY"
+},
+{
+"date":"2026-12-25",
+"pid":5042391,
+"pin":"7905-91-9743-000",
+"change":"NEW_PARCEL",
+"new_owner":"RYNEX RICHARD C CO-TRUSTEE; RYNEX, RICHARD C TRUST; RYNEX, LESLIE M TRUST RYNEX LESLIE M CO-TRUSTEE;"
+},
+{
+"date":"2026-12-25",
+"pid":5042414,
+"pin":"7905-92-9864-000",
+"change":"NEW_PARCEL",
+"new_owner":"RANDOLPH CHARLES D; RANDOLPH ASHANTA L"
+},
+{
+"date":"2026-12-25",
+"pid":5042475,
+"pin":"7905-94-6987-000",
+"change":"NEW_PARCEL",
+"new_owner":"MARTIN NICOLE E"
+},
+{
+"date":"2026-12-25",
+"pid":5042746,
+"pin":"7906-15-9245-000",
+"change":"NEW_PARCEL",
+"new_owner":"GAJEWSKI DANIEL; GAJEWSKI MELISSA"
+},
+{
+"date":"2026-12-25",
+"pid":5042754,
+"pin":"7906-17-3428-000",
+"change":"NEW_PARCEL",
+"new_owner":"LEDFORD JAMES; LEDFORD KATHARINE T"
+},
+{
+"date":"2026-12-25",
+"pid":5042848,
+"pin":"7906-22-5632-000",
+"change":"NEW_PARCEL",
+"new_owner":"KIRSCH NICHOLAS JAMES; KIRSCH JUNE MUMO"
+},
+{
+"date":"2026-12-25",
+"pid":5043381,
+"pin":"7907-14-0098-000",
+"change":"NEW_PARCEL",
+"new_owner":"DOHERTY SEAN M; DOHERTY ALEXIS L"
+},
+{
+"date":"2026-12-25",
+"pid":5043575,
+"pin":"7907-79-4495-000",
+"change":"NEW_PARCEL",
+"new_owner":"LAMONT THOMAS W; LAMONT ERIN"
+},
+{
+"date":"2026-12-25",
+"pid":5043625,
+"pin":"7907-85-1209-000",
+"change":"NEW_PARCEL",
+"new_owner":"CONNER BEVERLEY A"
+},
+{
+"date":"2026-12-25",
+"pid":5043669,
+"pin":"7908-10-2809-000",
+"change":"NEW_PARCEL",
+"new_owner":"GARRETT GERDA WINTERLING"
+},
+{
+"date":"2026-12-25",
+"pid":5043730,
+"pin":"7908-45-8234-000",
+"change":"NEW_PARCEL",
+"new_owner":"KOTZ NATHAN K REVOC TRUST TRUSTEE; KOTZ, MARY LYNN REVOC TRUST KOTZ MARY LYNN TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5044005,
+"pin":"7911-72-8868-000",
+"change":"NEW_PARCEL",
+"new_owner":"4202 OLD CALVERTON LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5044042,
+"pin":"7911-85-8969-000",
+"change":"NEW_PARCEL",
+"new_owner":"MOLINA RAFAEL THOMAS; HADE COLIN DAVID-ROY"
+},
+{
+"date":"2026-12-25",
+"pid":5044057,
+"pin":"7911-86-8053-000",
+"change":"NEW_PARCEL",
+"new_owner":"MOLINA RAFAEL THOMAS; HADE COLIN DAVID-ROY"
+},
+{
+"date":"2026-12-25",
+"pid":5044464,
+"pin":"7914-09-2712-000",
+"change":"NEW_PARCEL",
+"new_owner":"MCCORMICK CHARLES A; BEECHER COURTNEY M"
+},
+{
+"date":"2026-12-25",
+"pid":5044560,
+"pin":"7914-23-4247-000",
+"change":"NEW_PARCEL",
+"new_owner":"MADDOX THERESA M TRUSTEE MADDOX THERESA M REVOC LVG TRUST"
+},
+{
+"date":"2026-12-25",
+"pid":5044577,
+"pin":"7914-27-0324-000",
+"change":"NEW_PARCEL",
+"new_owner":"GARCIA ANTELMO HERRERA"
+},
+{
+"date":"2026-12-25",
+"pid":5044604,
+"pin":"7914-29-9184-000",
+"change":"NEW_PARCEL",
+"new_owner":"WILLIAMS MICHAEL; WILLIAMS PAULA M WOOD"
+},
+{
+"date":"2026-12-25",
+"pid":5044682,
+"pin":"7914-39-9559-000",
+"change":"NEW_PARCEL",
+"new_owner":"BARONE MICHAEL J; BARONE KARA L"
+},
+{
+"date":"2026-12-25",
+"pid":5044852,
+"pin":"7914-82-7033-000",
+"change":"NEW_PARCEL",
+"new_owner":"HORTON WILLIAM HARVEY"
+},
+{
+"date":"2026-12-25",
+"pid":5044900,
+"pin":"7914-94-9700-000",
+"change":"NEW_PARCEL",
+"new_owner":"BOYD ANTHONY LOGAN; BOYD CYNTHIA Y REED"
+},
+{
+"date":"2026-12-25",
+"pid":5044943,
+"pin":"7915-00-5317-000",
+"site_addr":"4470 SPRING RUN RD",
+"change":"OWNER",
+"old_owner":"KNIGHT LEAH MARIE; KNIGHT CURTIS",
+"new_owner":"ROWE DAVID JOSEPH; ROWE JO LINDA",
+"old_mail":"4470 SPRING RUN RD, WARRENTON, VA, 20187",
+"old_deed":[
+1729,
+2118
+],
+"new_deed":[
+1832,
+1116
+],
+"sale_year":2026,
+"sale_price":985000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5044955,
+"pin":"7915-01-2393-000",
+"change":"NEW_PARCEL",
+"new_owner":"HOMEOWNERS ASSOCIATION OF BROOKSIDE INC"
+},
+{
+"date":"2026-12-25",
+"pid":5045044,
+"pin":"7915-03-3938-000",
+"change":"NEW_PARCEL",
+"new_owner":"PASE EILEEN JULIA"
+},
+{
+"date":"2026-12-25",
+"pid":5045158,
+"pin":"7915-05-7039-000",
+"change":"NEW_PARCEL",
+"new_owner":"FAN LAWRENCE CHOR-LEUNG TRUSTEE; FAN LEGACY LIVING TRUST FAN LUCIA CHUNG-LING TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5045193,
+"pin":"7915-06-6593-000",
+"change":"NEW_PARCEL",
+"new_owner":"SMITH BRITTANY; SMITH BRYAN"
+},
+{
+"date":"2026-12-25",
+"pid":5045322,
+"pin":"7915-12-7886-000",
+"change":"NEW_PARCEL",
+"new_owner":"MULLINS RICHARD W"
+},
+{
+"date":"2026-12-25",
+"pid":5045341,
+"pin":"7915-13-6289-000",
+"change":"NEW_PARCEL",
+"new_owner":"BEAN WILLIAM F JR; BEAN MEDLEE J"
+},
+{
+"date":"2026-12-25",
+"pid":5045354,
+"pin":"7915-15-1129-000",
+"change":"NEW_PARCEL",
+"new_owner":"MCEWEN EARL JAMES III; MCEWEN RACHEL"
+},
+{
+"date":"2026-12-25",
+"pid":5045428,
+"pin":"7915-20-0261-000",
+"change":"NEW_PARCEL",
+"new_owner":"HOMEOWNERS ASSOCIATION OF BROOKSIDE INC"
+},
+{
+"date":"2026-12-25",
+"pid":5045451,
+"pin":"7915-20-8711-000",
+"change":"NEW_PARCEL",
+"new_owner":"HARMON JOSHUA; HARMON KIMBERLY"
+},
+{
+"date":"2026-12-25",
+"pid":5045523,
+"pin":"7915-23-9209-000",
+"change":"NEW_PARCEL",
+"new_owner":"HOMEOWNERS ASSOCIATION OF BROOKSIDE"
+},
+{
+"date":"2026-12-25",
+"pid":5045541,
+"pin":"7915-24-8176-000",
+"change":"NEW_PARCEL",
+"new_owner":"MAICHAK SANDRA"
+},
+{
+"date":"2026-12-25",
+"pid":5045592,
+"pin":"7915-26-0540-000",
+"change":"NEW_PARCEL",
+"new_owner":"FELDE ADAM; FELDE JULIETTE"
+},
+{
+"date":"2026-12-25",
+"pid":5045682,
+"pin":"7915-32-9976-000",
+"change":"NEW_PARCEL",
+"new_owner":"POOLE EDITH SEYMOUR"
+},
+{
+"date":"2026-12-25",
+"pid":5045723,
+"pin":"7915-34-0925-000",
+"change":"NEW_PARCEL",
+"new_owner":"SEMELBAUER SCOTT JEFFREY"
+},
+{
+"date":"2026-12-25",
+"pid":5045748,
+"pin":"7915-34-4155-000",
+"change":"NEW_PARCEL",
+"new_owner":"HOVLEY MARVIN DON TRUSTEE; HOVLEY FAMILY TRUST HOVLEY LA VERNE JOYCE TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5045792,
+"pin":"7915-35-2360-000",
+"change":"NEW_PARCEL",
+"new_owner":"WILSON CAITLYN; WILSON JASON"
+},
+{
+"date":"2026-12-25",
+"pid":5045910,
+"pin":"7915-42-7561-000",
+"change":"NEW_PARCEL",
+"new_owner":"DYER ANTHONY S; DYER MARY A"
+},
+{
+"date":"2026-12-25",
+"pid":5046023,
+"pin":"7915-53-1541-000",
+"change":"NEW_PARCEL",
+"new_owner":"MINNER KYLE R; MINNER GRACE H"
+},
+{
+"date":"2026-12-25",
+"pid":5046138,
+"pin":"7915-66-4624-206",
+"change":"NEW_PARCEL",
+"new_owner":"ALPINE SCHUILING T INC"
+},
+{
+"date":"2026-12-25",
+"pid":5046376,
+"pin":"7915-84-8415-000",
+"change":"NEW_PARCEL",
+"new_owner":"DELIEE CHARLES E; DELIEE SHARON"
+},
+{
+"date":"2026-12-25",
+"pid":5046466,
+"pin":"7915-94-0779-000",
+"change":"NEW_PARCEL",
+"new_owner":"MARTINS MICHAEL D; MARTINS KIMBERLY D"
+},
+{
+"date":"2026-12-25",
+"pid":5046557,
+"pin":"7916-01-0225-000",
+"change":"NEW_PARCEL",
+"new_owner":"HEASLY CHRISTOPHER JOSEPH; HEASLY KATHLEEN"
+},
+{
+"date":"2026-12-25",
+"pid":5047245,
+"pin":"7921-90-0877-000",
+"change":"NEW_PARCEL",
+"new_owner":"COLE MICHAEL W; COLE SANDRA L"
+},
+{
+"date":"2026-12-25",
+"pid":5047289,
+"pin":"7922-50-4401-000",
+"change":"NEW_PARCEL",
+"new_owner":"COOPER JAMES W; COOPER NAOMI JOYCE"
+},
+{
+"date":"2026-12-25",
+"pid":5047580,
+"pin":"7922-91-8372-000",
+"change":"NEW_PARCEL",
+"new_owner":"FAUQUIER CO WATER & SANIT AUTHO"
+},
+{
+"date":"2026-12-25",
+"pid":5047681,
+"pin":"7923-02-3175-800",
+"change":"NEW_PARCEL",
+"new_owner":"ST STEPHENS EPISCOPAL CHURCH TEES"
+},
+{
+"date":"2026-12-25",
+"pid":5047939,
+"pin":"7924-10-3825-000",
+"change":"NEW_PARCEL",
+"new_owner":"OBRIEN MARY LAUGHLIN; PAYNE MATTHEW JENNINGS"
+},
+{
+"date":"2026-12-25",
+"pid":5048015,
+"pin":"7924-15-9151-000",
+"change":"NEW_PARCEL",
+"new_owner":"FRAZER RUSSELL THEODORE"
+},
+{
+"date":"2026-12-25",
+"pid":5048046,
+"pin":"7924-17-9426-000",
+"change":"NEW_PARCEL",
+"new_owner":"CLARK CHARLES WILSON"
+},
+{
+"date":"2026-12-25",
+"pid":5048134,
+"pin":"7924-48-4008-000",
+"change":"NEW_PARCEL",
+"new_owner":"BARBER JOYCE LORRAINE"
+},
+{
+"date":"2026-12-25",
+"pid":5048171,
+"pin":"7924-70-5180-000",
+"change":"NEW_PARCEL",
+"new_owner":"KOCHERSPERGER JOHN J JR; KOCHERSPERGER SHELLY A"
+},
+{
+"date":"2026-12-25",
+"pid":5048314,
+"pin":"7925-05-8613-000",
+"change":"NEW_PARCEL",
+"new_owner":"PINCOSY GISLAYNE"
+},
+{
+"date":"2026-12-25",
+"pid":5048323,
+"pin":"7925-05-9548-000",
+"change":"NEW_PARCEL",
+"new_owner":"DAILY THOMAS R; DAILY ANNE P"
+},
+{
+"date":"2026-12-25",
+"pid":5048332,
+"pin":"7925-06-2394-000",
+"change":"NEW_PARCEL",
+"new_owner":"GREW JOHN E JR TRUSTEE; GREW REVOCABLE LIVING TRUST GREW HEATHER D TRUSTEE"
+},
+{
+"date":"2026-12-25",
+"pid":5048510,
+"pin":"7925-17-0000-000",
+"change":"NEW_PARCEL",
+"new_owner":"KATONA KENNETH E; KATONA MARY JO"
+},
+{
+"date":"2026-12-25",
+"pid":5048775,
+"pin":"7931-27-2125-000",
+"change":"NEW_PARCEL",
+"new_owner":"BURDGE DANIEL ROBERT; BURDGE JESSICA LYNN"
+},
+{
+"date":"2026-12-25",
+"pid":5048850,
+"pin":"7931-67-9285-000",
+"change":"NEW_PARCEL",
+"new_owner":"MULLINS LISA L"
+},
+{
+"date":"2026-12-25",
+"pid":5049109,
+"pin":"7940-52-0989-000",
+"site_addr":"1651 SOWEGO RD",
+"change":"OWNER",
+"old_owner":"MELVIN TRACY LYNN",
+"new_owner":"BRAMBLE MOLLY",
+"old_mail":"1651 SOWEGO RD, CATLETT, VA, 20119",
+"old_deed":[
+1565,
+1694
+],
+"new_deed":[
+1832,
+1210
+],
+"sale_year":2026,
+"sale_price":1000777,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5049349,
+"pin":"6889-64-2575-000",
+"change":"NEW_PARCEL",
+"new_owner":"MOHAMMAD OSMAN SHAHLA; SULAIMAN, EQDAM; SPIN GUL SULAIMAN"
+},
+{
+"date":"2026-12-25",
+"pid":5049606,
+"pin":"7910-07-6639-000",
+"change":"NEW_PARCEL",
+"new_owner":"TRUSTEES CHURCH OF GOD MANASSAS"
+},
+{
+"date":"2026-12-25",
+"pid":5049709,
+"pin":"6041-17-2056-000",
+"change":"NEW_PARCEL",
+"new_owner":"MCCARTY DONALD JAY; MCCARTY JOSIE L"
+},
+{
+"date":"2026-12-25",
+"pid":5049760,
+"pin":"6926-98-4550-000",
+"change":"NEW_PARCEL",
+"new_owner":"AT HERMOSA LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5049816,
+"pin":"6984-61-2834-000",
+"change":"NEW_PARCEL",
+"new_owner":"JONES KAREN ELIZABETH"
+},
+{
+"date":"2026-12-25",
+"pid":5049861,
+"pin":"6984-60-3989-000",
+"site_addr":"103 BALL PL",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"LIM SHARON MARY; LIM ROMEO SAPLAN",
+"old_mail":"3926 PENDER DR STE 200, FAIRFAX, VA, 22030",
+"old_deed":[
+1826,
+284
+],
+"new_deed":[
+1832,
+1157
+],
+"sale_year":2026,
+"sale_price":696195,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5049862,
+"pin":"6984-61-3075-000",
+"site_addr":"99 BALL PL",
+"change":"OWNER",
+"old_owner":"NVR INC",
+"new_owner":"HAYES THOMAS A JR; HAYES CHRISTINE",
+"old_mail":"3926 PENDER DR STE 200, FAIRFAX, VA, 22030",
+"old_deed":[
+1825,
+342
+],
+"new_deed":[
+1832,
+1431
+],
+"sale_year":2026,
+"sale_price":770680,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5049955,
+"pin":"6061-11-9033-000",
+"change":"NEW_PARCEL",
+"new_owner":"SOWARD FREDERIC; SOWARD SHARI"
+},
+{
+"date":"2026-12-25",
+"pid":5050076,
+"pin":"6899-14-2343-000",
+"change":"NEW_PARCEL",
+"new_owner":"RST BEALETON LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5050261,
+"pin":"6984-67-5564-000",
+"change":"NEW_PARCEL",
+"new_owner":"STANLEY MARTIN HOMES LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5050420,
+"pin":"7932-01-0408-000",
+"site_addr":"TENERIFE RD",
+"change":"OWNER",
+"old_owner":"KIM JAEHEE; KIM MINYOUNG",
+"new_owner":"COLLIER NEIL ANTHONY; COLLIER TERRY LYNE",
+"old_mail":"3150 TENERIFE RD, CATLETT, VA, 20119",
+"old_deed":[
+1526,
+1612
+],
+"new_deed":[
+1832,
+1385
+],
+"sale_year":2026,
+"sale_price":206000,
+"note":""
+},
+{
+"date":"2026-12-25",
+"pid":5050582,
+"pin":"6889-64-9744-000",
+"change":"NEW_PARCEL",
+"new_owner":"DRP GREENBOUGH 24 LLC"
+},
+{
+"date":"2026-12-25",
+"pid":5050586,
+"pin":"6889-74-0886-000",
+"change":"NEW_PARCEL",
+"new_owner":"DRP GREENBOUGH 24 LLC"
+},
+{
 "date":"2026-12-18",
 "pid":5002065,
 "pin":"6021-73-0411-000",
