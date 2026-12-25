@@ -38,7 +38,7 @@ const LandApp = {
         r.pin_show = String(r.pin || "").trim().replace(/\s+/g, " ");
         r._seller = r.tags.some((t) => this.SELLER_TAGS.includes(t));
         r.distress = r.distress || []; r.distress_detail = r.distress_detail || [];
-        r._blob = [r.address, r.county, r.owner, r.owner2, r.pin, r.zoning, r.gen_zone, r.tier, r.deed, r.mail]
+        r._blob = [r.address, r.zip, r.county, r.owner, r.owner2, r.pin, r.zoning, r.gen_zone, r.tier, r.deed, r.mail]
             .filter(Boolean).join(" ").toLowerCase();
         return r;
     },

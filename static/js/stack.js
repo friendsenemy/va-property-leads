@@ -30,7 +30,7 @@ const StackApp = new LeadTab({
     stats: (s) => [["Owners With Stacked Distress", s.leads, "yellow"], ["Death + Unpaid Taxes", s.death_and_tax, "pink"],
         ["Three or More Signals", s.three_plus, "purple"], ["Parcels With a Distress Signal", s.signal_parcels || 0, "cyan"]],
     info: () => "One row per owner, every signal side by side: title, death, unpaid taxes, the assessor's condition notes, and distress signals from public agency records (fire, vacancy, code enforcement, demolition, blight). Shown when two or more stack, when the assessor notes a house as unsafe, abandoned, burned, unlivable or vacant, or when an open agency record scores 40 or more on its own.",
-    searchText: (r) => `${r.owner} ${r.mail.city} ${r.mail.state} ${Object.values(r.signals).map((x) => x.label + " " + (x.remarks || "")).join(" ")} ${r.parcels.map((p) => p.address + " " + p.pin).join(" ")}`,
+    searchText: (r) => `${r.owner} ${r.mail.city} ${r.mail.state} ${Object.values(r.signals).map((x) => x.label + " " + (x.remarks || "")).join(" ")} ${r.mail.zip || ""} ${r.parcels.map((p) => p.address + " " + (p.zip || "") + " " + p.pin).join(" ")}`,
     title: (r) => r.owner,
     row: (r) => [
         `<span class="prio prio-${TitleApp.tier(r.priority)}">${r.priority}</span>`,

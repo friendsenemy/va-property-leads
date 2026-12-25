@@ -105,7 +105,7 @@ const SurplusApp = new LeadTab({
     info: (s) => `Checked ${TitleApp.fmtDT(s.generated_at)}. ${s.sales_listed_statewide} sales on the trustees' lists statewide, ${s.listed_in_target_counties} in King George and the five neighbouring jurisdictions. `
         + `${s.new_today} new today. Every figure is an estimate range; the status box records what a person found when they checked.`
         + (s.deed_scan_candidates ? ` ${s.deed_scan_candidates} deed-scan candidate(s) hidden; tick the box to see them.` : ""),
-    searchText: (r) => `${r.former_owner} ${r.owner_of_record} ${r.buyer_on_record} ${r.address} ${r.city} ${r.county} ${r.pin} ${r.mail} ${r.tier} ${r.stage}`,
+    searchText: (r) => `${r.former_owner} ${r.owner_of_record} ${r.buyer_on_record} ${r.address} ${r.city} ${r.zip || ""} ${r.county} ${r.pin} ${r.mail} ${r.tier} ${r.stage}`,
     title: (r) => `${r.address || "Tax map " + (r.pin || "")}${r.city ? ", " + r.city : ""} · ${r.former_owner || r.owner_of_record || r.county}`,
 
     afterInit() {

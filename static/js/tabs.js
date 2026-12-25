@@ -139,7 +139,7 @@ const DeathApp = new LeadTab({
         ["Sole / All Owners Died", (s.classes.D1 || 0) + (s.classes.D5 || 0), "purple"], ["Death Records on File", Number(s.obituaries).toLocaleString(), "cyan"]],
     info: (s) => "Death records: " + Object.entries(s.sources || {}).map(([k, v]) => `${k} (${Number(v.count).toLocaleString()}, ${v.from.slice(0, 4)}–${v.to.slice(0, 4)})`).join("; ") +
         `. Each person on a title is matched separately. Name-only matches (${s.low_hidden}) are not shown.`,
-    searchText: (r) => `${r.decedent} ${r.owner} ${r.place} ${r.mail.city} ${r.class_label} ${r.parcels.map((p) => p.address + " " + p.pin).join(" ")}`,
+    searchText: (r) => `${r.decedent} ${r.owner} ${r.place} ${r.mail.city} ${r.mail.zip || ""} ${r.class_label} ${r.parcels.map((p) => p.address + " " + (p.zip || "") + " " + p.pin).join(" ")}`,
     title: (r) => r.decedent,
     row: (r) => [
         `<span class="mono" style="white-space:nowrap">${esc(r.death_date || "date not parsed")}</span>${r.years_since_death != null ? `<div class="sub">${r.years_since_death} yrs ago</div>` : ""}`,
@@ -190,7 +190,7 @@ const DelinqApp = new LeadTab({
     stats: (s) => [["Delinquent Owners", s.leads, "yellow"], ["Sale-Eligible (2+ yrs)", s.classes.T1 || 0, "pink"],
         ["Unreported-Death Profile", s.classes.P1 || 0, "purple"], ["Parcels Checked", `${Number(s.parcels_checked).toLocaleString()} / ${Number(s.parcels_in_county).toLocaleString()}`, "cyan"]],
     info: (s) => s.source_note ? s.source_note : `Treasurer's Real Estate Public Inquiry, last checked ${s.last_checked || "—"}. Owners with only the current bill late are not shown. ${money(s.past_due_total)} past due across the list. Balances move daily: confirm on the Treasurer's site before you call.`,
-    searchText: (r) => `${r.owner} ${r.treasurer_name} ${r.mail.city} ${r.mail.state} ${r.class_label} ${r.parcels.map((p) => p.address + " " + p.pin).join(" ")}`,
+    searchText: (r) => `${r.owner} ${r.treasurer_name} ${r.mail.city} ${r.mail.state} ${r.mail.zip || ""} ${r.class_label} ${r.parcels.map((p) => p.address + " " + (p.zip || "") + " " + p.pin).join(" ")}`,
     title: (r) => r.owner,
     row: (r) => [
         `<span class="prio prio-${TitleApp.tier(r.priority)}">${r.priority}</span>`,

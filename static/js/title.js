@@ -66,9 +66,9 @@ const TitleApp = {
             _addr: best.address || "",
             _years: r.oldest_transfer_years,
             _mail: `${r.mail.city || ""} ${r.mail.state || ""}`.trim(),
-            _search: [r.owner, r.care_of, r.class_label, r.title_class, r.mail.addr, r.mail.city, r.mail.state,
+            _search: [r.owner, r.care_of, r.class_label, r.title_class, r.mail.addr, r.mail.city, r.mail.state, r.mail.zip,
                 (r.people || []).join(" "), (r.flags || []).map((f) => this.FLAGS[f] || f).join(" "),
-                r.parcels.map((p) => `${p.address} ${p.pin} ${p.parcel} ${p.legal} ${p.note} ${p.deed_ref} ${p.will_ref}`).join(" ")].join(" ").toLowerCase(),
+                r.parcels.map((p) => `${p.address} ${p.zip || ""} ${p.pin} ${p.parcel} ${p.legal} ${p.note} ${p.deed_ref} ${p.will_ref}`).join(" ")].join(" ").toLowerCase(),
         });
     },
 
@@ -252,7 +252,7 @@ const TitleApp = {
                     <thead><tr><th>PIN</th><th>Property</th><th>Assessed</th><th>Last transfer</th><th>Deed / will reference</th><th>Assessor's note</th></tr></thead>
                     <tbody>${r.parcels.map((p) => `<tr>
                         <td class="mono">${this.esc(p.parcel || p.pin)}<div><a href="${this.esc(p.card_url)}" target="_blank" rel="noopener">county card</a></div></td>
-                        <td>${p.address ? `<a href="${gmaps(p)}" target="_blank" rel="noopener">${this.esc(p.address)}</a>` : '<span class="sub">no street address</span>'}${p.water ? `<div style="color:var(--cyan)">💧 ${this.esc(VAPL.waterText(p.water))}</div>` : ""}<div class="sub">${this.esc(p.legal || "")} · ${p.acres} ac${p.year_built ? ` · built ${p.year_built}` : ""}${p.cond ? ` · cond ${this.esc(p.cond)}` : ""}</div></td>
+                        <td>${p.address ? `<a href="${gmaps(p)}" target="_blank" rel="noopener">${this.esc(p.address)}</a>` : '<span class="sub">no street address</span>'}${p.zip ? ` <span class="sub">${this.esc(p.zip)}</span>` : ""}${p.water ? `<div style="color:var(--cyan)">💧 ${this.esc(VAPL.waterText(p.water))}</div>` : ""}<div class="sub">${this.esc(p.legal || "")} · ${p.acres} ac${p.year_built ? ` · built ${p.year_built}` : ""}${p.cond ? ` · cond ${this.esc(p.cond)}` : ""}</div></td>
                         <td class="mono">${money(p.total_value)}<div class="sub">${money(p.land_value)} land</div></td>
                         <td class="mono">${this.transferText(p)}${p.sale_price ? `<div class="sub">${money(p.sale_price)}</div>` : ""}</td>
                         <td class="mono">${this.esc(p.deed_ref || "—")}${p.will_ref ? `<div style="color:var(--purple)">${this.esc(p.will_ref)}</div>` : ""}${p.will_ref_raw && !p.will_ref ? `<div class="sub">will field: ${this.esc(p.will_ref_raw)}</div>` : ""}</td>
@@ -276,13 +276,13 @@ const TitleApp = {
     exportCsv() {
         const rows = this.sorted(this.filtered());
         const H = ["Priority", "Class", "Class Label", "Owner", "Care Of", "Owner Type", "People", "Mail Address", "Mail City", "Mail State", "Mail Zip",
-            "Signals", "Parcels", "Total Assessed", "Acres", "PIN", "Property Address", "Legal", "Parcel Assessed", "Year Built", "Last Transfer Year",
+            "Signals", "Parcels", "Total Assessed", "Acres", "PIN", "Property Address", "Property Zip", "Legal", "Parcel Assessed", "Year Built", "Last Transfer Year",
             "Years Since Transfer", "Sale Price", "Deed Ref", "Will Ref", "Death Noted", "Assessor Note", "County Card", "Signals", "Signal Dates", "Signal Sources", "Problem Count", "Problem Stack", "Out of State", "Status", "Notes"];
         const q = (v) => { const s = String(v == null ? "" : v); return /^=".*"$/.test(s) ? s : `"${s.replace(/"/g, '""')}"`; };
         const lines = [H.join(",")];
         rows.forEach((r) => r.parcels.forEach((p) => lines.push([
             r.priority, r.title_class, r.class_label, r.owner, r.care_of, r.owner_type, (r.people || []).join("; "), r.mail.addr, r.mail.city, r.mail.state, r.mail.zip,
-            (r.flags || []).map((f) => this.FLAGS[f] || f).join("|"), r.parcel_count, r.total_value, r.acres, `="${p.pin}"`, p.address, p.legal, p.total_value, p.year_built,
+            (r.flags || []).map((f) => this.FLAGS[f] || f).join("|"), r.parcel_count, r.total_value, r.acres, `="${p.pin}"`, p.address, p.zip || "", p.legal, p.total_value, p.year_built,
             p.sale_year_estimated ? "" : p.sale_year, p.years_since_transfer, p.sale_price, p.deed_ref, p.will_ref || p.will_ref_raw, p.note_dod, p.note, p.card_url, ...VAPL.sigCsv({ parcels: [p] }), r._problems, r._stack.join(" + "), r._oos ? "yes" : "", this.statusOf(r), this.notesOf(r),
         ].map(q).join(","))));
         const blob = new Blob([lines.join("\r\n")], { type: "text/csv;charset=utf-8;" });

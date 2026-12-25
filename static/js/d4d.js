@@ -19,7 +19,7 @@ const D4DApp = {
             const r = await fetch(`data/d4d/leads.json?t=${Date.now()}`, { cache: "no-store" });
             if (!r.ok) throw new Error(r.status);
             this.rows = ((await r.json()).rows || []).map((x) => Object.assign(x, {
-                _blob: [x.address, x.city, x.county, x.pin, x.owner, (x.owners || []).join(" "), x.headline].join(" ").toLowerCase(),
+                _blob: [x.address, x.zip, x.city, x.county, x.pin, x.owner, (x.owners || []).join(" "), x.headline].join(" ").toLowerCase(),
             }));
         } catch { this.rows = []; }
         document.getElementById("dstatTotal").textContent = this.rows.length;

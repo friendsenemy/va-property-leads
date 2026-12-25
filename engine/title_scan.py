@@ -42,6 +42,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB_PATH = config.DB_PATH
 OUT = os.path.join(config.DATA_DIR, "title")
 
+
+def _situs_zips():
+    """pid -> situs zip, from engine.zips (Census ZCTA by centroid). Empty if not built yet."""
+    try:
+        return json.load(open(os.path.join(config.DATA_DIR, "zips.json"), encoding="utf-8")).get("zips", {})
+    except (OSError, ValueError):
+        return {}
+
+
+SITUS_ZIPS = _situs_zips()
+
 CLASS_LABEL = {
     "E1": "Estate on title",
     "E2": "Heirs on title",
@@ -356,7 +367,7 @@ def score(cls, flags, n_parcels):
 def parcel_view(r, flags, detail, this_year):
     return {
         "pid": r["pid"], "pin": r["pin"], "parcel": r["parcel"],
-        "address": r["site_addr"], "legal": r["legal"], "acres": r["acres"],
+        "address": r["site_addr"], "zip": SITUS_ZIPS.get(str(r["pid"]), ""), "legal": r["legal"], "acres": r["acres"],
         "land_value": r["land_value"], "impr_value": r["impr_value"], "total_value": r["total_value"],
         "year_built": r["year_built"] or None, "cond": r["cond"],
         "sale_year": transfer_year(r)[0], "sale_year_estimated": transfer_year(r)[1],
