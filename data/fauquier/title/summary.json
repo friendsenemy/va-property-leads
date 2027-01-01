@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-31T16:41:29+00:00",
- "index_built_at": "2026-12-31T16:41:27+00:00",
+ "generated_at": "2027-01-01T16:53:43+00:00",
+ "index_built_at": "2027-01-01T16:53:41+00:00",
  "county": "Fauquier",
  "state": "VA",
- "parcels_indexed": 36034,
- "leads": 798,
- "lead_parcels": 1072,
+ "parcels_indexed": 36036,
+ "leads": 797,
+ "lead_parcels": 1071,
  "classes": {
   "E2": 93,
   "E1": 54,
-  "W2": 504,
+  "W2": 503,
   "W1": 147
  },
  "class_parcels": {
-  "W2": 705,
+  "W2": 704,
   "E1": 87,
   "W1": 173,
   "E2": 107
@@ -48,7 +48,7 @@
   "N1": "The assessor recorded a date of death on this parcel and moved title to the survivor or devisee. Title is likely clean. This is a recent-loss lead: be respectful, and verify the note against the deed or will first.",
   "N2": "The assessor notes this parcel passed by will recently. The devisee may not want the property. Verify the will reference before contacting."
  },
- "watch_hidden": 137,
+ "watch_hidden": 147,
  "presets": [
   {
    "id": "estate",
