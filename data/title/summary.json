@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T18:09:11+00:00",
- "index_built_at": "2026-12-31T18:08:34+00:00",
+ "generated_at": "2027-01-01T13:06:19+00:00",
+ "index_built_at": "2027-01-01T13:04:45+00:00",
  "county": "King George",
  "state": "VA",
  "parcels_indexed": 14441,
- "leads": 309,
- "lead_parcels": 873,
+ "leads": 308,
+ "lead_parcels": 872,
  "classes": {
   "E1": 45,
   "C1": 133,
@@ -13,14 +13,14 @@
   "E2": 5,
   "E3": 26,
   "W2": 39,
-  "N1": 55,
+  "N1": 54,
   "N2": 3
  },
  "class_parcels": {
   "E1": 58,
   "C1": 203,
   "E3": 39,
-  "N1": 84,
+  "N1": 83,
   "W2": 50,
   "W1": 4,
   "E2": 7,
@@ -59,7 +59,7 @@
   "N2": "The assessor notes this parcel passed by will recently. The devisee may not want the property. Verify the will reference before contacting.",
   "X1": "The State Corporation Commission shows this company or association as no longer active, and it still holds title. Nobody can sign for a dead entity without reinstating it or winding it up. The registered agent and officers you recorded are the people to find; they, or their heirs, are who you deal with."
  },
- "watch_hidden": 158,
+ "watch_hidden": 169,
  "presets": [
   {
    "id": "estate",
